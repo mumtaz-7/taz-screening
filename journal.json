@@ -29092,8 +29092,26 @@
   "gainPct": 20.32,
   "rr": 3.32,
   "signalTime": 1795887900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1795887932336,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1795897800000
+ },
+ {
+  "id": "WCTUSDT::ChoCh::1795898700000",
+  "symbol": "WCTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02767,
+  "sl": 0.027385,
+  "tp": 0.031585,
+  "tpSrc": "EQ",
+  "slPct": 1.03,
+  "gainPct": 14.15,
+  "rr": 13.74,
+  "signalTime": 1795898700000,
+  "status": "pending",
+  "createdAt": 1795898730991
  }
 ]
