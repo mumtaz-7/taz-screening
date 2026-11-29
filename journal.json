@@ -29032,12 +29032,15 @@
   "gainPct": 37.66,
   "rr": 12.89,
   "signalTime": 1795869900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795869931696,
   "fillTime": 1795869900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1795940100000
  },
  {
   "id": "ACEUSDT::BoS::1795871700000",
@@ -29150,12 +29153,15 @@
   "gainPct": 7.59,
   "rr": 4.59,
   "signalTime": 1795921200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795921241918,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795923900000
+  "fillTime": 1795923900000,
+  "R": -1,
+  "resolvedTime": 1795940100000
  },
  {
   "id": "PORTALUSDT::BoS::1795929300000",
