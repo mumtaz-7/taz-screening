@@ -29291,5 +29291,20 @@
    "open"
   ],
   "fillTime": 1795966200000
+ },
+ {
+  "id": "ONDOUSDT::BoS::1795977000000",
+  "symbol": "ONDOUSDT",
+  "setup": "BoS",
+  "entry": 0.2822,
+  "sl": 0.26165000000000005,
+  "tp": 0.3083,
+  "tpSrc": "OB",
+  "slPct": 7.28,
+  "gainPct": 9.25,
+  "rr": 1.27,
+  "signalTime": 1795977000000,
+  "status": "pending",
+  "createdAt": 1795977037493
  }
 ]
