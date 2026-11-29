@@ -29272,5 +29272,20 @@
   "status": "pending",
   "createdAt": 1795959041168,
   "notified": []
+ },
+ {
+  "id": "NIGHTUSDT::ChoCh::1795965300000",
+  "symbol": "NIGHTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.05417,
+  "sl": 0.05281999999999999,
+  "tp": 0.05862,
+  "tpSrc": "WH",
+  "slPct": 2.49,
+  "gainPct": 8.21,
+  "rr": 3.3,
+  "signalTime": 1795965300000,
+  "status": "pending",
+  "createdAt": 1795965331135
  }
 ]
