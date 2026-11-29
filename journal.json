@@ -29316,5 +29316,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "WCTUSDT::BoS::1795986000000",
+  "symbol": "WCTUSDT",
+  "setup": "BoS",
+  "entry": 0.02753,
+  "sl": 0.026165,
+  "tp": 0.03604,
+  "tpSrc": "WH",
+  "slPct": 4.96,
+  "gainPct": 30.91,
+  "rr": 6.23,
+  "signalTime": 1795986000000,
+  "status": "pending",
+  "createdAt": 1795986044679
  }
 ]
