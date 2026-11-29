@@ -28972,12 +28972,15 @@
   "gainPct": 18.67,
   "rr": 6.29,
   "signalTime": 1795857300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795857333822,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795858200000
+  "fillTime": 1795858200000,
+  "R": -1,
+  "resolvedTime": 1795948200000
  },
  {
   "id": "ACEUSDT::ChoCh::1795860000000",
