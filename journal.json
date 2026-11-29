@@ -29118,5 +29118,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "THEUSDT::ChoCh::1795911300000",
+  "symbol": "THEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0297,
+  "sl": 0.02535,
+  "tp": 0.0344,
+  "tpSrc": "WH",
+  "slPct": 14.65,
+  "gainPct": 15.82,
+  "rr": 1.08,
+  "signalTime": 1795911300000,
+  "status": "pending",
+  "createdAt": 1795911331180
  }
 ]
