@@ -29272,9 +29272,12 @@
   "gainPct": 16.49,
   "rr": 4.61,
   "signalTime": 1795959000000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1795959041168,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "NIGHTUSDT::ChoCh::1795965300000",
