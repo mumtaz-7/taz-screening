@@ -29250,12 +29250,15 @@
   "gainPct": 7.51,
   "rr": 1.29,
   "signalTime": 1795956300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795956331842,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795963500000
+  "fillTime": 1795963500000,
+  "R": -1,
+  "resolvedTime": 1795977900000
  },
  {
   "id": "WCTUSDT::ChoCh::1795959000000",
