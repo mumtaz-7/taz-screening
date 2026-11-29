@@ -29237,5 +29237,20 @@
   ],
   "R": -1,
   "resolvedTime": 1795947300000
+ },
+ {
+  "id": "PARTIUSDT::ChoCh::1795956300000",
+  "symbol": "PARTIUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0413,
+  "sl": 0.0389,
+  "tp": 0.0444,
+  "tpSrc": "WH",
+  "slPct": 5.81,
+  "gainPct": 7.51,
+  "rr": 1.29,
+  "signalTime": 1795956300000,
+  "status": "pending",
+  "createdAt": 1795956331842
  }
 ]
