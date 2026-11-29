@@ -29137,12 +29137,15 @@
   "gainPct": 15.82,
   "rr": 1.08,
   "signalTime": 1795911300000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1795911331180,
   "fillTime": 1795911300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.08,
+  "resolvedTime": 1795943700000
  },
  {
   "id": "ZECUSDT::ChoCh::1795921200000",
