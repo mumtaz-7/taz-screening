@@ -29175,5 +29175,20 @@
    "open"
   ],
   "fillTime": 1795931100000
+ },
+ {
+  "id": "ACEUSDT::BoS::1795936500000",
+  "symbol": "ACEUSDT",
+  "setup": "BoS",
+  "entry": 0.0877,
+  "sl": 0.07569999999999999,
+  "tp": 0.1049,
+  "tpSrc": "WH",
+  "slPct": 13.68,
+  "gainPct": 19.61,
+  "rr": 1.43,
+  "signalTime": 1795936500000,
+  "status": "pending",
+  "createdAt": 1795936530962
  }
 ]
