@@ -29137,5 +29137,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ZECUSDT::ChoCh::1795921200000",
+  "symbol": "ZECUSDT",
+  "setup": "ChoCh",
+  "entry": 723.3,
+  "sl": 711.3300000000002,
+  "tp": 778.2,
+  "tpSrc": "OB",
+  "slPct": 1.65,
+  "gainPct": 7.59,
+  "rr": 4.59,
+  "signalTime": 1795921200000,
+  "status": "pending",
+  "createdAt": 1795921241918
  }
 ]
