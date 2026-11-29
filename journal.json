@@ -29098,12 +29098,15 @@
   "gainPct": 20.32,
   "rr": 3.32,
   "signalTime": 1795887900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795887932336,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795897800000
+  "fillTime": 1795897800000,
+  "R": -1,
+  "resolvedTime": 1795947300000
  },
  {
   "id": "WCTUSDT::ChoCh::1795898700000",
@@ -29222,11 +29225,14 @@
   "gainPct": 17.02,
   "rr": 1.82,
   "signalTime": 1795938300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795938331464,
   "fillTime": 1795938300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1795947300000
  }
 ]
