@@ -29253,5 +29253,20 @@
   "status": "pending",
   "createdAt": 1795956331842,
   "notified": []
+ },
+ {
+  "id": "WCTUSDT::ChoCh::1795959000000",
+  "symbol": "WCTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02644,
+  "sl": 0.025494999999999997,
+  "tp": 0.0308,
+  "tpSrc": "EQ",
+  "slPct": 3.57,
+  "gainPct": 16.49,
+  "rr": 4.61,
+  "signalTime": 1795959000000,
+  "status": "pending",
+  "createdAt": 1795959041168
  }
 ]
