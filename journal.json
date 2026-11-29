@@ -29188,8 +29188,26 @@
   "gainPct": 19.61,
   "rr": 1.43,
   "signalTime": 1795936500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1795936530962,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1795937400000
+ },
+ {
+  "id": "LISTAUSDT::ChoCh::1795938300000",
+  "symbol": "LISTAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.104,
+  "sl": 0.09425,
+  "tp": 0.1217,
+  "tpSrc": "OB",
+  "slPct": 9.37,
+  "gainPct": 17.02,
+  "rr": 1.82,
+  "signalTime": 1795938300000,
+  "status": "pending",
+  "createdAt": 1795938331464
  }
 ]

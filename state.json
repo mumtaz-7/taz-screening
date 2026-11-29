@@ -1,6 +1,7 @@
 {
   "ready": [
-    "ACEUSDT::BoS"
+    "ACEUSDT::BoS",
+    "LISTAUSDT::ChoCh"
   ],
-  "at": "2026-11-29T07:30:40.569Z"
+  "at": "2026-11-29T07:45:31.464Z"
 }
