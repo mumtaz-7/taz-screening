@@ -29250,9 +29250,12 @@
   "gainPct": 7.51,
   "rr": 1.29,
   "signalTime": 1795956300000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1795956331842,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1795963500000
  },
  {
   "id": "WCTUSDT::ChoCh::1795959000000",
