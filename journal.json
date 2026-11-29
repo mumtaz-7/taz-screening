@@ -29169,12 +29169,15 @@
   "gainPct": 161.92,
   "rr": 21.32,
   "signalTime": 1795929300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795929330615,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795931100000
+  "fillTime": 1795931100000,
+  "R": -1,
+  "resolvedTime": 1795939200000
  },
  {
   "id": "ACEUSDT::BoS::1795936500000",
