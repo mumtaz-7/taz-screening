@@ -28891,12 +28891,15 @@
   "gainPct": 16.55,
   "rr": 5.82,
   "signalTime": 1795819500000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1795819529923,
   "fillTime": 1795819500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 5.82,
+  "resolvedTime": 1795995900000
  },
  {
   "id": "CFGUSDT::ChoCh::1795827600000",
@@ -28932,12 +28935,15 @@
   "gainPct": 15.36,
   "rr": 5.45,
   "signalTime": 1795842900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1795842931042,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1795844700000
+  "fillTime": 1795844700000,
+  "R": 5.45,
+  "resolvedTime": 1795995900000
  },
  {
   "id": "KAVAUSDT::BoS::1795848300000",
