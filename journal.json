@@ -29446,5 +29446,20 @@
    "open"
   ],
   "fillTime": 1796065200000
+ },
+ {
+  "id": "VANAUSDT::ChoCh::1796069700000",
+  "symbol": "VANAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.7,
+  "sl": 0.607,
+  "tp": 0.89,
+  "tpSrc": "WH",
+  "slPct": 13.29,
+  "gainPct": 27.14,
+  "rr": 2.04,
+  "signalTime": 1796069700000,
+  "status": "pending",
+  "createdAt": 1796069740944
  }
 ]
