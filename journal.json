@@ -29297,12 +29297,15 @@
   "gainPct": 8.21,
   "rr": 3.3,
   "signalTime": 1795965300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795965331135,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795966200000
+  "fillTime": 1795966200000,
+  "R": -1,
+  "resolvedTime": 1796002200000
  },
  {
   "id": "ONDOUSDT::BoS::1795977000000",
