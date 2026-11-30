@@ -29215,12 +29215,15 @@
   "gainPct": 19.61,
   "rr": 1.43,
   "signalTime": 1795936500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1795936530962,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1795937400000
+  "fillTime": 1795937400000,
+  "R": -1,
+  "resolvedTime": 1796035500000
  },
  {
   "id": "LISTAUSDT::ChoCh::1795938300000",
