@@ -29389,5 +29389,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SENTUSDT::ChoCh::1796052600000",
+  "symbol": "SENTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02413,
+  "sl": 0.023485,
+  "tp": 0.02637,
+  "tpSrc": "WH",
+  "slPct": 2.67,
+  "gainPct": 9.28,
+  "rr": 3.47,
+  "signalTime": 1796052600000,
+  "status": "pending",
+  "createdAt": 1796052642020
  }
 ]
