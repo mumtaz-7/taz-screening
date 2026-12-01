@@ -29604,12 +29604,15 @@
   "gainPct": 14.05,
   "rr": 2.44,
   "signalTime": 1796121900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796121934812,
   "fillTime": 1796121900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796128200000
  },
  {
   "id": "QTUMUSDT::ChoCh::1796126400000",
