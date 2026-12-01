@@ -29658,5 +29658,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "QTUMUSDT::BoS::1796155200000",
+  "symbol": "QTUMUSDT",
+  "setup": "BoS",
+  "entry": 0.678,
+  "sl": 0.66,
+  "tp": 0.862,
+  "tpSrc": "WH",
+  "slPct": 2.65,
+  "gainPct": 27.14,
+  "rr": 10.22,
+  "signalTime": 1796155200000,
+  "status": "pending",
+  "createdAt": 1796155249136
  }
 ]
