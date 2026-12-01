@@ -29443,12 +29443,15 @@
   "gainPct": 10.2,
   "rr": 1.6,
   "signalTime": 1796063400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796063447718,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796065200000
+  "fillTime": 1796065200000,
+  "R": 1.6,
+  "resolvedTime": 1796140800000
  },
  {
   "id": "VANAUSDT::ChoCh::1796069700000",
