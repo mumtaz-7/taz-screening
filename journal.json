@@ -29582,12 +29582,15 @@
   "gainPct": 28.61,
   "rr": 1.74,
   "signalTime": 1796110200000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796110238007,
   "fillTime": 1796110200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.74,
+  "resolvedTime": 1796126400000
  },
  {
   "id": "NILUSDT::ChoCh::1796121900000",
@@ -29620,7 +29623,26 @@
   "gainPct": 15.94,
   "rr": 4.71,
   "signalTime": 1796126400000,
+  "status": "open",
+  "createdAt": 1796126452259,
+  "fillTime": 1796126400000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "VANAUSDT::BoS::1796127300000",
+  "symbol": "VANAUSDT",
+  "setup": "BoS",
+  "entry": 0.75,
+  "sl": 0.567,
+  "tp": 0.961,
+  "tpSrc": "WH",
+  "slPct": 24.4,
+  "gainPct": 28.13,
+  "rr": 1.15,
+  "signalTime": 1796127300000,
   "status": "pending",
-  "createdAt": 1796126452259
+  "createdAt": 1796127335505
  }
 ]

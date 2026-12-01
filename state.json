@@ -1,6 +1,7 @@
 {
   "ready": [
-    "QTUMUSDT::ChoCh"
+    "QTUMUSDT::ChoCh",
+    "VANAUSDT::BoS"
   ],
-  "at": "2026-12-01T12:00:52.258Z"
+  "at": "2026-12-01T12:15:35.504Z"
 }
