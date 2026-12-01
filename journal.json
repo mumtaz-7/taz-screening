@@ -29487,5 +29487,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BEAMXUSDT::ChoCh::1796094000000",
+  "symbol": "BEAMXUSDT",
+  "setup": "ChoCh",
+  "entry": 0.003333,
+  "sl": 0.003234,
+  "tp": 0.003715,
+  "tpSrc": "WH",
+  "slPct": 2.97,
+  "gainPct": 11.46,
+  "rr": 3.86,
+  "signalTime": 1796094000000,
+  "status": "pending",
+  "createdAt": 1796094044772
  }
 ]
