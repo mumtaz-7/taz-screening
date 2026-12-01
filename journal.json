@@ -29402,12 +29402,15 @@
   "gainPct": 9.28,
   "rr": 3.47,
   "signalTime": 1796052600000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796052642020,
   "fillTime": 1796052600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 3.47,
+  "resolvedTime": 1796097600000
  },
  {
   "id": "ZROUSDT::ChoCh::1796061600000",
