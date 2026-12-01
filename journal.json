@@ -29607,5 +29607,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "QTUMUSDT::ChoCh::1796126400000",
+  "symbol": "QTUMUSDT",
+  "setup": "ChoCh",
+  "entry": 0.665,
+  "sl": 0.6425000000000001,
+  "tp": 0.771,
+  "tpSrc": "WH",
+  "slPct": 3.38,
+  "gainPct": 15.94,
+  "rr": 4.71,
+  "signalTime": 1796126400000,
+  "status": "pending",
+  "createdAt": 1796126452259
  }
 ]
