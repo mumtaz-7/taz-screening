@@ -29588,5 +29588,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "NILUSDT::ChoCh::1796121900000",
+  "symbol": "NILUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04669,
+  "sl": 0.044005,
+  "tp": 0.05325,
+  "tpSrc": "WH",
+  "slPct": 5.75,
+  "gainPct": 14.05,
+  "rr": 2.44,
+  "signalTime": 1796121900000,
+  "status": "pending",
+  "createdAt": 1796121934812
  }
 ]
