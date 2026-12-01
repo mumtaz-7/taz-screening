@@ -29626,12 +29626,15 @@
   "gainPct": 15.94,
   "rr": 4.71,
   "signalTime": 1796126400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796126452259,
   "fillTime": 1796126400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 4.71,
+  "resolvedTime": 1796131800000
  },
  {
   "id": "VANAUSDT::BoS::1796127300000",
