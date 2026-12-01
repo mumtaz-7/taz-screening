@@ -29468,5 +29468,20 @@
   "fillTime": 1796071500000,
   "R": -1,
   "resolvedTime": 1796086800000
+ },
+ {
+  "id": "2ZUSDT::BoS::1796092200000",
+  "symbol": "2ZUSDT",
+  "setup": "BoS",
+  "entry": 0.01704,
+  "sl": 0.0165,
+  "tp": 0.01852,
+  "tpSrc": "WH",
+  "slPct": 3.17,
+  "gainPct": 8.69,
+  "rr": 2.74,
+  "signalTime": 1796092200000,
+  "status": "pending",
+  "createdAt": 1796092243180
  }
 ]
