@@ -29541,8 +29541,26 @@
   "gainPct": 24.54,
   "rr": 3.16,
   "signalTime": 1796103000000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796103037706,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796103900000
+ },
+ {
+  "id": "ENSOUSDT::BoS::1796104800000",
+  "symbol": "ENSOUSDT",
+  "setup": "BoS",
+  "entry": 0.367,
+  "sl": 0.3535,
+  "tp": 0.42,
+  "tpSrc": "OB",
+  "slPct": 3.68,
+  "gainPct": 14.44,
+  "rr": 3.93,
+  "signalTime": 1796104800000,
+  "status": "pending",
+  "createdAt": 1796104844944
  }
 ]

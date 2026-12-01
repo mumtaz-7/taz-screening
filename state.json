@@ -1,7 +1,8 @@
 {
   "ready": [
     "BEAMXUSDT::BoS",
+    "ENSOUSDT::BoS",
     "YBUSDT::BoS"
   ],
-  "at": "2026-12-01T05:45:32.808Z"
+  "at": "2026-12-01T06:00:44.943Z"
 }
