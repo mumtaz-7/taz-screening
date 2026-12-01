@@ -29528,5 +29528,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "YBUSDT::BoS::1796103000000",
+  "symbol": "YBUSDT",
+  "setup": "BoS",
+  "entry": 0.0656,
+  "sl": 0.0605,
+  "tp": 0.0817,
+  "tpSrc": "WH",
+  "slPct": 7.77,
+  "gainPct": 24.54,
+  "rr": 3.16,
+  "signalTime": 1796103000000,
+  "status": "pending",
+  "createdAt": 1796103037706
  }
 ]
