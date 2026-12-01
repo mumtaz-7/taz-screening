@@ -29484,12 +29484,15 @@
   "gainPct": 8.69,
   "rr": 2.74,
   "signalTime": 1796092200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796092243180,
   "fillTime": 1796092200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796114700000
  },
  {
   "id": "BEAMXUSDT::ChoCh::1796094000000",
