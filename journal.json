@@ -29509,5 +29509,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BEAMXUSDT::BoS::1796100300000",
+  "symbol": "BEAMXUSDT",
+  "setup": "BoS",
+  "entry": 0.003355,
+  "sl": 0.003223,
+  "tp": 0.003715,
+  "tpSrc": "WH",
+  "slPct": 3.93,
+  "gainPct": 10.73,
+  "rr": 2.73,
+  "signalTime": 1796100300000,
+  "status": "pending",
+  "createdAt": 1796100332218
  }
 ]
