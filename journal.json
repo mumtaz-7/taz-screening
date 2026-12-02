@@ -29737,12 +29737,15 @@
   "gainPct": 26.71,
   "rr": 2.08,
   "signalTime": 1796183100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796183131580,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796193000000
+  "fillTime": 1796193000000,
+  "R": -1,
+  "resolvedTime": 1796252400000
  },
  {
   "id": "BERAUSDT::ChoCh::1796184000000",
