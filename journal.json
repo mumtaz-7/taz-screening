@@ -29680,5 +29680,35 @@
   ],
   "R": -1,
   "resolvedTime": 1796170500000
+ },
+ {
+  "id": "EULUSDT::BoS::1796179500000",
+  "symbol": "EULUSDT",
+  "setup": "BoS",
+  "entry": 1.244,
+  "sl": 1.0430000000000001,
+  "tp": 1.491,
+  "tpSrc": "WH",
+  "slPct": 16.16,
+  "gainPct": 19.86,
+  "rr": 1.23,
+  "signalTime": 1796179500000,
+  "status": "pending",
+  "createdAt": 1796179532408
+ },
+ {
+  "id": "WLFIUSDT::ChoCh::1796179500000",
+  "symbol": "WLFIUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0148,
+  "sl": 0.013600000000000001,
+  "tp": 0.0169,
+  "tpSrc": "WH",
+  "slPct": 8.11,
+  "gainPct": 14.19,
+  "rr": 1.75,
+  "signalTime": 1796179500000,
+  "status": "pending",
+  "createdAt": 1796179532408
  }
 ]
