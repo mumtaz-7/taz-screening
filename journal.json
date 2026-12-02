@@ -29693,8 +29693,12 @@
   "gainPct": 19.86,
   "rr": 1.23,
   "signalTime": 1796179500000,
-  "status": "pending",
-  "createdAt": 1796179532408
+  "status": "open",
+  "createdAt": 1796179532408,
+  "fillTime": 1796179500000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "WLFIUSDT::ChoCh::1796179500000",
@@ -29708,7 +29712,11 @@
   "gainPct": 14.19,
   "rr": 1.75,
   "signalTime": 1796179500000,
-  "status": "pending",
-  "createdAt": 1796179532408
+  "status": "open",
+  "createdAt": 1796179532408,
+  "fillTime": 1796179500000,
+  "notified": [
+   "open"
+  ]
  }
 ]
