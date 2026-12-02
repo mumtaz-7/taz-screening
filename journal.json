@@ -29808,7 +29808,8 @@
   "rr": 1.13,
   "signalTime": 1796202900000,
   "status": "pending",
-  "createdAt": 1796202934583
+  "createdAt": 1796202934583,
+  "notified": []
  },
  {
   "id": "RESOLVUSDT::BoS::1796202900000",
@@ -29823,6 +29824,7 @@
   "rr": 2.69,
   "signalTime": 1796202900000,
   "status": "pending",
-  "createdAt": 1796202934583
+  "createdAt": 1796202934583,
+  "notified": []
  }
 ]
