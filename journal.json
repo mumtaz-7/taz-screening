@@ -29778,12 +29778,15 @@
   "gainPct": 12.64,
   "rr": 2.67,
   "signalTime": 1796184900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796184932411,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796191200000
+  "fillTime": 1796191200000,
+  "R": 2.67,
+  "resolvedTime": 1796229900000
  },
  {
   "id": "ATUSDT::ChoCh::1796197500000",
@@ -29819,12 +29822,15 @@
   "gainPct": 9.5,
   "rr": 1.13,
   "signalTime": 1796202900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796202934583,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796204700000
+  "fillTime": 1796204700000,
+  "R": 1.13,
+  "resolvedTime": 1796229900000
  },
  {
   "id": "RESOLVUSDT::BoS::1796202900000",
