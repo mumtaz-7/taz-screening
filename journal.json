@@ -29693,12 +29693,15 @@
   "gainPct": 19.86,
   "rr": 1.23,
   "signalTime": 1796179500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796179532408,
   "fillTime": 1796179500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796208300000
  },
  {
   "id": "WLFIUSDT::ChoCh::1796179500000",
