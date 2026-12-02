@@ -29838,12 +29838,15 @@
   "gainPct": 9.88,
   "rr": 2.69,
   "signalTime": 1796202900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796202934583,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796214600000
+  "fillTime": 1796214600000,
+  "R": -1,
+  "resolvedTime": 1796216400000
  },
  {
   "id": "ANIMEUSDT::BoS::1796212800000",
