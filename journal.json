@@ -29863,5 +29863,20 @@
   "status": "pending",
   "createdAt": 1796212851455,
   "notified": []
+ },
+ {
+  "id": "RAREUSDT::BoS::1796220900000",
+  "symbol": "RAREUSDT",
+  "setup": "BoS",
+  "entry": 0.0114,
+  "sl": 0.010349999999999998,
+  "tp": 0.01377,
+  "tpSrc": "WH",
+  "slPct": 9.21,
+  "gainPct": 20.79,
+  "rr": 2.26,
+  "signalTime": 1796220900000,
+  "status": "pending",
+  "createdAt": 1796220933014
  }
 ]
