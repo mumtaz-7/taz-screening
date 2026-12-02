@@ -1,6 +1,7 @@
 {
   "ready": [
-    "ATUSDT::ChoCh"
+    "MARSCOINUSDT::BoS",
+    "RESOLVUSDT::BoS"
   ],
-  "at": "2026-12-02T09:00:43.573Z"
+  "at": "2026-12-02T09:15:34.582Z"
 }
