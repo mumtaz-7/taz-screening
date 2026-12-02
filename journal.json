@@ -29731,9 +29731,12 @@
   "gainPct": 26.71,
   "rr": 2.08,
   "signalTime": 1796183100000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796183131580,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796193000000
  },
  {
   "id": "BERAUSDT::ChoCh::1796184000000",
