@@ -29807,9 +29807,12 @@
   "gainPct": 9.5,
   "rr": 1.13,
   "signalTime": 1796202900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796202934583,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796204700000
  },
  {
   "id": "RESOLVUSDT::BoS::1796202900000",
