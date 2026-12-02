@@ -29838,9 +29838,12 @@
   "gainPct": 9.88,
   "rr": 2.69,
   "signalTime": 1796202900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796202934583,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796214600000
  },
  {
   "id": "ANIMEUSDT::BoS::1796212800000",
