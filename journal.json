@@ -29732,6 +29732,22 @@
   "rr": 2.08,
   "signalTime": 1796183100000,
   "status": "pending",
-  "createdAt": 1796183131580
+  "createdAt": 1796183131580,
+  "notified": []
+ },
+ {
+  "id": "BERAUSDT::ChoCh::1796184000000",
+  "symbol": "BERAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0837,
+  "sl": 0.07919999999999999,
+  "tp": 0.0998,
+  "tpSrc": "WH",
+  "slPct": 5.38,
+  "gainPct": 19.24,
+  "rr": 3.58,
+  "signalTime": 1796184000000,
+  "status": "pending",
+  "createdAt": 1796184044589
  }
 ]

@@ -1,8 +1,9 @@
 {
   "ready": [
+    "BERAUSDT::ChoCh",
     "EULUSDT::BoS",
     "VANAUSDT::ChoCh",
     "WLFIUSDT::ChoCh"
   ],
-  "at": "2026-12-02T03:45:31.579Z"
+  "at": "2026-12-02T04:00:44.588Z"
 }
