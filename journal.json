@@ -29797,12 +29797,15 @@
   "gainPct": 12,
   "rr": 2.8,
   "signalTime": 1796197500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796197534009,
   "fillTime": 1796197500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796211900000
  },
  {
   "id": "MARSCOINUSDT::BoS::1796202900000",
@@ -29838,5 +29841,20 @@
   "status": "pending",
   "createdAt": 1796202934583,
   "notified": []
+ },
+ {
+  "id": "ANIMEUSDT::BoS::1796212800000",
+  "symbol": "ANIMEUSDT",
+  "setup": "BoS",
+  "entry": 0.002291,
+  "sl": 0.0022190000000000005,
+  "tp": 0.003028,
+  "tpSrc": "WH",
+  "slPct": 3.14,
+  "gainPct": 32.17,
+  "rr": 10.24,
+  "signalTime": 1796212800000,
+  "status": "pending",
+  "createdAt": 1796212851455
  }
 ]
