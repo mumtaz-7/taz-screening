@@ -29860,9 +29860,12 @@
   "gainPct": 32.17,
   "rr": 10.24,
   "signalTime": 1796212800000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796212851455,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796225400000
  },
  {
   "id": "RAREUSDT::BoS::1796220900000",
