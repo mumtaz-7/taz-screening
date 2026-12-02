@@ -29913,5 +29913,20 @@
    "open"
   ],
   "fillTime": 1796223600000
+ },
+ {
+  "id": "MARSCOINUSDT::BoS::1796233500000",
+  "symbol": "MARSCOINUSDT",
+  "setup": "BoS",
+  "entry": 0.0374,
+  "sl": 0.033949999999999994,
+  "tp": 0.0423,
+  "tpSrc": "WH",
+  "slPct": 9.22,
+  "gainPct": 13.1,
+  "rr": 1.42,
+  "signalTime": 1796233500000,
+  "status": "pending",
+  "createdAt": 1796233534575
  }
 ]
