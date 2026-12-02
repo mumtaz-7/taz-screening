@@ -29750,12 +29750,15 @@
   "gainPct": 19.24,
   "rr": 3.58,
   "signalTime": 1796184000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796184044589,
   "fillTime": 1796184000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796206500000
  },
  {
   "id": "MARSCOINUSDT::ChoCh::1796184900000",
