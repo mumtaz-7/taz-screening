@@ -29933,5 +29933,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "NEARUSDT::ChoCh::1796244300000",
+  "symbol": "NEARUSDT",
+  "setup": "ChoCh",
+  "entry": 3.145,
+  "sl": 3.049,
+  "tp": 3.373,
+  "tpSrc": "WH",
+  "slPct": 3.05,
+  "gainPct": 7.25,
+  "rr": 2.38,
+  "signalTime": 1796244300000,
+  "status": "pending",
+  "createdAt": 1796244335173
  }
 ]
