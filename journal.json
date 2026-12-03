@@ -30034,5 +30034,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "NEARUSDT::ChoCh::1796308200000",
+  "symbol": "NEARUSDT",
+  "setup": "ChoCh",
+  "entry": 3.184,
+  "sl": 2.9215,
+  "tp": 3.455,
+  "tpSrc": "WH",
+  "slPct": 8.24,
+  "gainPct": 8.51,
+  "rr": 1.03,
+  "signalTime": 1796308200000,
+  "status": "pending",
+  "createdAt": 1796308239734
  }
 ]
