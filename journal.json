@@ -29996,5 +29996,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796278500000
+ },
+ {
+  "id": "VANAUSDT::ChoCh::1796293800000",
+  "symbol": "VANAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.683,
+  "sl": 0.632,
+  "tp": 0.7789999999999999,
+  "tpSrc": "EQ",
+  "slPct": 7.47,
+  "gainPct": 14.06,
+  "rr": 1.88,
+  "signalTime": 1796293800000,
+  "status": "pending",
+  "createdAt": 1796293840133
  }
 ]
