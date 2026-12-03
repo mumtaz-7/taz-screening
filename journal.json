@@ -29389,12 +29389,15 @@
   "gainPct": 12.75,
   "rr": 1.57,
   "signalTime": 1796016600000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796016639733,
   "fillTime": 1796016600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.57,
+  "resolvedTime": 1796313600000
  },
  {
   "id": "SENTUSDT::ChoCh::1796052600000",
