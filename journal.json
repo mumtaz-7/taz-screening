@@ -29959,5 +29959,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "VANAUSDT::ChoCh::1796259600000",
+  "symbol": "VANAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.694,
+  "sl": 0.6595000000000001,
+  "tp": 0.7789999999999999,
+  "tpSrc": "EQ",
+  "slPct": 4.97,
+  "gainPct": 12.25,
+  "rr": 2.46,
+  "signalTime": 1796259600000,
+  "status": "pending",
+  "createdAt": 1796259646497
  }
 ]
