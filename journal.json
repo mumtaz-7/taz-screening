@@ -30073,8 +30073,12 @@
   "gainPct": 26.26,
   "rr": 3.13,
   "signalTime": 1796346900000,
-  "status": "pending",
-  "createdAt": 1796346933653
+  "status": "open",
+  "createdAt": 1796346933653,
+  "fillTime": 1796346900000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "CKBUSDT::ChoCh::1796346900000",
@@ -30089,6 +30093,7 @@
   "rr": 2.42,
   "signalTime": 1796346900000,
   "status": "pending",
-  "createdAt": 1796346933653
+  "createdAt": 1796346933653,
+  "notified": []
  }
 ]
