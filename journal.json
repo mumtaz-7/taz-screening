@@ -30040,12 +30040,15 @@
   "gainPct": 9.36,
   "rr": 1.13,
   "signalTime": 1796299200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796299249940,
   "fillTime": 1796299200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796407200000
  },
  {
   "id": "NEARUSDT::ChoCh::1796308200000",
