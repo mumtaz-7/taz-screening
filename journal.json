@@ -30098,5 +30098,20 @@
    "open"
   ],
   "fillTime": 1796363100000
+ },
+ {
+  "id": "ALGOUSDT::ChoCh::1796370300000",
+  "symbol": "ALGOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0983,
+  "sl": 0.09245,
+  "tp": 0.1109,
+  "tpSrc": "WH",
+  "slPct": 5.95,
+  "gainPct": 12.82,
+  "rr": 2.15,
+  "signalTime": 1796370300000,
+  "status": "pending",
+  "createdAt": 1796370332420
  }
 ]
