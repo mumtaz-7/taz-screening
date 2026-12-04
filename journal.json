@@ -30146,11 +30146,29 @@
   "gainPct": 41.09,
   "rr": 17.07,
   "signalTime": 1796387400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796387443895,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796388300000
+  "fillTime": 1796388300000,
+  "R": -1,
+  "resolvedTime": 1796394600000
+ },
+ {
+  "id": "ONEUSDT::BoS::1796396400000",
+  "symbol": "ONEUSDT",
+  "setup": "BoS",
+  "entry": 0.000926,
+  "sl": 0.000887,
+  "tp": 0.001033,
+  "tpSrc": "OB",
+  "slPct": 4.21,
+  "gainPct": 11.56,
+  "rr": 2.74,
+  "signalTime": 1796396400000,
+  "status": "pending",
+  "createdAt": 1796396444729
  }
 ]
