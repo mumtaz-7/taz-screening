@@ -30060,5 +30060,35 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "BREVUSDT::BoS::1796346900000",
+  "symbol": "BREVUSDT",
+  "setup": "BoS",
+  "entry": 0.0537,
+  "sl": 0.04920000000000001,
+  "tp": 0.0678,
+  "tpSrc": "WH",
+  "slPct": 8.38,
+  "gainPct": 26.26,
+  "rr": 3.13,
+  "signalTime": 1796346900000,
+  "status": "pending",
+  "createdAt": 1796346933653
+ },
+ {
+  "id": "CKBUSDT::ChoCh::1796346900000",
+  "symbol": "CKBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.000925,
+  "sl": 0.0008365,
+  "tp": 0.001139,
+  "tpSrc": "WH",
+  "slPct": 9.57,
+  "gainPct": 23.14,
+  "rr": 2.42,
+  "signalTime": 1796346900000,
+  "status": "pending",
+  "createdAt": 1796346933653
  }
 ]
