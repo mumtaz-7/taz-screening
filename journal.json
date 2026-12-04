@@ -30131,6 +30131,22 @@
   "rr": 2.06,
   "signalTime": 1796386500000,
   "status": "pending",
-  "createdAt": 1796386533230
+  "createdAt": 1796386533230,
+  "notified": []
+ },
+ {
+  "id": "PORTALUSDT::BoS::1796387400000",
+  "symbol": "PORTALUSDT",
+  "setup": "BoS",
+  "entry": 0.01122,
+  "sl": 0.010949999999999998,
+  "tp": 0.01583,
+  "tpSrc": "OB",
+  "slPct": 2.41,
+  "gainPct": 41.09,
+  "rr": 17.07,
+  "signalTime": 1796387400000,
+  "status": "pending",
+  "createdAt": 1796387443895
  }
 ]
