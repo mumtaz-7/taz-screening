@@ -29521,12 +29521,15 @@
   "gainPct": 11.46,
   "rr": 3.86,
   "signalTime": 1796094000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796094044772,
   "fillTime": 1796094000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796399100000
  },
  {
   "id": "BEAMXUSDT::BoS::1796100300000",
@@ -29540,12 +29543,15 @@
   "gainPct": 10.73,
   "rr": 2.73,
   "signalTime": 1796100300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796100332218,
   "fillTime": 1796100300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796399100000
  },
  {
   "id": "YBUSDT::BoS::1796103000000",
@@ -30130,9 +30136,12 @@
   "gainPct": 31.19,
   "rr": 2.06,
   "signalTime": 1796386500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796386533230,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796399100000
  },
  {
   "id": "PORTALUSDT::BoS::1796387400000",
@@ -30168,11 +30177,14 @@
   "gainPct": 11.56,
   "rr": 2.74,
   "signalTime": 1796396400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796396444729,
   "fillTime": 1796396400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796399100000
  }
 ]
