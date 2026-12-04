@@ -30117,5 +30117,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "STRKUSDT::ChoCh::1796386500000",
+  "symbol": "STRKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.03373,
+  "sl": 0.028614999999999998,
+  "tp": 0.04425,
+  "tpSrc": "WH",
+  "slPct": 15.16,
+  "gainPct": 31.19,
+  "rr": 2.06,
+  "signalTime": 1796386500000,
+  "status": "pending",
+  "createdAt": 1796386533230
  }
 ]

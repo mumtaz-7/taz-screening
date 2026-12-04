@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:00:44.146Z",
+  "updatedAt": "2026-12-04T12:15:33.495Z",
   "all": {
     "n": 1055,
     "wins": 244,
@@ -25,8 +25,8 @@
     "avgWin": 2.67
   },
   "open": 8,
-  "pending": 0,
+  "pending": 1,
   "void": 326,
   "expired": 18,
-  "totalSignals": 1407
+  "totalSignals": 1408
 }
