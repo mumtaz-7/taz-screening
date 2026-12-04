@@ -29568,12 +29568,15 @@
   "gainPct": 24.54,
   "rr": 3.16,
   "signalTime": 1796103000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796103037706,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796103900000
+  "fillTime": 1796103900000,
+  "R": -1,
+  "resolvedTime": 1796425200000
  },
  {
   "id": "ENSOUSDT::BoS::1796104800000",
