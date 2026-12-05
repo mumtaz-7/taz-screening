@@ -30204,5 +30204,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796399100000
+ },
+ {
+  "id": "STRKUSDT::BoS::1796445900000",
+  "symbol": "STRKUSDT",
+  "setup": "BoS",
+  "entry": 0.03562,
+  "sl": 0.03247,
+  "tp": 0.03878,
+  "tpSrc": "WH",
+  "slPct": 8.84,
+  "gainPct": 8.87,
+  "rr": 1,
+  "signalTime": 1796445900000,
+  "status": "pending",
+  "createdAt": 1796445932760
  }
 ]
