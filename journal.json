@@ -30265,5 +30265,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SUSDT::ChoCh::1796507100000",
+  "symbol": "SUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02337,
+  "sl": 0.021645,
+  "tp": 0.0271,
+  "tpSrc": "OB",
+  "slPct": 7.38,
+  "gainPct": 15.96,
+  "rr": 2.16,
+  "signalTime": 1796507100000,
+  "status": "pending",
+  "createdAt": 1796507130434
  }
 ]
