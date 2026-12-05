@@ -30246,5 +30246,20 @@
    "open"
   ],
   "fillTime": 1796457600000
+ },
+ {
+  "id": "EULUSDT::ChoCh::1796475600000",
+  "symbol": "EULUSDT",
+  "setup": "ChoCh",
+  "entry": 0.83,
+  "sl": 0.7490000000000001,
+  "tp": 0.922,
+  "tpSrc": "WH",
+  "slPct": 9.76,
+  "gainPct": 11.08,
+  "rr": 1.14,
+  "signalTime": 1796475600000,
+  "status": "pending",
+  "createdAt": 1796475647493
  }
 ]
