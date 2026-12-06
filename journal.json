@@ -30555,9 +30555,12 @@
   "gainPct": 7.19,
   "rr": 1.58,
   "signalTime": 1796568300000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796568331933,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "TIAUSDT::BoS::1796573700000",
