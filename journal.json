@@ -30440,5 +30440,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "牛来USDT::ChoCh::1796554800000",
+  "symbol": "牛来USDT",
+  "setup": "ChoCh",
+  "entry": 0.03238,
+  "sl": 0.030744999999999998,
+  "tp": 0.03683,
+  "tpSrc": "OB",
+  "slPct": 5.05,
+  "gainPct": 13.74,
+  "rr": 2.72,
+  "signalTime": 1796554800000,
+  "status": "pending",
+  "createdAt": 1796554847696
  }
 ]
