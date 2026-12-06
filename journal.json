@@ -30397,7 +30397,8 @@
   "rr": 1.55,
   "signalTime": 1796549400000,
   "status": "pending",
-  "createdAt": 1796549438769
+  "createdAt": 1796549438769,
+  "notified": []
  },
  {
   "id": "HBARUSDT::BoS::1796549400000",
@@ -30412,6 +30413,22 @@
   "rr": 4.42,
   "signalTime": 1796549400000,
   "status": "pending",
-  "createdAt": 1796549438769
+  "createdAt": 1796549438769,
+  "notified": []
+ },
+ {
+  "id": "ZKUSDT::ChoCh::1796550300000",
+  "symbol": "ZKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00627,
+  "sl": 0.005745,
+  "tp": 0.00711,
+  "tpSrc": "WH",
+  "slPct": 8.37,
+  "gainPct": 13.4,
+  "rr": 1.6,
+  "signalTime": 1796550300000,
+  "status": "pending",
+  "createdAt": 1796550330693
  }
 ]

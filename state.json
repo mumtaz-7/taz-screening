@@ -2,7 +2,8 @@
   "ready": [
     "ALGOUSDT::BoS",
     "HBARUSDT::BoS",
-    "MMTUSDT::BoS"
+    "MMTUSDT::BoS",
+    "ZKUSDT::ChoCh"
   ],
-  "at": "2026-12-06T09:30:38.768Z"
+  "at": "2026-12-06T09:45:30.693Z"
 }
