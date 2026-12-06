@@ -1,8 +1,6 @@
 {
   "ready": [
-    "CKBUSDT::ChoCh",
-    "TIAUSDT::BoS",
-    "ZKUSDT::BoS"
+    "CKBUSDT::ChoCh"
   ],
-  "at": "2026-12-06T17:30:39.687Z"
+  "at": "2026-12-06T17:45:33.189Z"
 }
