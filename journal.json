@@ -30511,7 +30511,26 @@
   "gainPct": 10.78,
   "rr": 1.12,
   "signalTime": 1796561100000,
+  "status": "open",
+  "createdAt": 1796561137393,
+  "fillTime": 1796561100000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "EULUSDT::BoS::1796562000000",
+  "symbol": "EULUSDT",
+  "setup": "BoS",
+  "entry": 0.795,
+  "sl": 0.768,
+  "tp": 1.033,
+  "tpSrc": "OB",
+  "slPct": 3.4,
+  "gainPct": 29.94,
+  "rr": 8.81,
+  "signalTime": 1796562000000,
   "status": "pending",
-  "createdAt": 1796561137393
+  "createdAt": 1796562046820
  }
 ]
