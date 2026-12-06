@@ -30472,9 +30472,12 @@
   "gainPct": 21.45,
   "rr": 1.81,
   "signalTime": 1796555700000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796555732241,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796557500000
  },
  {
   "id": "RAYUSDT::BoS::1796557500000",
@@ -30488,7 +30491,12 @@
   "gainPct": 11.13,
   "rr": 3.89,
   "signalTime": 1796557500000,
-  "status": "pending",
-  "createdAt": 1796557532261
+  "status": "void",
+  "createdAt": 1796557532261,
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1796557500000,
+  "notified": [
+   "void"
+  ]
  }
 ]
