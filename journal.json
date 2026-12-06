@@ -30475,5 +30475,20 @@
   "status": "pending",
   "createdAt": 1796555732241,
   "notified": []
+ },
+ {
+  "id": "RAYUSDT::BoS::1796557500000",
+  "symbol": "RAYUSDT",
+  "setup": "BoS",
+  "entry": 1.1174,
+  "sl": 1.0854500000000002,
+  "tp": 1.2418,
+  "tpSrc": "WH",
+  "slPct": 2.86,
+  "gainPct": 11.13,
+  "rr": 3.89,
+  "signalTime": 1796557500000,
+  "status": "pending",
+  "createdAt": 1796557532261
  }
 ]
