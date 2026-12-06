@@ -30240,12 +30240,15 @@
   "gainPct": 25.16,
   "rr": 2.42,
   "signalTime": 1796451300000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796451335962,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796457600000
+  "fillTime": 1796457600000,
+  "R": 2.42,
+  "resolvedTime": 1796523300000
  },
  {
   "id": "EULUSDT::ChoCh::1796475600000",
@@ -30297,8 +30300,12 @@
   "gainPct": 14.53,
   "rr": 1.04,
   "signalTime": 1796521500000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796521529366,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1796523300000
  }
 ]
