@@ -30634,5 +30634,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ERAUSDT::BoS::1796585400000",
+  "symbol": "ERAUSDT",
+  "setup": "BoS",
+  "entry": 0.0448,
+  "sl": 0.0433,
+  "tp": 0.0583,
+  "tpSrc": "WH",
+  "slPct": 3.35,
+  "gainPct": 30.13,
+  "rr": 9,
+  "signalTime": 1796585400000,
+  "status": "pending",
+  "createdAt": 1796585445113
  }
 ]
