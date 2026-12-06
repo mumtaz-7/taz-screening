@@ -30498,5 +30498,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "ZROUSDT::BoS::1796561100000",
+  "symbol": "ZROUSDT",
+  "setup": "BoS",
+  "entry": 0.733,
+  "sl": 0.6625000000000001,
+  "tp": 0.812,
+  "tpSrc": "OB",
+  "slPct": 9.62,
+  "gainPct": 10.78,
+  "rr": 1.12,
+  "signalTime": 1796561100000,
+  "status": "pending",
+  "createdAt": 1796561137393
  }
 ]
