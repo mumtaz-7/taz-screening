@@ -30284,5 +30284,20 @@
   "status": "pending",
   "createdAt": 1796507130434,
   "notified": []
+ },
+ {
+  "id": "EULUSDT::ChoCh::1796521500000",
+  "symbol": "EULUSDT",
+  "setup": "ChoCh",
+  "entry": 0.805,
+  "sl": 0.6924999999999999,
+  "tp": 0.922,
+  "tpSrc": "WH",
+  "slPct": 13.98,
+  "gainPct": 14.53,
+  "rr": 1.04,
+  "signalTime": 1796521500000,
+  "status": "pending",
+  "createdAt": 1796521529366
  }
 ]
