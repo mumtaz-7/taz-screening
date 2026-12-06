@@ -30345,5 +30345,20 @@
   "status": "pending",
   "createdAt": 1796543131815,
   "notified": []
+ },
+ {
+  "id": "牛来USDT::BoS::1796544900000",
+  "symbol": "牛来USDT",
+  "setup": "BoS",
+  "entry": 0.03201,
+  "sl": 0.031110000000000002,
+  "tp": 0.03683,
+  "tpSrc": "OB",
+  "slPct": 2.81,
+  "gainPct": 15.06,
+  "rr": 5.36,
+  "signalTime": 1796544900000,
+  "status": "pending",
+  "createdAt": 1796544932333
  }
 ]
