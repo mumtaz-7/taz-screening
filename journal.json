@@ -30383,5 +30383,35 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ALGOUSDT::BoS::1796549400000",
+  "symbol": "ALGOUSDT",
+  "setup": "BoS",
+  "entry": 0.1231,
+  "sl": 0.1147,
+  "tp": 0.1361,
+  "tpSrc": "WH",
+  "slPct": 6.82,
+  "gainPct": 10.56,
+  "rr": 1.55,
+  "signalTime": 1796549400000,
+  "status": "pending",
+  "createdAt": 1796549438769
+ },
+ {
+  "id": "HBARUSDT::BoS::1796549400000",
+  "symbol": "HBARUSDT",
+  "setup": "BoS",
+  "entry": 0.04921,
+  "sl": 0.04781500000000001,
+  "tp": 0.05537,
+  "tpSrc": "WH",
+  "slPct": 2.83,
+  "gainPct": 12.52,
+  "rr": 4.42,
+  "signalTime": 1796549400000,
+  "status": "pending",
+  "createdAt": 1796549438769
  }
 ]

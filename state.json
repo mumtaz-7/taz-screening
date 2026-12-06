@@ -1,7 +1,8 @@
 {
   "ready": [
-    "MMTUSDT::BoS",
-    "牛来USDT::BoS"
+    "ALGOUSDT::BoS",
+    "HBARUSDT::BoS",
+    "MMTUSDT::BoS"
   ],
-  "at": "2026-12-06T09:15:31.644Z"
+  "at": "2026-12-06T09:30:38.768Z"
 }
