@@ -30571,8 +30571,12 @@
   "gainPct": 13.92,
   "rr": 3.05,
   "signalTime": 1796573700000,
-  "status": "pending",
-  "createdAt": 1796573735094
+  "status": "open",
+  "createdAt": 1796573735094,
+  "fillTime": 1796573700000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "ZKUSDT::BoS::1796573700000",
@@ -30586,7 +30590,26 @@
   "gainPct": 15.42,
   "rr": 2.35,
   "signalTime": 1796573700000,
+  "status": "open",
+  "createdAt": 1796573735094,
+  "fillTime": 1796573700000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "CKBUSDT::ChoCh::1796574600000",
+  "symbol": "CKBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.001549,
+  "sl": 0.00145,
+  "tp": 0.00213,
+  "tpSrc": "WH",
+  "slPct": 6.39,
+  "gainPct": 37.51,
+  "rr": 5.87,
+  "signalTime": 1796574600000,
   "status": "pending",
-  "createdAt": 1796573735094
+  "createdAt": 1796574639158
  }
 ]
