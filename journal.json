@@ -30342,9 +30342,12 @@
   "gainPct": 15.83,
   "rr": 2.64,
   "signalTime": 1796543100000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796543131815,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796563800000
  },
  {
   "id": "牛来USDT::BoS::1796544900000",
