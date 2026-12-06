@@ -30399,12 +30399,15 @@
   "gainPct": 10.56,
   "rr": 1.55,
   "signalTime": 1796549400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796549438769,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796550300000
+  "fillTime": 1796550300000,
+  "R": 1.55,
+  "resolvedTime": 1796572800000
  },
  {
   "id": "HBARUSDT::BoS::1796549400000",
@@ -30555,5 +30558,35 @@
   "status": "pending",
   "createdAt": 1796568331933,
   "notified": []
+ },
+ {
+  "id": "TIAUSDT::BoS::1796573700000",
+  "symbol": "TIAUSDT",
+  "setup": "BoS",
+  "entry": 0.26,
+  "sl": 0.24814999999999998,
+  "tp": 0.2962,
+  "tpSrc": "OB",
+  "slPct": 4.56,
+  "gainPct": 13.92,
+  "rr": 3.05,
+  "signalTime": 1796573700000,
+  "status": "pending",
+  "createdAt": 1796573735094
+ },
+ {
+  "id": "ZKUSDT::BoS::1796573700000",
+  "symbol": "ZKUSDT",
+  "setup": "BoS",
+  "entry": 0.00616,
+  "sl": 0.005755000000000001,
+  "tp": 0.00711,
+  "tpSrc": "WH",
+  "slPct": 6.57,
+  "gainPct": 15.42,
+  "rr": 2.35,
+  "signalTime": 1796573700000,
+  "status": "pending",
+  "createdAt": 1796573735094
  }
 ]
