@@ -30654,5 +30654,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1796586300000
+ },
+ {
+  "id": "ETHUSDT::BoS::1796588100000",
+  "symbol": "ETHUSDT",
+  "setup": "BoS",
+  "entry": 1449.31,
+  "sl": 1428.4300000000003,
+  "tp": 1553.75,
+  "tpSrc": "OB",
+  "slPct": 1.44,
+  "gainPct": 7.21,
+  "rr": 5,
+  "signalTime": 1796588100000,
+  "status": "pending",
+  "createdAt": 1796588134027
  }
 ]
