@@ -30307,5 +30307,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1796523300000
+ },
+ {
+  "id": "AEROUSDT::BoS::1796527800000",
+  "symbol": "AEROUSDT",
+  "setup": "BoS",
+  "entry": 0.3163,
+  "sl": 0.30835,
+  "tp": 0.3403,
+  "tpSrc": "OB",
+  "slPct": 2.51,
+  "gainPct": 7.59,
+  "rr": 3.02,
+  "signalTime": 1796527800000,
+  "status": "pending",
+  "createdAt": 1796527836199
  }
 ]
