@@ -30612,12 +30612,15 @@
   "gainPct": 37.51,
   "rr": 5.87,
   "signalTime": 1796574600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796574639158,
   "fillTime": 1796574600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796591700000
  },
  {
   "id": "CKBUSDT::BoS::1796580900000",
@@ -30631,12 +30634,15 @@
   "gainPct": 34.72,
   "rr": 3.73,
   "signalTime": 1796580900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796580932253,
   "fillTime": 1796580900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796591700000
  },
  {
   "id": "ERAUSDT::BoS::1796585400000",
