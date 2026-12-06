@@ -30284,9 +30284,12 @@
   "gainPct": 15.96,
   "rr": 2.16,
   "signalTime": 1796507100000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796507130434,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "EULUSDT::ChoCh::1796521500000",
