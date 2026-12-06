@@ -30396,9 +30396,12 @@
   "gainPct": 10.56,
   "rr": 1.55,
   "signalTime": 1796549400000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796549438769,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796550300000
  },
  {
   "id": "HBARUSDT::BoS::1796549400000",
@@ -30412,9 +30415,12 @@
   "gainPct": 12.52,
   "rr": 4.42,
   "signalTime": 1796549400000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796549438769,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796550300000
  },
  {
   "id": "ZKUSDT::ChoCh::1796550300000",
@@ -30428,7 +30434,11 @@
   "gainPct": 13.4,
   "rr": 1.6,
   "signalTime": 1796550300000,
-  "status": "pending",
-  "createdAt": 1796550330693
+  "status": "open",
+  "createdAt": 1796550330693,
+  "fillTime": 1796550300000,
+  "notified": [
+   "open"
+  ]
  }
 ]
