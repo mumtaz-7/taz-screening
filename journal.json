@@ -30329,5 +30329,20 @@
    "open"
   ],
   "fillTime": 1796530500000
+ },
+ {
+  "id": "ZROUSDT::ChoCh::1796543100000",
+  "symbol": "ZROUSDT",
+  "setup": "ChoCh",
+  "entry": 0.701,
+  "sl": 0.659,
+  "tp": 0.812,
+  "tpSrc": "OB",
+  "slPct": 5.99,
+  "gainPct": 15.83,
+  "rr": 2.64,
+  "signalTime": 1796543100000,
+  "status": "pending",
+  "createdAt": 1796543131815
  }
 ]
