@@ -30615,5 +30615,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "CKBUSDT::BoS::1796580900000",
+  "symbol": "CKBUSDT",
+  "setup": "BoS",
+  "entry": 0.001581,
+  "sl": 0.001434,
+  "tp": 0.00213,
+  "tpSrc": "WH",
+  "slPct": 9.3,
+  "gainPct": 34.72,
+  "rr": 3.73,
+  "signalTime": 1796580900000,
+  "status": "pending",
+  "createdAt": 1796580932253
  }
 ]

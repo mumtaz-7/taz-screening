@@ -1,4 +1,8 @@
 {
-  "ready": [],
-  "at": "2026-12-06T18:00:42.245Z"
+  "ready": [
+    "CKBUSDT::BoS",
+    "MARSCOINUSDT::BoS",
+    "ZKUSDT::BoS"
+  ],
+  "at": "2026-12-06T18:15:32.252Z"
 }
