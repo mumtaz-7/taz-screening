@@ -30831,5 +30831,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "METUSDT::BoS::1796625900000",
+  "symbol": "METUSDT",
+  "setup": "BoS",
+  "entry": 0.1608,
+  "sl": 0.15435,
+  "tp": 0.198,
+  "tpSrc": "WH",
+  "slPct": 4.01,
+  "gainPct": 23.13,
+  "rr": 5.77,
+  "signalTime": 1796625900000,
+  "status": "pending",
+  "createdAt": 1796625933711
  }
 ]

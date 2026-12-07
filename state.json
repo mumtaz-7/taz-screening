@@ -1,6 +1,7 @@
 {
   "ready": [
-    "MARSCOINUSDT::ChoCh"
+    "MARSCOINUSDT::ChoCh",
+    "METUSDT::BoS"
   ],
-  "at": "2026-12-07T06:30:38.809Z"
+  "at": "2026-12-07T06:45:33.710Z"
 }
