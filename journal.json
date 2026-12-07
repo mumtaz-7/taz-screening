@@ -30743,7 +30743,8 @@
   "rr": 3.07,
   "signalTime": 1796609700000,
   "status": "pending",
-  "createdAt": 1796609732325
+  "createdAt": 1796609732325,
+  "notified": []
  },
  {
   "id": "METUSDT::ChoCh::1796609700000",
@@ -30758,7 +30759,8 @@
   "rr": 8.95,
   "signalTime": 1796609700000,
   "status": "pending",
-  "createdAt": 1796609732325
+  "createdAt": 1796609732325,
+  "notified": []
  },
  {
   "id": "WBTCUSDT::ChoCh::1796609700000",
@@ -30773,6 +30775,7 @@
   "rr": 3.16,
   "signalTime": 1796609700000,
   "status": "pending",
-  "createdAt": 1796609732325
+  "createdAt": 1796609732325,
+  "notified": []
  }
 ]
