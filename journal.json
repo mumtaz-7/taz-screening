@@ -30799,12 +30799,15 @@
   "gainPct": 9.42,
   "rr": 3.97,
   "signalTime": 1796619600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796619650681,
   "fillTime": 1796619600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796649300000
  },
  {
   "id": "WBTCUSDT::BoS::1796620500000",
@@ -30906,5 +30909,20 @@
   "fillTime": 1796634900000,
   "R": -1,
   "resolvedTime": 1796641200000
+ },
+ {
+  "id": "ERAUSDT::BoS::1796650200000",
+  "symbol": "ERAUSDT",
+  "setup": "BoS",
+  "entry": 0.0527,
+  "sl": 0.04775,
+  "tp": 0.0626,
+  "tpSrc": "WH",
+  "slPct": 9.39,
+  "gainPct": 18.79,
+  "rr": 2,
+  "signalTime": 1796650200000,
+  "status": "pending",
+  "createdAt": 1796650238099
  }
 ]
