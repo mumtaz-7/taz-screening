@@ -30994,5 +30994,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "GUSDT::ChoCh::1796680800000",
+  "symbol": "GUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00236,
+  "sl": 0.0022849999999999997,
+  "tp": 0.00263,
+  "tpSrc": "EQ",
+  "slPct": 3.18,
+  "gainPct": 11.44,
+  "rr": 3.6,
+  "signalTime": 1796680800000,
+  "status": "pending",
+  "createdAt": 1796680844127
  }
 ]
