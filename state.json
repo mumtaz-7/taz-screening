@@ -1,4 +1,7 @@
 {
-  "ready": [],
-  "at": "2026-12-07T18:00:43.173Z"
+  "ready": [
+    "BTCUSDT::ChoCh",
+    "PROMUSDT::ChoCh"
+  ],
+  "at": "2026-12-07T18:30:42.301Z"
 }

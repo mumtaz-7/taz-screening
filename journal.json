@@ -30956,5 +30956,35 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BTCUSDT::ChoCh::1796668200000",
+  "symbol": "BTCUSDT",
+  "setup": "ChoCh",
+  "entry": 48088.88,
+  "sl": 45055.55,
+  "tp": 51986.25,
+  "tpSrc": "OB",
+  "slPct": 6.31,
+  "gainPct": 8.1,
+  "rr": 1.28,
+  "signalTime": 1796668200000,
+  "status": "pending",
+  "createdAt": 1796668242302
+ },
+ {
+  "id": "PROMUSDT::ChoCh::1796668200000",
+  "symbol": "PROMUSDT",
+  "setup": "ChoCh",
+  "entry": 4.822,
+  "sl": 4.5625,
+  "tp": 5.21,
+  "tpSrc": "WH",
+  "slPct": 5.38,
+  "gainPct": 8.05,
+  "rr": 1.5,
+  "signalTime": 1796668200000,
+  "status": "pending",
+  "createdAt": 1796668242302
  }
 ]
