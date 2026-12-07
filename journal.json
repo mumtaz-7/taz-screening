@@ -30824,12 +30824,15 @@
   "gainPct": 9.19,
   "rr": 3.79,
   "signalTime": 1796620500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796620535561,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796641200000
+  "fillTime": 1796641200000,
+  "R": -1,
+  "resolvedTime": 1796653800000
  },
  {
   "id": "MARSCOINUSDT::ChoCh::1796621400000",
@@ -30884,12 +30887,15 @@
   "gainPct": 8.19,
   "rr": 3.27,
   "signalTime": 1796631300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796631331309,
   "fillTime": 1796631300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796653800000
  },
  {
   "id": "BNBUSDT::ChoCh::1796633100000",
