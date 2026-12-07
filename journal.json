@@ -30937,5 +30937,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "AUSDT::ChoCh::1796658300000",
+  "symbol": "AUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0575,
+  "sl": 0.05255,
+  "tp": 0.0719,
+  "tpSrc": "WH",
+  "slPct": 8.61,
+  "gainPct": 25.04,
+  "rr": 2.91,
+  "signalTime": 1796658300000,
+  "status": "pending",
+  "createdAt": 1796658334864
  }
 ]
