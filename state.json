@@ -1,6 +1,7 @@
 {
   "ready": [
-    "BTCUSDT::BoS"
+    "BTCUSDT::BoS",
+    "WBTCUSDT::BoS"
   ],
-  "at": "2026-12-07T05:00:50.680Z"
+  "at": "2026-12-07T05:15:35.560Z"
 }

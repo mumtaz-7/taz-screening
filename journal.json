@@ -30790,7 +30790,26 @@
   "gainPct": 9.42,
   "rr": 3.97,
   "signalTime": 1796619600000,
+  "status": "open",
+  "createdAt": 1796619650681,
+  "fillTime": 1796619600000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "WBTCUSDT::BoS::1796620500000",
+  "symbol": "WBTCUSDT",
+  "setup": "BoS",
+  "entry": 47566.96,
+  "sl": 46414.524999999994,
+  "tp": 51938.77,
+  "tpSrc": "OB",
+  "slPct": 2.42,
+  "gainPct": 9.19,
+  "rr": 3.79,
+  "signalTime": 1796620500000,
   "status": "pending",
-  "createdAt": 1796619650681
+  "createdAt": 1796620535561
  }
 ]
