@@ -30729,5 +30729,50 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BTCUSDT::ChoCh::1796609700000",
+  "symbol": "BTCUSDT",
+  "setup": "ChoCh",
+  "entry": 46700,
+  "sl": 44978.165,
+  "tp": 51986.25,
+  "tpSrc": "OB",
+  "slPct": 3.69,
+  "gainPct": 11.32,
+  "rr": 3.07,
+  "signalTime": 1796609700000,
+  "status": "pending",
+  "createdAt": 1796609732325
+ },
+ {
+  "id": "METUSDT::ChoCh::1796609700000",
+  "symbol": "METUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1564,
+  "sl": 0.15175,
+  "tp": 0.198,
+  "tpSrc": "WH",
+  "slPct": 2.97,
+  "gainPct": 26.6,
+  "rr": 8.95,
+  "signalTime": 1796609700000,
+  "status": "pending",
+  "createdAt": 1796609732325
+ },
+ {
+  "id": "WBTCUSDT::ChoCh::1796609700000",
+  "symbol": "WBTCUSDT",
+  "setup": "ChoCh",
+  "entry": 46711.54,
+  "sl": 45055.75,
+  "tp": 51938.77,
+  "tpSrc": "OB",
+  "slPct": 3.54,
+  "gainPct": 11.19,
+  "rr": 3.16,
+  "signalTime": 1796609700000,
+  "status": "pending",
+  "createdAt": 1796609732325
  }
 ]
