@@ -30850,5 +30850,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SOLUSDT::BoS::1796631300000",
+  "symbol": "SOLUSDT",
+  "setup": "BoS",
+  "entry": 62.24,
+  "sl": 60.68000000000001,
+  "tp": 67.34,
+  "tpSrc": "OB",
+  "slPct": 2.51,
+  "gainPct": 8.19,
+  "rr": 3.27,
+  "signalTime": 1796631300000,
+  "status": "pending",
+  "createdAt": 1796631331309
  }
 ]
