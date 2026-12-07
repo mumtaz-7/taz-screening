@@ -30536,12 +30536,15 @@
   "gainPct": 29.94,
   "rr": 8.81,
   "signalTime": 1796562000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796562046820,
   "fillTime": 1796562000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796605200000
  },
  {
   "id": "PROMUSDT::BoS::1796568300000",
@@ -30698,11 +30701,14 @@
   "gainPct": 30.29,
   "rr": 8,
   "signalTime": 1796601600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796601646182,
   "fillTime": 1796601600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796605200000
  }
 ]
