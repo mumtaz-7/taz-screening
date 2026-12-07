@@ -1,9 +1,4 @@
 {
-  "ready": [
-    "BTCUSDT::ChoCh",
-    "METUSDT::ChoCh",
-    "TIAUSDT::BoS",
-    "WBTCUSDT::ChoCh"
-  ],
-  "at": "2026-12-07T03:30:35.268Z"
+  "ready": [],
+  "at": "2026-12-07T03:45:33.538Z"
 }
