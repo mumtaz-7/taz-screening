@@ -30685,5 +30685,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796596200000
+ },
+ {
+  "id": "XECUSDT::ChoCh::1796601600000",
+  "symbol": "XECUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00000515,
+  "sl": 0.000004955000000000001,
+  "tp": 0.00000671,
+  "tpSrc": "WH",
+  "slPct": 3.79,
+  "gainPct": 30.29,
+  "rr": 8,
+  "signalTime": 1796601600000,
+  "status": "pending",
+  "createdAt": 1796601646182
  }
 ]
