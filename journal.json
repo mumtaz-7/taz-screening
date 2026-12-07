@@ -30577,12 +30577,15 @@
   "gainPct": 13.92,
   "rr": 3.05,
   "signalTime": 1796573700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796573735094,
   "fillTime": 1796573700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796652900000
  },
  {
   "id": "ZKUSDT::BoS::1796573700000",
