@@ -30742,9 +30742,12 @@
   "gainPct": 11.32,
   "rr": 3.07,
   "signalTime": 1796609700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796609732325,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "METUSDT::ChoCh::1796609700000",
@@ -30758,9 +30761,12 @@
   "gainPct": 26.6,
   "rr": 8.95,
   "signalTime": 1796609700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796609732325,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "WBTCUSDT::ChoCh::1796609700000",
@@ -30774,9 +30780,12 @@
   "gainPct": 11.19,
   "rr": 3.16,
   "signalTime": 1796609700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796609732325,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "BTCUSDT::BoS::1796619600000",
@@ -30863,7 +30872,11 @@
   "gainPct": 8.19,
   "rr": 3.27,
   "signalTime": 1796631300000,
-  "status": "pending",
-  "createdAt": 1796631331309
+  "status": "open",
+  "createdAt": 1796631331309,
+  "fillTime": 1796631300000,
+  "notified": [
+   "open"
+  ]
  }
 ]
