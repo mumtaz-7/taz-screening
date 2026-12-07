@@ -30818,9 +30818,12 @@
   "gainPct": 9.19,
   "rr": 3.79,
   "signalTime": 1796620500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796620535561,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796641200000
  },
  {
   "id": "MARSCOINUSDT::ChoCh::1796621400000",
@@ -30891,11 +30894,14 @@
   "gainPct": 8.75,
   "rr": 4.11,
   "signalTime": 1796633100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796633132905,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796634900000
+  "fillTime": 1796634900000,
+  "R": -1,
+  "resolvedTime": 1796641200000
  }
 ]
