@@ -30825,7 +30825,11 @@
   "gainPct": 13.24,
   "rr": 2,
   "signalTime": 1796621400000,
-  "status": "pending",
-  "createdAt": 1796621439604
+  "status": "open",
+  "createdAt": 1796621439604,
+  "fillTime": 1796621400000,
+  "notified": [
+   "open"
+  ]
  }
 ]
