@@ -30969,8 +30969,12 @@
   "gainPct": 8.1,
   "rr": 1.28,
   "signalTime": 1796668200000,
-  "status": "pending",
-  "createdAt": 1796668242302
+  "status": "open",
+  "createdAt": 1796668242302,
+  "fillTime": 1796668200000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "PROMUSDT::ChoCh::1796668200000",
@@ -30984,7 +30988,11 @@
   "gainPct": 8.05,
   "rr": 1.5,
   "signalTime": 1796668200000,
-  "status": "pending",
-  "createdAt": 1796668242302
+  "status": "open",
+  "createdAt": 1796668242302,
+  "fillTime": 1796668200000,
+  "notified": [
+   "open"
+  ]
  }
 ]
