@@ -30777,5 +30777,20 @@
   "status": "pending",
   "createdAt": 1796609732325,
   "notified": []
+ },
+ {
+  "id": "BTCUSDT::BoS::1796619600000",
+  "symbol": "BTCUSDT",
+  "setup": "BoS",
+  "entry": 47509.5,
+  "sl": 46382.235,
+  "tp": 51986.25,
+  "tpSrc": "OB",
+  "slPct": 2.37,
+  "gainPct": 9.42,
+  "rr": 3.97,
+  "signalTime": 1796619600000,
+  "status": "pending",
+  "createdAt": 1796619650681
  }
 ]
