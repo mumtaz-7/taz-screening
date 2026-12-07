@@ -30837,12 +30837,15 @@
   "gainPct": 13.24,
   "rr": 2,
   "signalTime": 1796621400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796621439604,
   "fillTime": 1796621400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796646600000
  },
  {
   "id": "METUSDT::BoS::1796625900000",
