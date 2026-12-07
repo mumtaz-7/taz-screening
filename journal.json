@@ -30710,5 +30710,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796605200000
+ },
+ {
+  "id": "LTCUSDT::BoS::1796607000000",
+  "symbol": "LTCUSDT",
+  "setup": "BoS",
+  "entry": 34.83,
+  "sl": 33.42,
+  "tp": 38.15,
+  "tpSrc": "OB",
+  "slPct": 4.05,
+  "gainPct": 9.53,
+  "rr": 2.35,
+  "signalTime": 1796607000000,
+  "status": "pending",
+  "createdAt": 1796607041824
  }
 ]
