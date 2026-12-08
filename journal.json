@@ -31142,12 +31142,15 @@
   "gainPct": 16.32,
   "rr": 1.23,
   "signalTime": 1796706900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796706940769,
   "fillTime": 1796706900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796716800000
  },
  {
   "id": "WBTCUSDT::ChoCh::1796712300000",
