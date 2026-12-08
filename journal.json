@@ -31013,12 +31013,15 @@
   "gainPct": 11.44,
   "rr": 3.6,
   "signalTime": 1796680800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796680844127,
   "fillTime": 1796680800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796690700000
  },
  {
   "id": "BBUSDT::BoS::1796688900000",
