@@ -31231,5 +31231,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1796724000000
+ },
+ {
+  "id": "SOMIUSDT::BoS::1796734800000",
+  "symbol": "SOMIUSDT",
+  "setup": "BoS",
+  "entry": 0.1577,
+  "sl": 0.14450000000000002,
+  "tp": 0.1957,
+  "tpSrc": "WH",
+  "slPct": 8.37,
+  "gainPct": 24.1,
+  "rr": 2.88,
+  "signalTime": 1796734800000,
+  "status": "pending",
+  "createdAt": 1796734852341
  }
 ]
