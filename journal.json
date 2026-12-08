@@ -30517,12 +30517,15 @@
   "gainPct": 10.78,
   "rr": 1.12,
   "signalTime": 1796561100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796561137393,
   "fillTime": 1796561100000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796687100000
  },
  {
   "id": "EULUSDT::BoS::1796562000000",
