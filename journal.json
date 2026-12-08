@@ -31322,5 +31322,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ESPUSDT::ChoCh::1796766300000",
+  "symbol": "ESPUSDT",
+  "setup": "ChoCh",
+  "entry": 0.09048,
+  "sl": 0.08692499999999999,
+  "tp": 0.10109,
+  "tpSrc": "EQ",
+  "slPct": 3.93,
+  "gainPct": 11.73,
+  "rr": 2.98,
+  "signalTime": 1796766300000,
+  "status": "pending",
+  "createdAt": 1796766332724
  }
 ]
