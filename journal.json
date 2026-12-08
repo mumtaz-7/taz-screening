@@ -31214,12 +31214,15 @@
   "gainPct": 10.8,
   "rr": 5.38,
   "signalTime": 1796720400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796720446154,
   "fillTime": 1796720400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796742000000
  },
  {
   "id": "PORTALUSDT::BoS::1796723100000",
