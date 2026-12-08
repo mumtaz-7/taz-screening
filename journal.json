@@ -31303,5 +31303,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PENDLEUSDT::BoS::1796763600000",
+  "symbol": "PENDLEUSDT",
+  "setup": "BoS",
+  "entry": 0.961,
+  "sl": 0.913,
+  "tp": 1.091,
+  "tpSrc": "OB",
+  "slPct": 4.99,
+  "gainPct": 13.53,
+  "rr": 2.71,
+  "signalTime": 1796763600000,
+  "status": "pending",
+  "createdAt": 1796763646553
  }
 ]
