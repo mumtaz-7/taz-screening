@@ -31101,8 +31101,12 @@
   "gainPct": 12.64,
   "rr": 7.24,
   "signalTime": 1796706900000,
-  "status": "pending",
-  "createdAt": 1796706940769
+  "status": "open",
+  "createdAt": 1796706940769,
+  "fillTime": 1796706900000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "LINKUSDT::ChoCh::1796706900000",
@@ -31116,8 +31120,12 @@
   "gainPct": 11.2,
   "rr": 5.1,
   "signalTime": 1796706900000,
-  "status": "pending",
-  "createdAt": 1796706940769
+  "status": "open",
+  "createdAt": 1796706940769,
+  "fillTime": 1796706900000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "STRKUSDT::ChoCh::1796706900000",
@@ -31131,7 +31139,11 @@
   "gainPct": 16.32,
   "rr": 1.23,
   "signalTime": 1796706900000,
-  "status": "pending",
-  "createdAt": 1796706940769
+  "status": "open",
+  "createdAt": 1796706940769,
+  "fillTime": 1796706900000,
+  "notified": [
+   "open"
+  ]
  }
 ]
