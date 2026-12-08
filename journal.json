@@ -30427,12 +30427,15 @@
   "gainPct": 12.52,
   "rr": 4.42,
   "signalTime": 1796549400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796549438769,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796550300000
+  "fillTime": 1796550300000,
+  "R": -1,
+  "resolvedTime": 1796769900000
  },
  {
   "id": "ZKUSDT::ChoCh::1796550300000",
@@ -31281,9 +31284,12 @@
   "gainPct": 40.08,
   "rr": 4.25,
   "signalTime": 1796749200000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796749249110,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "CKBUSDT::ChoCh::1796751900000",
