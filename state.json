@@ -1,6 +1,7 @@
 {
   "ready": [
-    "LINKUSDT::BoS"
+    "LINKUSDT::BoS",
+    "PORTALUSDT::BoS"
   ],
-  "at": "2026-12-08T09:30:37.936Z"
+  "at": "2026-12-08T09:45:33.599Z"
 }

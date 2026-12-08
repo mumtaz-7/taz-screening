@@ -31211,5 +31211,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PORTALUSDT::BoS::1796723100000",
+  "symbol": "PORTALUSDT",
+  "setup": "BoS",
+  "entry": 0.0113,
+  "sl": 0.010565000000000001,
+  "tp": 0.01272,
+  "tpSrc": "WH",
+  "slPct": 6.5,
+  "gainPct": 12.57,
+  "rr": 1.93,
+  "signalTime": 1796723100000,
+  "status": "pending",
+  "createdAt": 1796723133600
  }
 ]
