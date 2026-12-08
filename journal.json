@@ -31041,5 +31041,20 @@
    "open"
   ],
   "fillTime": 1796691600000
+ },
+ {
+  "id": "LTCUSDT::ChoCh::1796696100000",
+  "symbol": "LTCUSDT",
+  "setup": "ChoCh",
+  "entry": 35.47,
+  "sl": 34.78,
+  "tp": 38.15,
+  "tpSrc": "OB",
+  "slPct": 1.95,
+  "gainPct": 7.56,
+  "rr": 3.88,
+  "signalTime": 1796696100000,
+  "status": "pending",
+  "createdAt": 1796696131715
  }
 ]
