@@ -31016,5 +31016,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BBUSDT::BoS::1796688900000",
+  "symbol": "BBUSDT",
+  "setup": "BoS",
+  "entry": 0.00502,
+  "sl": 0.004165,
+  "tp": 0.006,
+  "tpSrc": "WH",
+  "slPct": 17.03,
+  "gainPct": 19.52,
+  "rr": 1.15,
+  "signalTime": 1796688900000,
+  "status": "pending",
+  "createdAt": 1796688931294
  }
 ]
