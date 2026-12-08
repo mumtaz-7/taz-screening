@@ -1,7 +1,8 @@
 {
   "ready": [
     "CKBUSDT::ChoCh",
-    "PORTALUSDT::BoS"
+    "WINUSDT::BoS",
+    "牛来USDT::BoS"
   ],
-  "at": "2026-12-08T18:00:45.352Z"
+  "at": "2026-12-08T18:15:35.185Z"
 }
