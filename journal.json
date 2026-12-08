@@ -31088,5 +31088,50 @@
    "open"
   ],
   "fillTime": 1796704200000
+ },
+ {
+  "id": "BNBUSDT::ChoCh::1796706900000",
+  "symbol": "BNBUSDT",
+  "setup": "ChoCh",
+  "entry": 450.3,
+  "sl": 442.44,
+  "tp": 507.2,
+  "tpSrc": "OB",
+  "slPct": 1.75,
+  "gainPct": 12.64,
+  "rr": 7.24,
+  "signalTime": 1796706900000,
+  "status": "pending",
+  "createdAt": 1796706940769
+ },
+ {
+  "id": "LINKUSDT::ChoCh::1796706900000",
+  "symbol": "LINKUSDT",
+  "setup": "ChoCh",
+  "entry": 7.447,
+  "sl": 7.2835,
+  "tp": 8.281,
+  "tpSrc": "OB",
+  "slPct": 2.2,
+  "gainPct": 11.2,
+  "rr": 5.1,
+  "signalTime": 1796706900000,
+  "status": "pending",
+  "createdAt": 1796706940769
+ },
+ {
+  "id": "STRKUSDT::ChoCh::1796706900000",
+  "symbol": "STRKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.06276,
+  "sl": 0.05442,
+  "tp": 0.073,
+  "tpSrc": "WH",
+  "slPct": 13.29,
+  "gainPct": 16.32,
+  "rr": 1.23,
+  "signalTime": 1796706900000,
+  "status": "pending",
+  "createdAt": 1796706940769
  }
 ]

@@ -1,4 +1,8 @@
 {
-  "ready": [],
-  "at": "2026-12-08T05:00:43.334Z"
+  "ready": [
+    "BNBUSDT::ChoCh",
+    "LINKUSDT::ChoCh",
+    "STRKUSDT::ChoCh"
+  ],
+  "at": "2026-12-08T05:15:40.768Z"
 }
