@@ -31192,5 +31192,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "LINKUSDT::BoS::1796720400000",
+  "symbol": "LINKUSDT",
+  "setup": "BoS",
+  "entry": 7.474,
+  "sl": 7.324,
+  "tp": 8.281,
+  "tpSrc": "OB",
+  "slPct": 2.01,
+  "gainPct": 10.8,
+  "rr": 5.38,
+  "signalTime": 1796720400000,
+  "status": "pending",
+  "createdAt": 1796720446154
  }
 ]
