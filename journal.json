@@ -31225,6 +31225,7 @@
   "rr": 1.93,
   "signalTime": 1796723100000,
   "status": "pending",
-  "createdAt": 1796723133600
+  "createdAt": 1796723133600,
+  "notified": []
  }
 ]
