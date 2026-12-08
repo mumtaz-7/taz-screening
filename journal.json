@@ -30487,12 +30487,15 @@
   "gainPct": 21.45,
   "rr": 1.81,
   "signalTime": 1796555700000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796555732241,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796557500000
+  "fillTime": 1796557500000,
+  "R": 1.81,
+  "resolvedTime": 1796717700000
  },
  {
   "id": "RAYUSDT::BoS::1796557500000",
