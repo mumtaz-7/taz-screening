@@ -31135,12 +31135,15 @@
   "gainPct": 11.2,
   "rr": 5.1,
   "signalTime": 1796706900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796706940769,
   "fillTime": 1796706900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796748300000
  },
  {
   "id": "STRKUSDT::ChoCh::1796706900000",
@@ -31265,5 +31268,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796738400000
+ },
+ {
+  "id": "PORTALUSDT::BoS::1796749200000",
+  "symbol": "PORTALUSDT",
+  "setup": "BoS",
+  "entry": 0.0132,
+  "sl": 0.011955,
+  "tp": 0.01849,
+  "tpSrc": "WH",
+  "slPct": 9.43,
+  "gainPct": 40.08,
+  "rr": 4.25,
+  "signalTime": 1796749200000,
+  "status": "pending",
+  "createdAt": 1796749249110
  }
 ]
