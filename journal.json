@@ -31284,5 +31284,20 @@
   "status": "pending",
   "createdAt": 1796749249110,
   "notified": []
+ },
+ {
+  "id": "CKBUSDT::ChoCh::1796751900000",
+  "symbol": "CKBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.001483,
+  "sl": 0.0013945,
+  "tp": 0.0016685,
+  "tpSrc": "EQ",
+  "slPct": 5.97,
+  "gainPct": 12.51,
+  "rr": 2.1,
+  "signalTime": 1796751900000,
+  "status": "pending",
+  "createdAt": 1796751932292
  }
 ]
