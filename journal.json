@@ -30323,12 +30323,15 @@
   "gainPct": 7.59,
   "rr": 3.02,
   "signalTime": 1796527800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796527836199,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796530500000
+  "fillTime": 1796530500000,
+  "R": -1,
+  "resolvedTime": 1796699700000
  },
  {
   "id": "ZROUSDT::ChoCh::1796543100000",
@@ -30443,12 +30446,15 @@
   "gainPct": 13.4,
   "rr": 1.6,
   "signalTime": 1796550300000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796550330693,
   "fillTime": 1796550300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.6,
+  "resolvedTime": 1796699700000
  },
  {
   "id": "牛来USDT::ChoCh::1796554800000",
@@ -30605,12 +30611,15 @@
   "gainPct": 15.42,
   "rr": 2.35,
   "signalTime": 1796573700000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796573735094,
   "fillTime": 1796573700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.35,
+  "resolvedTime": 1796699700000
  },
  {
   "id": "CKBUSDT::ChoCh::1796574600000",
@@ -31074,6 +31083,7 @@
   "rr": 3.24,
   "signalTime": 1796699700000,
   "status": "pending",
-  "createdAt": 1796699730456
+  "createdAt": 1796699730456,
+  "notified": []
  }
 ]
