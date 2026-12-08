@@ -30949,12 +30949,15 @@
   "gainPct": 18.79,
   "rr": 2,
   "signalTime": 1796650200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796650238099,
   "fillTime": 1796650200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796734800000
  },
  {
   "id": "AUSDT::ChoCh::1796658300000",
@@ -31244,7 +31247,11 @@
   "gainPct": 24.1,
   "rr": 2.88,
   "signalTime": 1796734800000,
-  "status": "pending",
-  "createdAt": 1796734852341
+  "status": "open",
+  "createdAt": 1796734852341,
+  "fillTime": 1796734800000,
+  "notified": [
+   "open"
+  ]
  }
 ]
