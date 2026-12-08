@@ -1,8 +1,7 @@
 {
   "ready": [
-    "BNBUSDT::ChoCh",
-    "LINKUSDT::ChoCh",
-    "STRKUSDT::ChoCh"
+    "BTCUSDT::ChoCh",
+    "WBTCUSDT::ChoCh"
   ],
-  "at": "2026-12-08T06:30:37.037Z"
+  "at": "2026-12-08T06:45:30.373Z"
 }
