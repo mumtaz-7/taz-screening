@@ -31050,12 +31050,15 @@
   "gainPct": 19.52,
   "rr": 1.15,
   "signalTime": 1796688900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796688931294,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796691600000
+  "fillTime": 1796691600000,
+  "R": -1,
+  "resolvedTime": 1796741100000
  },
  {
   "id": "LTCUSDT::ChoCh::1796696100000",
@@ -31110,12 +31113,15 @@
   "gainPct": 12.64,
   "rr": 7.24,
   "signalTime": 1796706900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796706940769,
   "fillTime": 1796706900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796741100000
  },
  {
   "id": "LINKUSDT::ChoCh::1796706900000",
