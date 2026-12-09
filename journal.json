@@ -31666,12 +31666,15 @@
   "gainPct": 7.22,
   "rr": 1.24,
   "signalTime": 1796826600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796826641109,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796829300000
+  "fillTime": 1796829300000,
+  "R": -1,
+  "resolvedTime": 1796842800000
  },
  {
   "id": "KATUSDT::ChoCh::1796835600000",
