@@ -31691,12 +31691,15 @@
   "gainPct": 7.81,
   "rr": 1.11,
   "signalTime": 1796835600000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796835650576,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796836500000
+  "fillTime": 1796836500000,
+  "R": 1.11,
+  "resolvedTime": 1796851800000
  },
  {
   "id": "MONUSDT::ChoCh::1796841900000",
@@ -31735,5 +31738,20 @@
   "status": "pending",
   "createdAt": 1796847341325,
   "notified": []
+ },
+ {
+  "id": "KATUSDT::BoS::1796852700000",
+  "symbol": "KATUSDT",
+  "setup": "BoS",
+  "entry": 0.00271,
+  "sl": 0.00241,
+  "tp": 0.00332,
+  "tpSrc": "WH",
+  "slPct": 11.07,
+  "gainPct": 22.51,
+  "rr": 2.03,
+  "signalTime": 1796852700000,
+  "status": "pending",
+  "createdAt": 1796852736768
  }
 ]
