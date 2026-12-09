@@ -31405,12 +31405,15 @@
   "gainPct": 20.34,
   "rr": 3.29,
   "signalTime": 1796778900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796778931716,
   "fillTime": 1796778900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 3.29,
+  "resolvedTime": 1796849100000
  },
  {
   "id": "INITUSDT::BoS::1796780700000",
