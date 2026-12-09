@@ -31503,12 +31503,15 @@
   "gainPct": 14.76,
   "rr": 2.47,
   "signalTime": 1796803200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796803245874,
   "fillTime": 1796803200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796813100000
  },
  {
   "id": "MARSCOINUSDT::ChoCh::1796806800000",
@@ -31566,5 +31569,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "EDENUSDT::BoS::1796814000000",
+  "symbol": "EDENUSDT",
+  "setup": "BoS",
+  "entry": 0.1058,
+  "sl": 0.089345,
+  "tp": 0.1298,
+  "tpSrc": "WH",
+  "slPct": 15.55,
+  "gainPct": 22.68,
+  "rr": 1.46,
+  "signalTime": 1796814000000,
+  "status": "pending",
+  "createdAt": 1796814044327
  }
 ]
