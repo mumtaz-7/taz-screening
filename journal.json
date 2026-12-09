@@ -31452,5 +31452,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BNBUSDT::ChoCh::1796801400000",
+  "symbol": "BNBUSDT",
+  "setup": "ChoCh",
+  "entry": 450,
+  "sl": 435.255,
+  "tp": 507.2,
+  "tpSrc": "OB",
+  "slPct": 3.28,
+  "gainPct": 12.71,
+  "rr": 3.88,
+  "signalTime": 1796801400000,
+  "status": "pending",
+  "createdAt": 1796801438018
  }
 ]
