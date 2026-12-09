@@ -31347,9 +31347,12 @@
   "gainPct": 11.73,
   "rr": 2.98,
   "signalTime": 1796766300000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796766332724,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "ESPUSDT::BoS::1796775300000",
