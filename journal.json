@@ -31773,5 +31773,20 @@
   "status": "pending",
   "createdAt": 1796853644043,
   "notified": []
+ },
+ {
+  "id": "PUMPUSDT::ChoCh::1796859000000",
+  "symbol": "PUMPUSDT",
+  "setup": "ChoCh",
+  "entry": 0.002465,
+  "sl": 0.002399,
+  "tp": 0.00269,
+  "tpSrc": "OB",
+  "slPct": 2.68,
+  "gainPct": 9.13,
+  "rr": 3.41,
+  "signalTime": 1796859000000,
+  "status": "pending",
+  "createdAt": 1796859037908
  }
 ]
