@@ -31691,5 +31691,20 @@
    "open"
   ],
   "fillTime": 1796836500000
+ },
+ {
+  "id": "MONUSDT::ChoCh::1796841900000",
+  "symbol": "MONUSDT",
+  "setup": "ChoCh",
+  "entry": 0.007451,
+  "sl": 0.007145,
+  "tp": 0.008054,
+  "tpSrc": "WH",
+  "slPct": 4.11,
+  "gainPct": 8.09,
+  "rr": 1.97,
+  "signalTime": 1796841900000,
+  "status": "pending",
+  "createdAt": 1796841938201
  }
 ]
