@@ -31653,5 +31653,20 @@
    "open"
   ],
   "fillTime": 1796822100000
+ },
+ {
+  "id": "ENAUSDT::ChoCh::1796826600000",
+  "symbol": "ENAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1053,
+  "sl": 0.09914999999999999,
+  "tp": 0.1129,
+  "tpSrc": "WH",
+  "slPct": 5.84,
+  "gainPct": 7.22,
+  "rr": 1.24,
+  "signalTime": 1796826600000,
+  "status": "pending",
+  "createdAt": 1796826641109
  }
 ]
