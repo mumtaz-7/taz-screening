@@ -31612,5 +31612,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "BNBUSDT::BoS::1796820300000",
+  "symbol": "BNBUSDT",
+  "setup": "BoS",
+  "entry": 455.13,
+  "sl": 444.345,
+  "tp": 507.2,
+  "tpSrc": "OB",
+  "slPct": 2.37,
+  "gainPct": 11.44,
+  "rr": 4.83,
+  "signalTime": 1796820300000,
+  "status": "pending",
+  "createdAt": 1796820332454
  }
 ]
