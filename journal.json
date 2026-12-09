@@ -31484,12 +31484,15 @@
   "gainPct": 20.77,
   "rr": 1.02,
   "signalTime": 1796803200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796803245874,
   "fillTime": 1796803200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796821200000
  },
  {
   "id": "NMRUSDT::ChoCh::1796803200000",
@@ -31645,6 +31648,7 @@
   "rr": 3.26,
   "signalTime": 1796821200000,
   "status": "pending",
-  "createdAt": 1796821248002
+  "createdAt": 1796821248002,
+  "notified": []
  }
 ]
