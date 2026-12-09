@@ -31541,8 +31541,12 @@
   "gainPct": 7.02,
   "rr": 3.87,
   "signalTime": 1796812200000,
-  "status": "pending",
-  "createdAt": 1796812241036
+  "status": "open",
+  "createdAt": 1796812241036,
+  "fillTime": 1796812200000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "ETHUSDT::BoS::1796812200000",
@@ -31556,7 +31560,11 @@
   "gainPct": 7.48,
   "rr": 4.18,
   "signalTime": 1796812200000,
-  "status": "pending",
-  "createdAt": 1796812241036
+  "status": "open",
+  "createdAt": 1796812241036,
+  "fillTime": 1796812200000,
+  "notified": [
+   "open"
+  ]
  }
 ]
