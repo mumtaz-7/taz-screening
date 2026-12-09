@@ -31589,5 +31589,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "IOTXUSDT::BoS::1796817600000",
+  "symbol": "IOTXUSDT",
+  "setup": "BoS",
+  "entry": 0.001912,
+  "sl": 0.001867,
+  "tp": 0.005173,
+  "tpSrc": "WH",
+  "slPct": 2.35,
+  "gainPct": 170.55,
+  "rr": 72.47,
+  "signalTime": 1796817600000,
+  "status": "pending",
+  "createdAt": 1796817645635
  }
 ]
