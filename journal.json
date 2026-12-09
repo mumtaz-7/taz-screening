@@ -31358,7 +31358,8 @@
   "rr": 9.86,
   "signalTime": 1796775300000,
   "status": "pending",
-  "createdAt": 1796775331494
+  "createdAt": 1796775331494,
+  "notified": []
  },
  {
   "id": "NMRUSDT::ChoCh::1796775300000",
@@ -31372,7 +31373,12 @@
   "gainPct": 14.76,
   "rr": 1.2,
   "signalTime": 1796775300000,
-  "status": "pending",
-  "createdAt": 1796775331494
+  "status": "void",
+  "createdAt": 1796775331494,
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1796775300000,
+  "notified": [
+   "void"
+  ]
  }
 ]
