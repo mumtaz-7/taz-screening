@@ -31344,5 +31344,35 @@
   "status": "pending",
   "createdAt": 1796766332724,
   "notified": []
+ },
+ {
+  "id": "ESPUSDT::BoS::1796775300000",
+  "symbol": "ESPUSDT",
+  "setup": "BoS",
+  "entry": 0.0937,
+  "sl": 0.09001,
+  "tp": 0.13008,
+  "tpSrc": "WH",
+  "slPct": 3.94,
+  "gainPct": 38.83,
+  "rr": 9.86,
+  "signalTime": 1796775300000,
+  "status": "pending",
+  "createdAt": 1796775331494
+ },
+ {
+  "id": "NMRUSDT::ChoCh::1796775300000",
+  "symbol": "NMRUSDT",
+  "setup": "ChoCh",
+  "entry": 7.79,
+  "sl": 6.83,
+  "tp": 8.94,
+  "tpSrc": "WH",
+  "slPct": 12.32,
+  "gainPct": 14.76,
+  "rr": 1.2,
+  "signalTime": 1796775300000,
+  "status": "pending",
+  "createdAt": 1796775331494
  }
 ]
