@@ -31672,5 +31672,20 @@
    "open"
   ],
   "fillTime": 1796829300000
+ },
+ {
+  "id": "KATUSDT::ChoCh::1796835600000",
+  "symbol": "KATUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00256,
+  "sl": 0.0023799999999999997,
+  "tp": 0.0027600000000000003,
+  "tpSrc": "EQ",
+  "slPct": 7.03,
+  "gainPct": 7.81,
+  "rr": 1.11,
+  "signalTime": 1796835600000,
+  "status": "pending",
+  "createdAt": 1796835650576
  }
 ]
