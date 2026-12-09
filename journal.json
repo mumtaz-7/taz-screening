@@ -31380,5 +31380,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "APEUSDT::ChoCh::1796778900000",
+  "symbol": "APEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0413,
+  "sl": 0.03875000000000001,
+  "tp": 0.0497,
+  "tpSrc": "WH",
+  "slPct": 6.17,
+  "gainPct": 20.34,
+  "rr": 3.29,
+  "signalTime": 1796778900000,
+  "status": "pending",
+  "createdAt": 1796778931716
  }
 ]
