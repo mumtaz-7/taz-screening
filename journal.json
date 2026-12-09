@@ -31625,7 +31625,26 @@
   "gainPct": 11.44,
   "rr": 4.83,
   "signalTime": 1796820300000,
+  "status": "open",
+  "createdAt": 1796820332454,
+  "fillTime": 1796820300000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "APEUSDT::BoS::1796821200000",
+  "symbol": "APEUSDT",
+  "setup": "BoS",
+  "entry": 0.0437,
+  "sl": 0.04085,
+  "tp": 0.053,
+  "tpSrc": "OB",
+  "slPct": 6.52,
+  "gainPct": 21.28,
+  "rr": 3.26,
+  "signalTime": 1796821200000,
   "status": "pending",
-  "createdAt": 1796820332454
+  "createdAt": 1796821248002
  }
 ]
