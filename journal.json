@@ -31402,5 +31402,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "INITUSDT::BoS::1796780700000",
+  "symbol": "INITUSDT",
+  "setup": "BoS",
+  "entry": 0.14415,
+  "sl": 0.13792500000000002,
+  "tp": 0.17132,
+  "tpSrc": "WH",
+  "slPct": 4.32,
+  "gainPct": 18.85,
+  "rr": 4.36,
+  "signalTime": 1796780700000,
+  "status": "pending",
+  "createdAt": 1796780729395
  }
 ]

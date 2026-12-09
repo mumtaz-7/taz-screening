@@ -1,8 +1,7 @@
 {
   "ready": [
     "APEUSDT::ChoCh",
-    "ESPUSDT::BoS",
-    "NMRUSDT::ChoCh"
+    "INITUSDT::BoS"
   ],
-  "at": "2026-12-09T01:30:35.607Z"
+  "at": "2026-12-09T01:45:29.394Z"
 }
