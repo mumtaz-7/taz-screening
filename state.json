@@ -1,6 +1,7 @@
 {
   "ready": [
-    "MARSCOINUSDT::ChoCh"
+    "BTCUSDT::BoS",
+    "ETHUSDT::BoS"
   ],
-  "at": "2026-12-09T10:15:32.017Z"
+  "at": "2026-12-09T10:30:41.035Z"
 }

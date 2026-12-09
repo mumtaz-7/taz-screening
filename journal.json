@@ -31528,5 +31528,35 @@
    "open"
   ],
   "fillTime": 1796807700000
+ },
+ {
+  "id": "BTCUSDT::BoS::1796812200000",
+  "symbol": "BTCUSDT",
+  "setup": "BoS",
+  "entry": 48576.77,
+  "sl": 47696.630000000005,
+  "tp": 51986.25,
+  "tpSrc": "OB",
+  "slPct": 1.81,
+  "gainPct": 7.02,
+  "rr": 3.87,
+  "signalTime": 1796812200000,
+  "status": "pending",
+  "createdAt": 1796812241036
+ },
+ {
+  "id": "ETHUSDT::BoS::1796812200000",
+  "symbol": "ETHUSDT",
+  "setup": "BoS",
+  "entry": 1445.64,
+  "sl": 1419.795,
+  "tp": 1553.75,
+  "tpSrc": "OB",
+  "slPct": 1.79,
+  "gainPct": 7.48,
+  "rr": 4.18,
+  "signalTime": 1796812200000,
+  "status": "pending",
+  "createdAt": 1796812241036
  }
 ]
