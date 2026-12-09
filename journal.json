@@ -31509,5 +31509,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "MARSCOINUSDT::ChoCh::1796806800000",
+  "symbol": "MARSCOINUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0367,
+  "sl": 0.03505,
+  "tp": 0.0411,
+  "tpSrc": "WH",
+  "slPct": 4.5,
+  "gainPct": 11.99,
+  "rr": 2.67,
+  "signalTime": 1796806800000,
+  "status": "pending",
+  "createdAt": 1796806844601
  }
 ]
