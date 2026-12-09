@@ -31751,7 +31751,26 @@
   "gainPct": 22.51,
   "rr": 2.03,
   "signalTime": 1796852700000,
+  "status": "open",
+  "createdAt": 1796852736768,
+  "fillTime": 1796852700000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "ESPUSDT::ChoCh::1796853600000",
+  "symbol": "ESPUSDT",
+  "setup": "ChoCh",
+  "entry": 0.09441,
+  "sl": 0.090945,
+  "tp": 0.10759,
+  "tpSrc": "OB",
+  "slPct": 3.67,
+  "gainPct": 13.96,
+  "rr": 3.8,
+  "signalTime": 1796853600000,
   "status": "pending",
-  "createdAt": 1796852736768
+  "createdAt": 1796853644043
  }
 ]
