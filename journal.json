@@ -30974,12 +30974,15 @@
   "gainPct": 25.04,
   "rr": 2.91,
   "signalTime": 1796658300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796658334864,
   "fillTime": 1796658300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796943600000
  },
  {
   "id": "BTCUSDT::ChoCh::1796668200000",
@@ -31449,12 +31452,15 @@
   "gainPct": 12.66,
   "rr": 1.51,
   "signalTime": 1796795100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796795131405,
   "fillTime": 1796795100000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796943600000
  },
  {
   "id": "BNBUSDT::ChoCh::1796801400000",
@@ -31788,12 +31794,15 @@
   "gainPct": 13.96,
   "rr": 3.8,
   "signalTime": 1796853600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796853644043,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796871600000
+  "fillTime": 1796871600000,
+  "R": -1,
+  "resolvedTime": 1796943600000
  },
  {
   "id": "PUMPUSDT::ChoCh::1796859000000",
