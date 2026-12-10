@@ -31970,5 +31970,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "CKBUSDT::BoS::1796921100000",
+  "symbol": "CKBUSDT",
+  "setup": "BoS",
+  "entry": 0.001425,
+  "sl": 0.001341,
+  "tp": 0.001559,
+  "tpSrc": "WH",
+  "slPct": 5.89,
+  "gainPct": 9.4,
+  "rr": 1.6,
+  "signalTime": 1796921100000,
+  "status": "pending",
+  "createdAt": 1796921136115
  }
 ]
