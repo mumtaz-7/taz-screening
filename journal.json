@@ -32009,5 +32009,20 @@
    "open"
   ],
   "fillTime": 1796930100000
+ },
+ {
+  "id": "NOMUSDT::ChoCh::1796941800000",
+  "symbol": "NOMUSDT",
+  "setup": "ChoCh",
+  "entry": 0.000969,
+  "sl": 0.0009345,
+  "tp": 0.0011099999999999999,
+  "tpSrc": "EQ",
+  "slPct": 3.56,
+  "gainPct": 14.55,
+  "rr": 4.09,
+  "signalTime": 1796941800000,
+  "status": "pending",
+  "createdAt": 1796941838314
  }
 ]
