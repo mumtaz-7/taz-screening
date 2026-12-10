@@ -31868,5 +31868,20 @@
    "open"
   ],
   "fillTime": 1796881500000
+ },
+ {
+  "id": "ASTERUSDT::BoS::1796885100000",
+  "symbol": "ASTERUSDT",
+  "setup": "BoS",
+  "entry": 0.4037,
+  "sl": 0.38465000000000005,
+  "tp": 0.4724,
+  "tpSrc": "OB",
+  "slPct": 4.72,
+  "gainPct": 17.02,
+  "rr": 3.61,
+  "signalTime": 1796885100000,
+  "status": "pending",
+  "createdAt": 1796885137680
  }
 ]
