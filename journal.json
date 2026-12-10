@@ -31887,5 +31887,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "HEIUSDT::ChoCh::1796886900000",
+  "symbol": "HEIUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0474,
+  "sl": 0.04395,
+  "tp": 0.0611,
+  "tpSrc": "EQ",
+  "slPct": 7.28,
+  "gainPct": 28.9,
+  "rr": 3.97,
+  "signalTime": 1796886900000,
+  "status": "pending",
+  "createdAt": 1796886932675
  }
 ]
