@@ -31814,5 +31814,35 @@
   "status": "pending",
   "createdAt": 1796871642880,
   "notified": []
+ },
+ {
+  "id": "ASTERUSDT::ChoCh::1796876100000",
+  "symbol": "ASTERUSDT",
+  "setup": "ChoCh",
+  "entry": 0.401,
+  "sl": 0.386,
+  "tp": 0.4724,
+  "tpSrc": "OB",
+  "slPct": 3.74,
+  "gainPct": 17.81,
+  "rr": 4.76,
+  "signalTime": 1796876100000,
+  "status": "pending",
+  "createdAt": 1796876139889
+ },
+ {
+  "id": "CHIPUSDT::BoS::1796876100000",
+  "symbol": "CHIPUSDT",
+  "setup": "BoS",
+  "entry": 0.02058,
+  "sl": 0.019635,
+  "tp": 0.02308,
+  "tpSrc": "OB",
+  "slPct": 4.59,
+  "gainPct": 12.15,
+  "rr": 2.65,
+  "signalTime": 1796876100000,
+  "status": "pending",
+  "createdAt": 1796876139889
  }
 ]

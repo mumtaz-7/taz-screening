@@ -1,6 +1,8 @@
 {
   "ready": [
+    "ASTERUSDT::ChoCh",
+    "CHIPUSDT::BoS",
     "EDENUSDT::ChoCh"
   ],
-  "at": "2026-12-10T04:00:44.835Z"
+  "at": "2026-12-10T04:15:39.889Z"
 }
