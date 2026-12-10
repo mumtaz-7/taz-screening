@@ -31919,12 +31919,15 @@
   "gainPct": 28.9,
   "rr": 3.97,
   "signalTime": 1796886900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796886932675,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796896800000
+  "fillTime": 1796896800000,
+  "R": -1,
+  "resolvedTime": 1796909400000
  },
  {
   "id": "SAPIENUSDT::BoS::1796902200000",
