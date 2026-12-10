@@ -31925,5 +31925,20 @@
    "open"
   ],
   "fillTime": 1796896800000
+ },
+ {
+  "id": "SAPIENUSDT::BoS::1796902200000",
+  "symbol": "SAPIENUSDT",
+  "setup": "BoS",
+  "entry": 0.03437,
+  "sl": 0.03146,
+  "tp": 0.04322,
+  "tpSrc": "WH",
+  "slPct": 8.47,
+  "gainPct": 25.75,
+  "rr": 3.04,
+  "signalTime": 1796902200000,
+  "status": "pending",
+  "createdAt": 1796902241505
  }
 ]
