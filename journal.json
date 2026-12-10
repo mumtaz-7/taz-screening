@@ -31849,5 +31849,20 @@
   "status": "pending",
   "createdAt": 1796876139889,
   "notified": []
+ },
+ {
+  "id": "ENAUSDT::ChoCh::1796880600000",
+  "symbol": "ENAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1006,
+  "sl": 0.0979,
+  "tp": 0.1129,
+  "tpSrc": "WH",
+  "slPct": 2.68,
+  "gainPct": 12.23,
+  "rr": 4.56,
+  "signalTime": 1796880600000,
+  "status": "pending",
+  "createdAt": 1796880638068
  }
 ]
