@@ -31766,12 +31766,15 @@
   "gainPct": 22.51,
   "rr": 2.03,
   "signalTime": 1796852700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796852736768,
   "fillTime": 1796852700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796941800000
  },
  {
   "id": "ESPUSDT::ChoCh::1796853600000",
@@ -31804,12 +31807,15 @@
   "gainPct": 9.13,
   "rr": 3.41,
   "signalTime": 1796859000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796859037908,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796865300000
+  "fillTime": 1796865300000,
+  "R": -1,
+  "resolvedTime": 1796941800000
  },
  {
   "id": "EDENUSDT::ChoCh::1796871600000",
@@ -32022,7 +32028,11 @@
   "gainPct": 14.55,
   "rr": 4.09,
   "signalTime": 1796941800000,
-  "status": "pending",
-  "createdAt": 1796941838314
+  "status": "open",
+  "createdAt": 1796941838314,
+  "fillTime": 1796941800000,
+  "notified": [
+   "open"
+  ]
  }
 ]
