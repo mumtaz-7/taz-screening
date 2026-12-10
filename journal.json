@@ -31872,12 +31872,15 @@
   "gainPct": 12.23,
   "rr": 4.56,
   "signalTime": 1796880600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796880638068,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796881500000
+  "fillTime": 1796881500000,
+  "R": -1,
+  "resolvedTime": 1796895000000
  },
  {
   "id": "ASTERUSDT::BoS::1796885100000",
