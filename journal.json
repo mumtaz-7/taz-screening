@@ -31990,5 +31990,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1796922000000
+ },
+ {
+  "id": "SAPIENUSDT::ChoCh::1796929200000",
+  "symbol": "SAPIENUSDT",
+  "setup": "ChoCh",
+  "entry": 0.03267,
+  "sl": 0.031455,
+  "tp": 0.03633,
+  "tpSrc": "EQ",
+  "slPct": 3.72,
+  "gainPct": 11.2,
+  "rr": 3.01,
+  "signalTime": 1796929200000,
+  "status": "pending",
+  "createdAt": 1796929250715
  }
 ]
