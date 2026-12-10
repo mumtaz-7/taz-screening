@@ -31773,9 +31773,12 @@
   "gainPct": 13.96,
   "rr": 3.8,
   "signalTime": 1796853600000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796853644043,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796871600000
  },
  {
   "id": "PUMPUSDT::ChoCh::1796859000000",
@@ -31809,6 +31812,7 @@
   "rr": 3.35,
   "signalTime": 1796871600000,
   "status": "pending",
-  "createdAt": 1796871642880
+  "createdAt": 1796871642880,
+  "notified": []
  }
 ]
