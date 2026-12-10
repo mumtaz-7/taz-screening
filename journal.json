@@ -31735,9 +31735,12 @@
   "gainPct": 14.63,
   "rr": 3.62,
   "signalTime": 1796847300000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1796847341325,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1796862600000
  },
  {
   "id": "KATUSDT::BoS::1796852700000",
