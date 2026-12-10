@@ -31983,8 +31983,12 @@
   "gainPct": 9.4,
   "rr": 1.6,
   "signalTime": 1796921100000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1796921136115,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1796922000000
  }
 ]
