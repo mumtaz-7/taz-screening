@@ -32121,5 +32121,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "MMTUSDT::ChoCh::1796976000000",
+  "symbol": "MMTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1122,
+  "sl": 0.10620000000000002,
+  "tp": 0.1257,
+  "tpSrc": "WH",
+  "slPct": 5.35,
+  "gainPct": 12.03,
+  "rr": 2.25,
+  "signalTime": 1796976000000,
+  "status": "pending",
+  "createdAt": 1796976044769
  }
 ]
