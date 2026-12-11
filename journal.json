@@ -31219,12 +31219,15 @@
   "gainPct": 18.5,
   "rr": 1.5,
   "signalTime": 1796715900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796715931999,
   "fillTime": 1796715900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.5,
+  "resolvedTime": 1797015600000
  },
  {
   "id": "LINKUSDT::BoS::1796720400000",
