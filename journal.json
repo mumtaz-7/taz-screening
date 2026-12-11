@@ -31194,12 +31194,15 @@
   "gainPct": 9.35,
   "rr": 3.39,
   "signalTime": 1796712300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796712330374,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796714100000
+  "fillTime": 1796714100000,
+  "R": -1,
+  "resolvedTime": 1796999400000
  },
  {
   "id": "WINUSDT::BoS::1796715900000",
@@ -31483,12 +31486,15 @@
   "gainPct": 12.71,
   "rr": 3.88,
   "signalTime": 1796801400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796801438018,
   "fillTime": 1796801400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796999400000
  },
  {
   "id": "HEIUSDT::BoS::1796803200000",
@@ -31590,12 +31596,15 @@
   "gainPct": 7.48,
   "rr": 4.18,
   "signalTime": 1796812200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796812241036,
   "fillTime": 1796812200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796999400000
  },
  {
   "id": "EDENUSDT::BoS::1796814000000",
