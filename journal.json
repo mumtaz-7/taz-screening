@@ -30386,12 +30386,15 @@
   "gainPct": 10.74,
   "rr": 2.1,
   "signalTime": 1796546700000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796546731306,
   "fillTime": 1796546700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.1,
+  "resolvedTime": 1796958900000
  },
  {
   "id": "ALGOUSDT::BoS::1796549400000",
