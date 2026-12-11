@@ -30753,12 +30753,15 @@
   "gainPct": 9.53,
   "rr": 2.35,
   "signalTime": 1796607000000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796607041824,
   "fillTime": 1796607000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.35,
+  "resolvedTime": 1797003900000
  },
  {
   "id": "BTCUSDT::ChoCh::1796609700000",
