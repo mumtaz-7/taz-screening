@@ -32159,5 +32159,20 @@
    "open"
   ],
   "fillTime": 1796985900000
+ },
+ {
+  "id": "APEUSDT::ChoCh::1796989500000",
+  "symbol": "APEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0501,
+  "sl": 0.04725,
+  "tp": 0.0562,
+  "tpSrc": "WH",
+  "slPct": 5.69,
+  "gainPct": 12.18,
+  "rr": 2.14,
+  "signalTime": 1796989500000,
+  "status": "pending",
+  "createdAt": 1796989532280
  }
 ]
