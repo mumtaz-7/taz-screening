@@ -32096,5 +32096,20 @@
   ],
   "R": -1,
   "resolvedTime": 1796967000000
+ },
+ {
+  "id": "ALGOUSDT::BoS::1796968800000",
+  "symbol": "ALGOUSDT",
+  "setup": "BoS",
+  "entry": 0.1002,
+  "sl": 0.09465000000000001,
+  "tp": 0.1085,
+  "tpSrc": "OB",
+  "slPct": 5.54,
+  "gainPct": 8.28,
+  "rr": 1.5,
+  "signalTime": 1796968800000,
+  "status": "pending",
+  "createdAt": 1796968841033
  }
 ]
