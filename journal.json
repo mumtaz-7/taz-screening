@@ -32068,5 +32068,20 @@
   "fillTime": 1796953500000,
   "R": -1,
   "resolvedTime": 1796960700000
+ },
+ {
+  "id": "CKBUSDT::ChoCh::1796965200000",
+  "symbol": "CKBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.001459,
+  "sl": 0.001408,
+  "tp": 0.001629,
+  "tpSrc": "WH",
+  "slPct": 3.5,
+  "gainPct": 11.65,
+  "rr": 3.33,
+  "signalTime": 1796965200000,
+  "status": "pending",
+  "createdAt": 1796965244978
  }
 ]
