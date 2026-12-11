@@ -32140,5 +32140,20 @@
    "open"
   ],
   "fillTime": 1796979600000
+ },
+ {
+  "id": "BREVUSDT::BoS::1796985000000",
+  "symbol": "BREVUSDT",
+  "setup": "BoS",
+  "entry": 0.053,
+  "sl": 0.049999999999999996,
+  "tp": 0.0654,
+  "tpSrc": "WH",
+  "slPct": 5.66,
+  "gainPct": 23.4,
+  "rr": 4.13,
+  "signalTime": 1796985000000,
+  "status": "pending",
+  "createdAt": 1796985042193
  }
 ]
