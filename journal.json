@@ -32187,5 +32187,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ZKCUSDT::BoS::1797001200000",
+  "symbol": "ZKCUSDT",
+  "setup": "BoS",
+  "entry": 0.0187,
+  "sl": 0.017800000000000003,
+  "tp": 0.029,
+  "tpSrc": "WH",
+  "slPct": 4.81,
+  "gainPct": 55.08,
+  "rr": 11.44,
+  "signalTime": 1797001200000,
+  "status": "pending",
+  "createdAt": 1797001248222
  }
 ]
