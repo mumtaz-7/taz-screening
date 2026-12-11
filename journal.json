@@ -32206,9 +32206,12 @@
   "gainPct": 55.08,
   "rr": 11.44,
   "signalTime": 1797001200000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797001248222,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "ALGOUSDT::ChoCh::1797003000000",
