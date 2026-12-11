@@ -32043,5 +32043,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "NOMUSDT::BoS::1796952600000",
+  "symbol": "NOMUSDT",
+  "setup": "BoS",
+  "entry": 0.000963,
+  "sl": 0.0009375,
+  "tp": 0.001274,
+  "tpSrc": "WH",
+  "slPct": 2.65,
+  "gainPct": 32.29,
+  "rr": 12.2,
+  "signalTime": 1796952600000,
+  "status": "pending",
+  "createdAt": 1796952638855
  }
 ]
