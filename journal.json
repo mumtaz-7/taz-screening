@@ -31334,12 +31334,15 @@
   "gainPct": 13.53,
   "rr": 2.71,
   "signalTime": 1796763600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796763646553,
   "fillTime": 1796763600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796966100000
  },
  {
   "id": "ESPUSDT::ChoCh::1796766300000",
@@ -32021,12 +32024,15 @@
   "gainPct": 11.2,
   "rr": 3.01,
   "signalTime": 1796929200000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796929250715,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1796930100000
+  "fillTime": 1796930100000,
+  "R": 3.01,
+  "resolvedTime": 1796966100000
  },
  {
   "id": "NOMUSDT::ChoCh::1796941800000",
