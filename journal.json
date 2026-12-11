@@ -30367,12 +30367,15 @@
   "gainPct": 15.06,
   "rr": 5.36,
   "signalTime": 1796544900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796544932333,
   "fillTime": 1796544900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796974200000
  },
  {
   "id": "MMTUSDT::BoS::1796546700000",
