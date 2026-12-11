@@ -32231,5 +32231,20 @@
    "open"
   ],
   "fillTime": 1797020100000
+ },
+ {
+  "id": "BABYUSDT::ChoCh::1797031800000",
+  "symbol": "BABYUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0056,
+  "sl": 0.00545,
+  "tp": 0.006325,
+  "tpSrc": "EQ",
+  "slPct": 2.68,
+  "gainPct": 12.95,
+  "rr": 4.83,
+  "signalTime": 1797031800000,
+  "status": "pending",
+  "createdAt": 1797031838264
  }
 ]
