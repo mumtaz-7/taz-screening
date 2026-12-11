@@ -32046,12 +32046,15 @@
   "gainPct": 14.55,
   "rr": 4.09,
   "signalTime": 1796941800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796941838314,
   "fillTime": 1796941800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1796972400000
  },
  {
   "id": "NOMUSDT::BoS::1796952600000",
