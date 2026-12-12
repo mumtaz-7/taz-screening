@@ -32372,5 +32372,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "HEIUSDT::ChoCh::1797095700000",
+  "symbol": "HEIUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0448,
+  "sl": 0.04195,
+  "tp": 0.04805,
+  "tpSrc": "EQ",
+  "slPct": 6.36,
+  "gainPct": 7.25,
+  "rr": 1.14,
+  "signalTime": 1797095700000,
+  "status": "pending",
+  "createdAt": 1797095731021
  }
 ]
