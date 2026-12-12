@@ -32253,5 +32253,20 @@
   ],
   "R": -1,
   "resolvedTime": 1797033600000
+ },
+ {
+  "id": "MARSCOINUSDT::ChoCh::1797041700000",
+  "symbol": "MARSCOINUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0416,
+  "sl": 0.03995,
+  "tp": 0.0447,
+  "tpSrc": "WH",
+  "slPct": 3.97,
+  "gainPct": 7.45,
+  "rr": 1.88,
+  "signalTime": 1797041700000,
+  "status": "pending",
+  "createdAt": 1797041730663
  }
 ]
