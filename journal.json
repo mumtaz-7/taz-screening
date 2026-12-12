@@ -32130,12 +32130,15 @@
   "gainPct": 8.28,
   "rr": 1.5,
   "signalTime": 1796968800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796968841033,
   "fillTime": 1796968800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797107400000
  },
  {
   "id": "MMTUSDT::ChoCh::1796976000000",
