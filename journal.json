@@ -32311,5 +32311,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1797063300000
+ },
+ {
+  "id": "ALLOUSDT::ChoCh::1797066900000",
+  "symbol": "ALLOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1317,
+  "sl": 0.12674999999999997,
+  "tp": 0.1457,
+  "tpSrc": "WH",
+  "slPct": 3.76,
+  "gainPct": 10.63,
+  "rr": 2.83,
+  "signalTime": 1797066900000,
+  "status": "pending",
+  "createdAt": 1797066930652
  }
 ]
