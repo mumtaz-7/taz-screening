@@ -32327,9 +32327,12 @@
   "gainPct": 10.63,
   "rr": 2.83,
   "signalTime": 1797066900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797066930652,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797075000000
  },
  {
   "id": "STRAXUSDT::ChoCh::1797072300000",
