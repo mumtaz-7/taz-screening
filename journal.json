@@ -32266,12 +32266,15 @@
   "gainPct": 7.45,
   "rr": 1.88,
   "signalTime": 1797041700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797041730663,
   "fillTime": 1797041700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797072300000
  },
  {
   "id": "PORTALUSDT::ChoCh::1797043500000",
@@ -32340,7 +32343,11 @@
   "gainPct": 17.95,
   "rr": 2.01,
   "signalTime": 1797072300000,
-  "status": "pending",
-  "createdAt": 1797072332461
+  "status": "open",
+  "createdAt": 1797072332461,
+  "fillTime": 1797072300000,
+  "notified": [
+   "open"
+  ]
  }
 ]
