@@ -32385,11 +32385,14 @@
   "gainPct": 7.25,
   "rr": 1.14,
   "signalTime": 1797095700000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797095731021,
   "fillTime": 1797095700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.14,
+  "resolvedTime": 1797098400000
  }
 ]
