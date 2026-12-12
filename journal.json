@@ -32228,12 +32228,15 @@
   "gainPct": 8.83,
   "rr": 1.73,
   "signalTime": 1797003000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797003041733,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797020100000
+  "fillTime": 1797020100000,
+  "R": -1,
+  "resolvedTime": 1797108300000
  },
  {
   "id": "BABYUSDT::ChoCh::1797031800000",
@@ -32397,5 +32400,20 @@
   ],
   "R": 1.14,
   "resolvedTime": 1797098400000
+ },
+ {
+  "id": "TNSRUSDT::ChoCh::1797109200000",
+  "symbol": "TNSRUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0157,
+  "sl": 0.0142,
+  "tp": 0.0181,
+  "tpSrc": "WH",
+  "slPct": 9.55,
+  "gainPct": 15.29,
+  "rr": 1.6,
+  "signalTime": 1797109200000,
+  "status": "pending",
+  "createdAt": 1797109240911
  }
 ]
