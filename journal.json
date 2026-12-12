@@ -32272,5 +32272,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PORTALUSDT::ChoCh::1797043500000",
+  "symbol": "PORTALUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01859,
+  "sl": 0.01793,
+  "tp": 0.02052,
+  "tpSrc": "EQ",
+  "slPct": 3.55,
+  "gainPct": 10.38,
+  "rr": 2.92,
+  "signalTime": 1797043500000,
+  "status": "pending",
+  "createdAt": 1797043530645
  }
 ]
