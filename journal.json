@@ -32291,5 +32291,20 @@
    "open"
   ],
   "fillTime": 1797055200000
+ },
+ {
+  "id": "BARDUSDT::ChoCh::1797061500000",
+  "symbol": "BARDUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0772,
+  "sl": 0.06445,
+  "tp": 0.109,
+  "tpSrc": "WH",
+  "slPct": 16.52,
+  "gainPct": 41.19,
+  "rr": 2.49,
+  "signalTime": 1797061500000,
+  "status": "pending",
+  "createdAt": 1797061532693
  }
 ]
