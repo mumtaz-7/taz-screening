@@ -32327,5 +32327,20 @@
   "status": "pending",
   "createdAt": 1797066930652,
   "notified": []
+ },
+ {
+  "id": "STRAXUSDT::ChoCh::1797072300000",
+  "symbol": "STRAXUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00571,
+  "sl": 0.0052,
+  "tp": 0.0067350000000000005,
+  "tpSrc": "EQ",
+  "slPct": 8.93,
+  "gainPct": 17.95,
+  "rr": 2.01,
+  "signalTime": 1797072300000,
+  "status": "pending",
+  "createdAt": 1797072332461
  }
 ]
