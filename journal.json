@@ -32422,5 +32422,20 @@
   "fillTime": 1797110100000,
   "R": 1.6,
   "resolvedTime": 1797121800000
+ },
+ {
+  "id": "INITUSDT::ChoCh::1797129900000",
+  "symbol": "INITUSDT",
+  "setup": "ChoCh",
+  "entry": 0.15103,
+  "sl": 0.14660499999999999,
+  "tp": 0.16162,
+  "tpSrc": "WH",
+  "slPct": 2.93,
+  "gainPct": 7.01,
+  "rr": 2.39,
+  "signalTime": 1797129900000,
+  "status": "pending",
+  "createdAt": 1797129933556
  }
 ]
