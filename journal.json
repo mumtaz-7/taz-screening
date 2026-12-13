@@ -32561,5 +32561,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "EULUSDT::BoS::1797158700000",
+  "symbol": "EULUSDT",
+  "setup": "BoS",
+  "entry": 0.79,
+  "sl": 0.6715,
+  "tp": 0.925,
+  "tpSrc": "WH",
+  "slPct": 15,
+  "gainPct": 17.09,
+  "rr": 1.14,
+  "signalTime": 1797158700000,
+  "status": "pending",
+  "createdAt": 1797158734028
  }
 ]
