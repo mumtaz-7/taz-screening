@@ -32451,12 +32451,15 @@
   "gainPct": 15.47,
   "rr": 4.54,
   "signalTime": 1797130800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797130848203,
   "fillTime": 1797130800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797144300000
  },
  {
   "id": "DYMUSDT::ChoCh::1797134400000",
