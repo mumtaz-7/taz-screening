@@ -32533,5 +32533,20 @@
   "status": "pending",
   "createdAt": 1797146129691,
   "notified": []
+ },
+ {
+  "id": "ARKUSDT::ChoCh::1797154200000",
+  "symbol": "ARKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1263,
+  "sl": 0.1101,
+  "tp": 0.1493,
+  "tpSrc": "WH",
+  "slPct": 12.83,
+  "gainPct": 18.21,
+  "rr": 1.42,
+  "signalTime": 1797154200000,
+  "status": "pending",
+  "createdAt": 1797154238739
  }
 ]
