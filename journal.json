@@ -32600,9 +32600,13 @@
   "gainPct": 11.19,
   "rr": 1.79,
   "signalTime": 1797163200000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797163242959,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797169500000
  },
  {
   "id": "BARDUSDT::BoS::1797165900000",
