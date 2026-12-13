@@ -32492,5 +32492,20 @@
   "status": "pending",
   "createdAt": 1797138930103,
   "notified": []
+ },
+ {
+  "id": "SHELLUSDT::ChoCh::1797140700000",
+  "symbol": "SHELLUSDT",
+  "setup": "ChoCh",
+  "entry": 0.03168,
+  "sl": 0.03027,
+  "tp": 0.03555,
+  "tpSrc": "WH",
+  "slPct": 4.45,
+  "gainPct": 12.22,
+  "rr": 2.74,
+  "signalTime": 1797140700000,
+  "status": "pending",
+  "createdAt": 1797140734535
  }
 ]
