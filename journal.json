@@ -32457,5 +32457,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "DYMUSDT::ChoCh::1797134400000",
+  "symbol": "DYMUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01006,
+  "sl": 0.00952,
+  "tp": 0.011179999999999999,
+  "tpSrc": "EQ",
+  "slPct": 5.37,
+  "gainPct": 11.13,
+  "rr": 2.07,
+  "signalTime": 1797134400000,
+  "status": "pending",
+  "createdAt": 1797134442373
  }
 ]
