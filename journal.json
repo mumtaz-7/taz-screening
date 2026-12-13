@@ -32504,9 +32504,12 @@
   "gainPct": 13.08,
   "rr": 5.06,
   "signalTime": 1797138900000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797138930103,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "SHELLUSDT::ChoCh::1797140700000",
