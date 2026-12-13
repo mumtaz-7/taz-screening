@@ -32603,5 +32603,20 @@
   "status": "pending",
   "createdAt": 1797163242959,
   "notified": []
+ },
+ {
+  "id": "BARDUSDT::BoS::1797165900000",
+  "symbol": "BARDUSDT",
+  "setup": "BoS",
+  "entry": 0.0805,
+  "sl": 0.07555,
+  "tp": 0.114,
+  "tpSrc": "WH",
+  "slPct": 6.15,
+  "gainPct": 41.61,
+  "rr": 6.77,
+  "signalTime": 1797165900000,
+  "status": "pending",
+  "createdAt": 1797165933970
  }
 ]
