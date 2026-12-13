@@ -30898,12 +30898,15 @@
   "gainPct": 23.13,
   "rr": 5.77,
   "signalTime": 1796625900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796625933711,
   "fillTime": 1796625900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797200100000
  },
  {
   "id": "SOLUSDT::BoS::1796631300000",
@@ -32658,7 +32661,11 @@
   "gainPct": 8.96,
   "rr": 2.46,
   "signalTime": 1797200100000,
-  "status": "pending",
-  "createdAt": 1797200132485
+  "status": "open",
+  "createdAt": 1797200132485,
+  "fillTime": 1797200100000,
+  "notified": [
+   "open"
+  ]
  }
 ]
