@@ -32476,5 +32476,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ENAUSDT::BoS::1797138900000",
+  "symbol": "ENAUSDT",
+  "setup": "BoS",
+  "entry": 0.0986,
+  "sl": 0.09605,
+  "tp": 0.1115,
+  "tpSrc": "OB",
+  "slPct": 2.59,
+  "gainPct": 13.08,
+  "rr": 5.06,
+  "signalTime": 1797138900000,
+  "status": "pending",
+  "createdAt": 1797138930103
  }
 ]
