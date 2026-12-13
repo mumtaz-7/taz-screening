@@ -32520,9 +32520,13 @@
   "gainPct": 12.22,
   "rr": 2.74,
   "signalTime": 1797140700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797140734535,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797158700000
  },
  {
   "id": "PORTOUSDT::ChoCh::1797146100000",
@@ -32575,6 +32579,7 @@
   "rr": 1.14,
   "signalTime": 1797158700000,
   "status": "pending",
-  "createdAt": 1797158734028
+  "createdAt": 1797158734028,
+  "notified": []
  }
 ]
