@@ -32587,5 +32587,20 @@
    "open"
   ],
   "fillTime": 1797159600000
+ },
+ {
+  "id": "CFXUSDT::ChoCh::1797163200000",
+  "symbol": "CFXUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02752,
+  "sl": 0.025795000000000002,
+  "tp": 0.030600000000000002,
+  "tpSrc": "EQ",
+  "slPct": 6.27,
+  "gainPct": 11.19,
+  "rr": 1.79,
+  "signalTime": 1797163200000,
+  "status": "pending",
+  "createdAt": 1797163242959
  }
 ]
