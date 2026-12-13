@@ -31024,12 +31024,15 @@
   "gainPct": 8.05,
   "rr": 1.5,
   "signalTime": 1796668200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796668242302,
   "fillTime": 1796668200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797156900000
  },
  {
   "id": "GUSDT::ChoCh::1796680800000",
@@ -32533,9 +32536,12 @@
   "gainPct": 43.24,
   "rr": 2.37,
   "signalTime": 1797146100000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797146129691,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797156900000
  },
  {
   "id": "ARKUSDT::ChoCh::1797154200000",
