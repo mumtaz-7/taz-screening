@@ -32511,5 +32511,20 @@
   "status": "pending",
   "createdAt": 1797140734535,
   "notified": []
+ },
+ {
+  "id": "PORTOUSDT::ChoCh::1797146100000",
+  "symbol": "PORTOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.37,
+  "sl": 0.3025,
+  "tp": 0.53,
+  "tpSrc": "WH",
+  "slPct": 18.24,
+  "gainPct": 43.24,
+  "rr": 2.37,
+  "signalTime": 1797146100000,
+  "status": "pending",
+  "createdAt": 1797146129691
  }
 ]
