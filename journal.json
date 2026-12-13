@@ -32436,6 +32436,22 @@
   "rr": 2.39,
   "signalTime": 1797129900000,
   "status": "pending",
-  "createdAt": 1797129933556
+  "createdAt": 1797129933556,
+  "notified": []
+ },
+ {
+  "id": "ALLOUSDT::BoS::1797130800000",
+  "symbol": "ALLOUSDT",
+  "setup": "BoS",
+  "entry": 0.1409,
+  "sl": 0.1361,
+  "tp": 0.1627,
+  "tpSrc": "OB",
+  "slPct": 3.41,
+  "gainPct": 15.47,
+  "rr": 4.54,
+  "signalTime": 1797130800000,
+  "status": "pending",
+  "createdAt": 1797130848203
  }
 ]
