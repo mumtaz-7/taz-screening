@@ -32473,12 +32473,15 @@
   "gainPct": 11.13,
   "rr": 2.07,
   "signalTime": 1797134400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797134442373,
   "fillTime": 1797134400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797147000000
  },
  {
   "id": "ENAUSDT::BoS::1797138900000",
