@@ -32208,12 +32208,15 @@
   "gainPct": 12.18,
   "rr": 2.14,
   "signalTime": 1796989500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796989532280,
   "fillTime": 1796989500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797282000000
  },
  {
   "id": "ZKCUSDT::BoS::1797001200000",
@@ -32817,12 +32820,15 @@
   "gainPct": 9.08,
   "rr": 2.12,
   "signalTime": 1797264000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797264048637,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797270300000
+  "fillTime": 1797270300000,
+  "R": -1,
+  "resolvedTime": 1797282000000
  },
  {
   "id": "STRKUSDT::BoS::1797272100000",
