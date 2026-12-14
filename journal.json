@@ -32792,5 +32792,20 @@
   ],
   "R": 5.69,
   "resolvedTime": 1797257700000
+ },
+ {
+  "id": "XPLUSDT::ChoCh::1797264000000",
+  "symbol": "XPLUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02631,
+  "sl": 0.025185,
+  "tp": 0.0287,
+  "tpSrc": "WH",
+  "slPct": 4.28,
+  "gainPct": 9.08,
+  "rr": 2.12,
+  "signalTime": 1797264000000,
+  "status": "pending",
+  "createdAt": 1797264048637
  }
 ]
