@@ -32686,11 +32686,29 @@
   "gainPct": 8.84,
   "rr": 1.8,
   "signalTime": 1797214500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797214532201,
   "fillTime": 1797214500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797215400000
+ },
+ {
+  "id": "MONUSDT::ChoCh::1797216300000",
+  "symbol": "MONUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00691,
+  "sl": 0.006643,
+  "tp": 0.007864,
+  "tpSrc": "WH",
+  "slPct": 3.86,
+  "gainPct": 13.81,
+  "rr": 3.57,
+  "signalTime": 1797216300000,
+  "status": "pending",
+  "createdAt": 1797216331589
  }
 ]
