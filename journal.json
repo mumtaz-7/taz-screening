@@ -32571,12 +32571,15 @@
   "gainPct": 18.21,
   "rr": 1.42,
   "signalTime": 1797154200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797154238739,
   "fillTime": 1797154200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797237900000
  },
  {
   "id": "EULUSDT::BoS::1797158700000",
@@ -32736,12 +32739,15 @@
   "gainPct": 12.27,
   "rr": 2.38,
   "signalTime": 1797221700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797221731263,
   "fillTime": 1797221700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797237900000
  },
  {
   "id": "CFXUSDT::BoS::1797229800000",
