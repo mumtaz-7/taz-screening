@@ -32814,5 +32814,20 @@
    "open"
   ],
   "fillTime": 1797270300000
+ },
+ {
+  "id": "STRKUSDT::BoS::1797272100000",
+  "symbol": "STRKUSDT",
+  "setup": "BoS",
+  "entry": 0.04045,
+  "sl": 0.03655,
+  "tp": 0.04437,
+  "tpSrc": "OB",
+  "slPct": 9.64,
+  "gainPct": 9.69,
+  "rr": 1.01,
+  "signalTime": 1797272100000,
+  "status": "pending",
+  "createdAt": 1797272134098
  }
 ]
