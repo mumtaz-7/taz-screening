@@ -31951,12 +31951,15 @@
   "gainPct": 17.02,
   "rr": 3.61,
   "signalTime": 1796885100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796885137680,
   "fillTime": 1796885100000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797275700000
  },
  {
   "id": "HEIUSDT::ChoCh::1796886900000",
