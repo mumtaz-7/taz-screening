@@ -32549,12 +32549,15 @@
   "gainPct": 43.24,
   "rr": 2.37,
   "signalTime": 1797146100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797146129691,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797156900000
+  "fillTime": 1797156900000,
+  "R": -1,
+  "resolvedTime": 1797224400000
  },
  {
   "id": "ARKUSDT::ChoCh::1797154200000",
