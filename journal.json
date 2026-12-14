@@ -32623,12 +32623,15 @@
   "gainPct": 41.61,
   "rr": 6.77,
   "signalTime": 1797165900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797165933970,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797166800000
+  "fillTime": 1797166800000,
+  "R": -1,
+  "resolvedTime": 1797206400000
  },
  {
   "id": "QNTUSDT::BoS::1797193800000",
@@ -32661,11 +32664,14 @@
   "gainPct": 8.96,
   "rr": 2.46,
   "signalTime": 1797200100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797200132485,
   "fillTime": 1797200100000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797206400000
  }
 ]
