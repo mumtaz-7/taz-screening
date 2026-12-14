@@ -31888,12 +31888,15 @@
   "gainPct": 17.81,
   "rr": 4.76,
   "signalTime": 1796876100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796876139889,
   "fillTime": 1796876100000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797272100000
  },
  {
   "id": "CHIPUSDT::BoS::1796876100000",
@@ -32828,6 +32831,7 @@
   "rr": 1.01,
   "signalTime": 1797272100000,
   "status": "pending",
-  "createdAt": 1797272134098
+  "createdAt": 1797272134098,
+  "notified": []
  }
 ]
