@@ -31989,12 +31989,15 @@
   "gainPct": 25.75,
   "rr": 3.04,
   "signalTime": 1796902200000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1796902241505,
   "fillTime": 1796902200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 3.04,
+  "resolvedTime": 1797219900000
  },
  {
   "id": "APEUSDT::ChoCh::1796915700000",
