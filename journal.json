@@ -32673,5 +32673,20 @@
   ],
   "R": -1,
   "resolvedTime": 1797206400000
+ },
+ {
+  "id": "EDENUSDT::ChoCh::1797214500000",
+  "symbol": "EDENUSDT",
+  "setup": "ChoCh",
+  "entry": 0.13581,
+  "sl": 0.129135,
+  "tp": 0.14782,
+  "tpSrc": "OB",
+  "slPct": 4.91,
+  "gainPct": 8.84,
+  "rr": 1.8,
+  "signalTime": 1797214500000,
+  "status": "pending",
+  "createdAt": 1797214532201
  }
 ]
