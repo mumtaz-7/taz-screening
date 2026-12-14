@@ -32167,12 +32167,15 @@
   "gainPct": 12.03,
   "rr": 2.25,
   "signalTime": 1796976000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796976044769,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796979600000
+  "fillTime": 1796979600000,
+  "R": -1,
+  "resolvedTime": 1797281100000
  },
  {
   "id": "BREVUSDT::BoS::1796985000000",
