@@ -32770,5 +32770,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "MIRAUSDT::BoS::1797255000000",
+  "symbol": "MIRAUSDT",
+  "setup": "BoS",
+  "entry": 0.02827,
+  "sl": 0.027429999999999996,
+  "tp": 0.03305,
+  "tpSrc": "WH",
+  "slPct": 2.97,
+  "gainPct": 16.91,
+  "rr": 5.69,
+  "signalTime": 1797255000000,
+  "status": "pending",
+  "createdAt": 1797255045959
  }
 ]
