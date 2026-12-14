@@ -32848,5 +32848,20 @@
    "open"
   ],
   "fillTime": 1797279300000
+ },
+ {
+  "id": "EDENUSDT::BoS::1797286500000",
+  "symbol": "EDENUSDT",
+  "setup": "BoS",
+  "entry": 0.17463,
+  "sl": 0.14920499999999998,
+  "tp": 0.2255,
+  "tpSrc": "WH",
+  "slPct": 14.56,
+  "gainPct": 29.13,
+  "rr": 2,
+  "signalTime": 1797286500000,
+  "status": "pending",
+  "createdAt": 1797286534065
  }
 ]
