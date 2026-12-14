@@ -32764,12 +32764,15 @@
   "gainPct": 17.57,
   "rr": 3.22,
   "signalTime": 1797229800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797229839118,
   "fillTime": 1797229800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797264900000
  },
  {
   "id": "MIRAUSDT::BoS::1797255000000",
