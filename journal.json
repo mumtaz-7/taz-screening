@@ -32345,12 +32345,15 @@
   "gainPct": 10.63,
   "rr": 2.83,
   "signalTime": 1797066900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797066930652,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1797075000000
+  "fillTime": 1797075000000,
+  "R": 2.83,
+  "resolvedTime": 1797251400000
  },
  {
   "id": "STRAXUSDT::ChoCh::1797072300000",
