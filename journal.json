@@ -32739,5 +32739,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "CFXUSDT::BoS::1797229800000",
+  "symbol": "CFXUSDT",
+  "setup": "BoS",
+  "entry": 0.02965,
+  "sl": 0.028030000000000003,
+  "tp": 0.03486,
+  "tpSrc": "WH",
+  "slPct": 5.46,
+  "gainPct": 17.57,
+  "rr": 3.22,
+  "signalTime": 1797229800000,
+  "status": "pending",
+  "createdAt": 1797229839118
  }
 ]
