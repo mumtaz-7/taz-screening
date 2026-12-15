@@ -32918,5 +32918,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1797304500000
+ },
+ {
+  "id": "SAPIENUSDT::BoS::1797318900000",
+  "symbol": "SAPIENUSDT",
+  "setup": "BoS",
+  "entry": 0.04187,
+  "sl": 0.03785000000000001,
+  "tp": 0.054,
+  "tpSrc": "WH",
+  "slPct": 9.6,
+  "gainPct": 28.97,
+  "rr": 3.02,
+  "signalTime": 1797318900000,
+  "status": "pending",
+  "createdAt": 1797318934364
  }
 ]
