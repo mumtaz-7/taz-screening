@@ -32738,12 +32738,15 @@
   "gainPct": 13.81,
   "rr": 3.57,
   "signalTime": 1797216300000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797216331589,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1797219000000
+  "fillTime": 1797219000000,
+  "R": 3.57,
+  "resolvedTime": 1797303600000
  },
  {
   "id": "BARDUSDT::ChoCh::1797221700000",
