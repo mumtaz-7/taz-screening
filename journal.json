@@ -33002,5 +33002,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1797346800000
+ },
+ {
+  "id": "ALGOUSDT::BoS::1797349500000",
+  "symbol": "ALGOUSDT",
+  "setup": "BoS",
+  "entry": 0.101,
+  "sl": 0.09425,
+  "tp": 0.1085,
+  "tpSrc": "OB",
+  "slPct": 6.68,
+  "gainPct": 7.43,
+  "rr": 1.11,
+  "signalTime": 1797349500000,
+  "status": "pending",
+  "createdAt": 1797349532006
  }
 ]
