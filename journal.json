@@ -30477,12 +30477,15 @@
   "gainPct": 13.74,
   "rr": 2.72,
   "signalTime": 1796554800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796554847696,
   "fillTime": 1796554800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797307200000
  },
  {
   "id": "MARSCOINUSDT::BoS::1796555700000",
