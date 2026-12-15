@@ -32950,7 +32950,26 @@
   "gainPct": 9.68,
   "rr": 1.6,
   "signalTime": 1797327000000,
+  "status": "open",
+  "createdAt": 1797327041939,
+  "fillTime": 1797327000000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "BANKUSDT::ChoCh::1797327900000",
+  "symbol": "BANKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0123,
+  "sl": 0.0102,
+  "tp": 0.0147,
+  "tpSrc": "WH",
+  "slPct": 17.07,
+  "gainPct": 19.51,
+  "rr": 1.14,
+  "signalTime": 1797327900000,
   "status": "pending",
-  "createdAt": 1797327041939
+  "createdAt": 1797327943002
  }
 ]
