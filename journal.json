@@ -32892,5 +32892,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "TOWNSUSDT::ChoCh::1797299100000",
+  "symbol": "TOWNSUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00068,
+  "sl": 0.0006245000000000001,
+  "tp": 0.0007465,
+  "tpSrc": "EQ",
+  "slPct": 8.16,
+  "gainPct": 9.78,
+  "rr": 1.2,
+  "signalTime": 1797299100000,
+  "status": "pending",
+  "createdAt": 1797299131213
  }
 ]
