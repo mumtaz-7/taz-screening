@@ -32851,12 +32851,15 @@
   "gainPct": 9.69,
   "rr": 1.01,
   "signalTime": 1797272100000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797272134098,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1797279300000
+  "fillTime": 1797279300000,
+  "R": 1.01,
+  "resolvedTime": 1797336000000
  },
  {
   "id": "EDENUSDT::BoS::1797286500000",
