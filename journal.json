@@ -32870,5 +32870,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SAPIENUSDT::ChoCh::1797292800000",
+  "symbol": "SAPIENUSDT",
+  "setup": "ChoCh",
+  "entry": 0.03856,
+  "sl": 0.03733,
+  "tp": 0.043245,
+  "tpSrc": "EQ",
+  "slPct": 3.19,
+  "gainPct": 12.15,
+  "rr": 3.81,
+  "signalTime": 1797292800000,
+  "status": "pending",
+  "createdAt": 1797292849305
  }
 ]
