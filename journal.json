@@ -32892,12 +32892,15 @@
   "gainPct": 12.15,
   "rr": 3.81,
   "signalTime": 1797292800000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797292849305,
   "fillTime": 1797292800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 3.81,
+  "resolvedTime": 1797329700000
  },
  {
   "id": "TOWNSUSDT::ChoCh::1797299100000",
