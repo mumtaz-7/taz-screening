@@ -32982,5 +32982,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1797328800000
+ },
+ {
+  "id": "ARKUSDT::BoS::1797345000000",
+  "symbol": "ARKUSDT",
+  "setup": "BoS",
+  "entry": 0.1146,
+  "sl": 0.1077,
+  "tp": 0.2785,
+  "tpSrc": "WH",
+  "slPct": 6.02,
+  "gainPct": 143.02,
+  "rr": 23.75,
+  "signalTime": 1797345000000,
+  "status": "pending",
+  "createdAt": 1797345041149
  }
 ]
