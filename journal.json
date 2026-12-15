@@ -33044,5 +33044,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1797368400000
+ },
+ {
+  "id": "MIRAUSDT::ChoCh::1797376500000",
+  "symbol": "MIRAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0289,
+  "sl": 0.028285000000000005,
+  "tp": 0.039525,
+  "tpSrc": "EQ",
+  "slPct": 2.13,
+  "gainPct": 36.76,
+  "rr": 17.28,
+  "signalTime": 1797376500000,
+  "status": "pending",
+  "createdAt": 1797376537523
  }
 ]
