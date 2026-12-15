@@ -32937,5 +32937,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "AXLUSDT::ChoCh::1797327000000",
+  "symbol": "AXLUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0248,
+  "sl": 0.0233,
+  "tp": 0.027200000000000002,
+  "tpSrc": "EQ",
+  "slPct": 6.05,
+  "gainPct": 9.68,
+  "rr": 1.6,
+  "signalTime": 1797327000000,
+  "status": "pending",
+  "createdAt": 1797327041939
  }
 ]
