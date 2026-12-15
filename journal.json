@@ -32937,12 +32937,15 @@
   "gainPct": 28.97,
   "rr": 3.02,
   "signalTime": 1797318900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797318934364,
   "fillTime": 1797318900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797373800000
  },
  {
   "id": "AXLUSDT::ChoCh::1797327000000",
