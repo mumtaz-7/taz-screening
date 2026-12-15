@@ -32864,12 +32864,15 @@
   "gainPct": 29.13,
   "rr": 2,
   "signalTime": 1797286500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797286534065,
   "fillTime": 1797286500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797294600000
  },
  {
   "id": "SAPIENUSDT::ChoCh::1797292800000",
