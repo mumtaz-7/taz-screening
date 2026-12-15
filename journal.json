@@ -33057,11 +33057,14 @@
   "gainPct": 36.76,
   "rr": 17.28,
   "signalTime": 1797376500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797376537523,
   "fillTime": 1797376500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797377400000
  }
 ]
