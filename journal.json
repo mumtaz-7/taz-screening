@@ -33066,5 +33066,20 @@
   ],
   "R": -1,
   "resolvedTime": 1797377400000
+ },
+ {
+  "id": "STRKUSDT::ChoCh::1797390900000",
+  "symbol": "STRKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04402,
+  "sl": 0.042265,
+  "tp": 0.05017,
+  "tpSrc": "WH",
+  "slPct": 3.99,
+  "gainPct": 13.97,
+  "rr": 3.5,
+  "signalTime": 1797390900000,
+  "status": "pending",
+  "createdAt": 1797390932900
  }
 ]
