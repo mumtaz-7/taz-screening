@@ -33148,5 +33148,20 @@
    "open"
   ],
   "fillTime": 1797408000000
+ },
+ {
+  "id": "REDUSDT::BoS::1797415200000",
+  "symbol": "REDUSDT",
+  "setup": "BoS",
+  "entry": 0.0759,
+  "sl": 0.07125000000000001,
+  "tp": 0.0897,
+  "tpSrc": "WH",
+  "slPct": 6.13,
+  "gainPct": 18.18,
+  "rr": 2.97,
+  "signalTime": 1797415200000,
+  "status": "pending",
+  "createdAt": 1797415249644
  }
 ]
