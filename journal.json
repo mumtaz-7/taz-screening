@@ -33208,5 +33208,20 @@
   "status": "pending",
   "createdAt": 1797427844312,
   "notified": []
+ },
+ {
+  "id": "SENTUSDT::ChoCh::1797433200000",
+  "symbol": "SENTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02357,
+  "sl": 0.022520000000000002,
+  "tp": 0.02546,
+  "tpSrc": "OB",
+  "slPct": 4.45,
+  "gainPct": 8.02,
+  "rr": 1.8,
+  "signalTime": 1797433200000,
+  "status": "pending",
+  "createdAt": 1797433254072
  }
 ]
