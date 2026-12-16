@@ -33123,12 +33123,15 @@
   "gainPct": 10.03,
   "rr": 2.86,
   "signalTime": 1797403500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797403536062,
   "fillTime": 1797403500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797417000000
  },
  {
   "id": "BANKUSDT::ChoCh::1797405300000",
