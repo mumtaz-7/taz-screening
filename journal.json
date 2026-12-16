@@ -32195,12 +32195,15 @@
   "gainPct": 23.4,
   "rr": 4.13,
   "signalTime": 1796985000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1796985042193,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1796985900000
+  "fillTime": 1796985900000,
+  "R": -1,
+  "resolvedTime": 1797442200000
  },
  {
   "id": "APEUSDT::ChoCh::1796989500000",
@@ -32614,12 +32617,15 @@
   "gainPct": 17.09,
   "rr": 1.14,
   "signalTime": 1797158700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797158734028,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797159600000
+  "fillTime": 1797159600000,
+  "R": -1,
+  "resolvedTime": 1797442200000
  },
  {
   "id": "CFXUSDT::ChoCh::1797163200000",
