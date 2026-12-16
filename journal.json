@@ -33079,9 +33079,12 @@
   "gainPct": 13.97,
   "rr": 3.5,
   "signalTime": 1797390900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797390932900,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797394500000
  },
  {
   "id": "LSKUSDT::ChoCh::1797394500000",
@@ -33095,7 +33098,11 @@
   "gainPct": 7.33,
   "rr": 3.19,
   "signalTime": 1797394500000,
-  "status": "pending",
-  "createdAt": 1797394535316
+  "status": "open",
+  "createdAt": 1797394535316,
+  "fillTime": 1797394500000,
+  "notified": [
+   "open"
+  ]
  }
 ]
