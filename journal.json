@@ -33205,9 +33205,13 @@
   "gainPct": 10.64,
   "rr": 3.29,
   "signalTime": 1797427800000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797427844312,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797434100000
  },
  {
   "id": "SENTUSDT::ChoCh::1797433200000",
@@ -33221,8 +33225,11 @@
   "gainPct": 8.02,
   "rr": 1.8,
   "signalTime": 1797433200000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797433254072,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797434100000
  }
 ]
