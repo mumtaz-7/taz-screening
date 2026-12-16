@@ -33079,12 +33079,15 @@
   "gainPct": 13.97,
   "rr": 3.5,
   "signalTime": 1797390900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797390932900,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797394500000
+  "fillTime": 1797394500000,
+  "R": -1,
+  "resolvedTime": 1797399000000
  },
  {
   "id": "LSKUSDT::ChoCh::1797394500000",
