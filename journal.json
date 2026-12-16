@@ -33189,5 +33189,20 @@
   "status": "pending",
   "createdAt": 1797421534321,
   "notified": []
+ },
+ {
+  "id": "FFUSDT::BoS::1797427800000",
+  "symbol": "FFUSDT",
+  "setup": "BoS",
+  "entry": 0.03902,
+  "sl": 0.03776,
+  "tp": 0.04317,
+  "tpSrc": "OB",
+  "slPct": 3.23,
+  "gainPct": 10.64,
+  "rr": 3.29,
+  "signalTime": 1797427800000,
+  "status": "pending",
+  "createdAt": 1797427844312
  }
 ]
