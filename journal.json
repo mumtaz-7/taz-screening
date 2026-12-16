@@ -33110,5 +33110,20 @@
   ],
   "R": -1,
   "resolvedTime": 1797401700000
+ },
+ {
+  "id": "SENTUSDT::ChoCh::1797403500000",
+  "symbol": "SENTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02314,
+  "sl": 0.022329999999999996,
+  "tp": 0.02546,
+  "tpSrc": "OB",
+  "slPct": 3.5,
+  "gainPct": 10.03,
+  "rr": 2.86,
+  "signalTime": 1797403500000,
+  "status": "pending",
+  "createdAt": 1797403536062
  }
 ]
