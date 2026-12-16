@@ -33148,12 +33148,15 @@
   "gainPct": 22.13,
   "rr": 2.25,
   "signalTime": 1797405300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797405334471,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797408000000
+  "fillTime": 1797408000000,
+  "R": -1,
+  "resolvedTime": 1797441300000
  },
  {
   "id": "REDUSDT::BoS::1797415200000",
