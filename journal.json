@@ -33082,5 +33082,20 @@
   "status": "pending",
   "createdAt": 1797390932900,
   "notified": []
+ },
+ {
+  "id": "LSKUSDT::ChoCh::1797394500000",
+  "symbol": "LSKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1174,
+  "sl": 0.1147,
+  "tp": 0.126,
+  "tpSrc": "EQ",
+  "slPct": 2.3,
+  "gainPct": 7.33,
+  "rr": 3.19,
+  "signalTime": 1797394500000,
+  "status": "pending",
+  "createdAt": 1797394535316
  }
 ]
