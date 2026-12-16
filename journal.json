@@ -33018,12 +33018,15 @@
   "gainPct": 7.43,
   "rr": 1.11,
   "signalTime": 1797349500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797349532006,
   "fillTime": 1797349500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797420600000
  },
  {
   "id": "FRAXUSDT::ChoCh::1797365700000",
@@ -33170,5 +33173,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ARKUSDT::ChoCh::1797421500000",
+  "symbol": "ARKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.147,
+  "sl": 0.12180000000000002,
+  "tp": 0.235,
+  "tpSrc": "EQ",
+  "slPct": 17.14,
+  "gainPct": 59.86,
+  "rr": 3.49,
+  "signalTime": 1797421500000,
+  "status": "pending",
+  "createdAt": 1797421534321
  }
 ]
