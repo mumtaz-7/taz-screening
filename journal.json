@@ -33186,9 +33186,12 @@
   "gainPct": 59.86,
   "rr": 3.49,
   "signalTime": 1797421500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797421534321,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797430500000
  },
  {
   "id": "FFUSDT::BoS::1797427800000",
