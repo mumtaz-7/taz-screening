@@ -33383,5 +33383,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "FILUSDT::BoS::1797526800000",
+  "symbol": "FILUSDT",
+  "setup": "BoS",
+  "entry": 0.4257,
+  "sl": 0.41055,
+  "tp": 0.4667,
+  "tpSrc": "WH",
+  "slPct": 3.56,
+  "gainPct": 9.63,
+  "rr": 2.71,
+  "signalTime": 1797526800000,
+  "status": "pending",
+  "createdAt": 1797526846557
  }
 ]
