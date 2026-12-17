@@ -33335,9 +33335,13 @@
   "gainPct": 27.02,
   "rr": 2.58,
   "signalTime": 1797499800000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797499845297,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797521400000
  },
  {
   "id": "ARKUSDT::BoS::1797516000000",
