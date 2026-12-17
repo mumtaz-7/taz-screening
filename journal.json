@@ -33322,5 +33322,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "FRAXUSDT::ChoCh::1797499800000",
+  "symbol": "FRAXUSDT",
+  "setup": "ChoCh",
+  "entry": 0.3005,
+  "sl": 0.269,
+  "tp": 0.3817,
+  "tpSrc": "WH",
+  "slPct": 10.48,
+  "gainPct": 27.02,
+  "rr": 2.58,
+  "signalTime": 1797499800000,
+  "status": "pending",
+  "createdAt": 1797499845297
  }
 ]
