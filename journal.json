@@ -33357,5 +33357,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "EGLDUSDT::BoS::1797520500000",
+  "symbol": "EGLDUSDT",
+  "setup": "BoS",
+  "entry": 2.298,
+  "sl": 2.1045,
+  "tp": 2.69,
+  "tpSrc": "WH",
+  "slPct": 8.42,
+  "gainPct": 17.06,
+  "rr": 2.03,
+  "signalTime": 1797520500000,
+  "status": "pending",
+  "createdAt": 1797520533718
  }
 ]
