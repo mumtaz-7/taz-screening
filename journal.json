@@ -33303,5 +33303,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BARDUSDT::ChoCh::1797485400000",
+  "symbol": "BARDUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0818,
+  "sl": 0.07369999999999999,
+  "tp": 0.1009,
+  "tpSrc": "WH",
+  "slPct": 9.9,
+  "gainPct": 23.35,
+  "rr": 2.36,
+  "signalTime": 1797485400000,
+  "status": "pending",
+  "createdAt": 1797485438465
  }
 ]
