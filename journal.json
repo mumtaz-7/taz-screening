@@ -33355,12 +33355,15 @@
   "gainPct": 29.5,
   "rr": 10.12,
   "signalTime": 1797516000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797516046498,
   "fillTime": 1797516000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797523200000
  },
  {
   "id": "EGLDUSDT::BoS::1797520500000",
