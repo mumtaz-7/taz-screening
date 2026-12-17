@@ -33338,5 +33338,20 @@
   "status": "pending",
   "createdAt": 1797499845297,
   "notified": []
+ },
+ {
+  "id": "ARKUSDT::BoS::1797516000000",
+  "symbol": "ARKUSDT",
+  "setup": "BoS",
+  "entry": 0.139,
+  "sl": 0.13495000000000001,
+  "tp": 0.18,
+  "tpSrc": "WH",
+  "slPct": 2.91,
+  "gainPct": 29.5,
+  "rr": 10.12,
+  "signalTime": 1797516000000,
+  "status": "pending",
+  "createdAt": 1797516046498
  }
 ]
