@@ -33262,5 +33262,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ARKUSDT::BoS::1797466500000",
+  "symbol": "ARKUSDT",
+  "setup": "BoS",
+  "entry": 0.145,
+  "sl": 0.1351,
+  "tp": 0.3651,
+  "tpSrc": "WH",
+  "slPct": 6.83,
+  "gainPct": 151.79,
+  "rr": 22.23,
+  "signalTime": 1797466500000,
+  "status": "pending",
+  "createdAt": 1797466553395
  }
 ]
