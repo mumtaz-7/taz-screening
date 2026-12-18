@@ -33504,8 +33504,12 @@
   "gainPct": 11.09,
   "rr": 2.49,
   "signalTime": 1797611400000,
-  "status": "pending",
-  "createdAt": 1797611440512
+  "status": "open",
+  "createdAt": 1797611440512,
+  "fillTime": 1797611400000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "LISTAUSDT::BoS::1797611400000",
@@ -33520,6 +33524,7 @@
   "rr": 1.87,
   "signalTime": 1797611400000,
   "status": "pending",
-  "createdAt": 1797611440512
+  "createdAt": 1797611440512,
+  "notified": []
  }
 ]
