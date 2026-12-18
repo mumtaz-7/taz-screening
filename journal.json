@@ -33428,5 +33428,20 @@
    "open"
   ],
   "fillTime": 1797572700000
+ },
+ {
+  "id": "SKYUSDT::ChoCh::1797581700000",
+  "symbol": "SKYUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04592,
+  "sl": 0.04544,
+  "tp": 0.04979,
+  "tpSrc": "WH",
+  "slPct": 1.05,
+  "gainPct": 8.43,
+  "rr": 8.06,
+  "signalTime": 1797581700000,
+  "status": "pending",
+  "createdAt": 1797581737745
  }
 ]
