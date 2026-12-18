@@ -33256,12 +33256,15 @@
   "gainPct": 7.86,
   "rr": 2.18,
   "signalTime": 1797464700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797464730863,
   "fillTime": 1797464700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797579900000
  },
  {
   "id": "ARKUSDT::BoS::1797466500000",
