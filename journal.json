@@ -33377,12 +33377,15 @@
   "gainPct": 17.06,
   "rr": 2.03,
   "signalTime": 1797520500000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797520533718,
   "fillTime": 1797520500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.03,
+  "resolvedTime": 1797576300000
  },
  {
   "id": "FILUSDT::BoS::1797526800000",
