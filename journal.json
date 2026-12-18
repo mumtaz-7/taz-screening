@@ -33491,5 +33491,35 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "FILUSDT::ChoCh::1797611400000",
+  "symbol": "FILUSDT",
+  "setup": "ChoCh",
+  "entry": 0.4321,
+  "sl": 0.41290000000000004,
+  "tp": 0.48,
+  "tpSrc": "WH",
+  "slPct": 4.44,
+  "gainPct": 11.09,
+  "rr": 2.49,
+  "signalTime": 1797611400000,
+  "status": "pending",
+  "createdAt": 1797611440512
+ },
+ {
+  "id": "LISTAUSDT::BoS::1797611400000",
+  "symbol": "LISTAUSDT",
+  "setup": "BoS",
+  "entry": 0.124,
+  "sl": 0.1162,
+  "tp": 0.1386,
+  "tpSrc": "WH",
+  "slPct": 6.29,
+  "gainPct": 11.77,
+  "rr": 1.87,
+  "signalTime": 1797611400000,
+  "status": "pending",
+  "createdAt": 1797611440512
  }
 ]

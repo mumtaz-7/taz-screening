@@ -1,6 +1,8 @@
 {
   "ready": [
-    "EGLDUSDT::BoS"
+    "EGLDUSDT::BoS",
+    "FILUSDT::ChoCh",
+    "LISTAUSDT::BoS"
   ],
-  "at": "2026-12-18T16:15:46.668Z"
+  "at": "2026-12-18T16:30:40.511Z"
 }
