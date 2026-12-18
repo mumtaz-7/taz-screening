@@ -33403,5 +33403,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "EDENUSDT::BoS::1797571800000",
+  "symbol": "EDENUSDT",
+  "setup": "BoS",
+  "entry": 0.0652,
+  "sl": 0.055465,
+  "tp": 0.08979,
+  "tpSrc": "OB",
+  "slPct": 14.93,
+  "gainPct": 37.71,
+  "rr": 2.53,
+  "signalTime": 1797571800000,
+  "status": "pending",
+  "createdAt": 1797571838887
  }
 ]
