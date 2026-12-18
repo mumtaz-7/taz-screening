@@ -33450,5 +33450,20 @@
   "fillTime": 1797582600000,
   "R": -1,
   "resolvedTime": 1797583500000
+ },
+ {
+  "id": "SKYUSDT::ChoCh::1797595200000",
+  "symbol": "SKYUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04634,
+  "sl": 0.043865,
+  "tp": 0.04979,
+  "tpSrc": "WH",
+  "slPct": 5.34,
+  "gainPct": 7.44,
+  "rr": 1.39,
+  "signalTime": 1797595200000,
+  "status": "pending",
+  "createdAt": 1797595259000
  }
 ]
