@@ -33532,5 +33532,20 @@
   "fillTime": 1797614100000,
   "R": -1,
   "resolvedTime": 1797626700000
+ },
+ {
+  "id": "MMTUSDT::ChoCh::1797644700000",
+  "symbol": "MMTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1554,
+  "sl": 0.14399999999999996,
+  "tp": 0.1988,
+  "tpSrc": "WH",
+  "slPct": 7.34,
+  "gainPct": 27.93,
+  "rr": 3.81,
+  "signalTime": 1797644700000,
+  "status": "pending",
+  "createdAt": 1797644737262
  }
 ]
