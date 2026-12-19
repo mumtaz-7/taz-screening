@@ -33554,5 +33554,20 @@
    "open"
   ],
   "fillTime": 1797646500000
+ },
+ {
+  "id": "EDENUSDT::ChoCh::1797660900000",
+  "symbol": "EDENUSDT",
+  "setup": "ChoCh",
+  "entry": 0.07778,
+  "sl": 0.06944,
+  "tp": 0.09536,
+  "tpSrc": "WH",
+  "slPct": 10.72,
+  "gainPct": 22.6,
+  "rr": 2.11,
+  "signalTime": 1797660900000,
+  "status": "pending",
+  "createdAt": 1797660936202
  }
 ]
