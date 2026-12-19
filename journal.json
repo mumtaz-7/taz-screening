@@ -33504,12 +33504,15 @@
   "gainPct": 11.09,
   "rr": 2.49,
   "signalTime": 1797611400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797611440512,
   "fillTime": 1797611400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.49,
+  "resolvedTime": 1797647400000
  },
  {
   "id": "LISTAUSDT::BoS::1797611400000",
