@@ -33573,9 +33573,12 @@
   "gainPct": 22.6,
   "rr": 2.11,
   "signalTime": 1797660900000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797660936202,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "MMTUSDT::BoS::1797667200000",
