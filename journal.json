@@ -33570,5 +33570,20 @@
   "status": "pending",
   "createdAt": 1797660936202,
   "notified": []
+ },
+ {
+  "id": "MMTUSDT::BoS::1797667200000",
+  "symbol": "MMTUSDT",
+  "setup": "BoS",
+  "entry": 0.1728,
+  "sl": 0.15419999999999998,
+  "tp": 0.1988,
+  "tpSrc": "WH",
+  "slPct": 10.76,
+  "gainPct": 15.05,
+  "rr": 1.4,
+  "signalTime": 1797667200000,
+  "status": "pending",
+  "createdAt": 1797667260608
  }
 ]
