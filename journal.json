@@ -32965,12 +32965,15 @@
   "gainPct": 9.68,
   "rr": 1.6,
   "signalTime": 1797327000000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797327041939,
   "fillTime": 1797327000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.6,
+  "resolvedTime": 1797670800000
  },
  {
   "id": "BANKUSDT::ChoCh::1797327900000",
