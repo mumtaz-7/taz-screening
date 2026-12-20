@@ -33678,5 +33678,20 @@
   "status": "pending",
   "createdAt": 1797738343881,
   "notified": []
+ },
+ {
+  "id": "INITUSDT::ChoCh::1797741900000",
+  "symbol": "INITUSDT",
+  "setup": "ChoCh",
+  "entry": 0.2953,
+  "sl": 0.25684,
+  "tp": 0.37888,
+  "tpSrc": "WH",
+  "slPct": 13.02,
+  "gainPct": 28.3,
+  "rr": 2.17,
+  "signalTime": 1797741900000,
+  "status": "pending",
+  "createdAt": 1797741935343
  }
 ]
