@@ -33786,5 +33786,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "RESOLVUSDT::ChoCh::1797781500000",
+  "symbol": "RESOLVUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01191,
+  "sl": 0.010635,
+  "tp": 0.01366,
+  "tpSrc": "WH",
+  "slPct": 10.71,
+  "gainPct": 14.69,
+  "rr": 1.37,
+  "signalTime": 1797781500000,
+  "status": "pending",
+  "createdAt": 1797781549436
  }
 ]
