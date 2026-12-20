@@ -33640,5 +33640,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "MMTUSDT::ChoCh::1797730200000",
+  "symbol": "MMTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1701,
+  "sl": 0.15704999999999997,
+  "tp": 0.1869,
+  "tpSrc": "EQ",
+  "slPct": 7.67,
+  "gainPct": 9.88,
+  "rr": 1.29,
+  "signalTime": 1797730200000,
+  "status": "pending",
+  "createdAt": 1797730239533
  }
 ]
