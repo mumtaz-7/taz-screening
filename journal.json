@@ -33737,6 +33737,22 @@
   "rr": 7.8,
   "signalTime": 1797772500000,
   "status": "pending",
-  "createdAt": 1797772538102
+  "createdAt": 1797772538102,
+  "notified": []
+ },
+ {
+  "id": "VETUSDT::ChoCh::1797773400000",
+  "symbol": "VETUSDT",
+  "setup": "ChoCh",
+  "entry": 0.004619,
+  "sl": 0.004304,
+  "tp": 0.005171,
+  "tpSrc": "WH",
+  "slPct": 6.82,
+  "gainPct": 11.95,
+  "rr": 1.75,
+  "signalTime": 1797773400000,
+  "status": "pending",
+  "createdAt": 1797773442625
  }
 ]
