@@ -33678,9 +33678,13 @@
   "gainPct": 7.53,
   "rr": 2,
   "signalTime": 1797738300000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797738343881,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797746400000
  },
  {
   "id": "INITUSDT::ChoCh::1797741900000",
