@@ -33736,9 +33736,14 @@
   "gainPct": 9.19,
   "rr": 7.8,
   "signalTime": 1797772500000,
-  "status": "pending",
+  "status": "loss",
   "createdAt": 1797772538102,
-  "notified": []
+  "notified": [
+   "loss"
+  ],
+  "R": -1,
+  "fillTime": 1797775200000,
+  "resolvedTime": 1797775200000
  },
  {
   "id": "VETUSDT::ChoCh::1797773400000",
