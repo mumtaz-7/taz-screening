@@ -33723,5 +33723,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ENAUSDT::ChoCh::1797772500000",
+  "symbol": "ENAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1273,
+  "sl": 0.1258,
+  "tp": 0.139,
+  "tpSrc": "WH",
+  "slPct": 1.18,
+  "gainPct": 9.19,
+  "rr": 7.8,
+  "signalTime": 1797772500000,
+  "status": "pending",
+  "createdAt": 1797772538102
  }
 ]
