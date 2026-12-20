@@ -33617,12 +33617,15 @@
   "gainPct": 84.55,
   "rr": 3.69,
   "signalTime": 1797669900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797669944063,
   "fillTime": 1797669900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797779700000
  },
  {
   "id": "BARDUSDT::BoS::1797711300000",
