@@ -33653,12 +33653,15 @@
   "gainPct": 9.88,
   "rr": 1.29,
   "signalTime": 1797730200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797730239533,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797733800000
+  "fillTime": 1797733800000,
+  "R": -1,
+  "resolvedTime": 1797739200000
  },
  {
   "id": "STRKUSDT::ChoCh::1797738300000",
