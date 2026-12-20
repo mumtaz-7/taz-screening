@@ -33799,7 +33799,26 @@
   "gainPct": 14.69,
   "rr": 1.37,
   "signalTime": 1797781500000,
+  "status": "open",
+  "createdAt": 1797781549436,
+  "fillTime": 1797781500000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "VETUSDT::BoS::1797782400000",
+  "symbol": "VETUSDT",
+  "setup": "BoS",
+  "entry": 0.004676,
+  "sl": 0.0043925,
+  "tp": 0.005171,
+  "tpSrc": "WH",
+  "slPct": 6.06,
+  "gainPct": 10.59,
+  "rr": 1.75,
+  "signalTime": 1797782400000,
   "status": "pending",
-  "createdAt": 1797781549436
+  "createdAt": 1797782442878
  }
 ]
