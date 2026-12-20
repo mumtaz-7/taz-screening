@@ -33799,12 +33799,15 @@
   "gainPct": 14.69,
   "rr": 1.37,
   "signalTime": 1797781500000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797781549436,
   "fillTime": 1797781500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.37,
+  "resolvedTime": 1797786000000
  },
  {
   "id": "VETUSDT::BoS::1797782400000",
