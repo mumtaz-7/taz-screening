@@ -33911,5 +33911,20 @@
    "open"
   ],
   "fillTime": 1797894000000
+ },
+ {
+  "id": "RESOLVUSDT::ChoCh::1797895800000",
+  "symbol": "RESOLVUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00921,
+  "sl": 0.008910000000000001,
+  "tp": 0.011380000000000001,
+  "tpSrc": "EQ",
+  "slPct": 3.26,
+  "gainPct": 23.56,
+  "rr": 7.23,
+  "signalTime": 1797895800000,
+  "status": "pending",
+  "createdAt": 1797895840654
  }
 ]
