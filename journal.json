@@ -33892,5 +33892,20 @@
   ],
   "R": -1,
   "resolvedTime": 1797858900000
+ },
+ {
+  "id": "TAOUSDT::ChoCh::1797893100000",
+  "symbol": "TAOUSDT",
+  "setup": "ChoCh",
+  "entry": 166.8,
+  "sl": 161.85,
+  "tp": 182.8,
+  "tpSrc": "WH",
+  "slPct": 2.97,
+  "gainPct": 9.59,
+  "rr": 3.23,
+  "signalTime": 1797893100000,
+  "status": "pending",
+  "createdAt": 1797893137987
  }
 ]
