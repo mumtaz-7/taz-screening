@@ -33726,12 +33726,15 @@
   "gainPct": 9.53,
   "rr": 1.49,
   "signalTime": 1797768900000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797768948687,
   "fillTime": 1797768900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.49,
+  "resolvedTime": 1797840900000
  },
  {
   "id": "ENAUSDT::ChoCh::1797772500000",
