@@ -33775,12 +33775,15 @@
   "gainPct": 11.95,
   "rr": 1.75,
   "signalTime": 1797773400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797773442625,
   "fillTime": 1797773400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797869700000
  },
  {
   "id": "FRAXUSDT::ChoCh::1797774300000",
