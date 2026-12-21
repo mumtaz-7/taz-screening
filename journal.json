@@ -33852,5 +33852,20 @@
    "open"
   ],
   "fillTime": 1797831900000
+ },
+ {
+  "id": "TAOUSDT::ChoCh::1797836400000",
+  "symbol": "TAOUSDT",
+  "setup": "ChoCh",
+  "entry": 170.1,
+  "sl": 167.1,
+  "tp": 182.8,
+  "tpSrc": "WH",
+  "slPct": 1.76,
+  "gainPct": 7.47,
+  "rr": 4.23,
+  "signalTime": 1797836400000,
+  "status": "pending",
+  "createdAt": 1797836450347
  }
 ]
