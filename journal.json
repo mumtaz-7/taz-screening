@@ -33924,12 +33924,15 @@
   "gainPct": 23.56,
   "rr": 7.23,
   "signalTime": 1797895800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797895840654,
   "fillTime": 1797895800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797915600000
  },
  {
   "id": "CFGUSDT::BoS::1797898500000",
