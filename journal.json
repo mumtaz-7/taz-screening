@@ -33908,12 +33908,15 @@
   "gainPct": 9.59,
   "rr": 3.23,
   "signalTime": 1797893100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797893137987,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1797894000000
+  "fillTime": 1797894000000,
+  "R": -1,
+  "resolvedTime": 1797959700000
  },
  {
   "id": "RESOLVUSDT::ChoCh::1797895800000",
