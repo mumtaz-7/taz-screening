@@ -34058,7 +34058,8 @@
   "rr": 2.17,
   "signalTime": 1797971400000,
   "status": "pending",
-  "createdAt": 1797971442562
+  "createdAt": 1797971442562,
+  "notified": []
  },
  {
   "id": "ZKCUSDT::ChoCh::1797971400000",
@@ -34073,6 +34074,7 @@
   "rr": 5.26,
   "signalTime": 1797971400000,
   "status": "pending",
-  "createdAt": 1797971442562
+  "createdAt": 1797971442562,
+  "notified": []
  }
 ]
