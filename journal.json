@@ -34044,5 +34044,35 @@
    "open"
   ],
   "fillTime": 1797958800000
+ },
+ {
+  "id": "STRKUSDT::BoS::1797971400000",
+  "symbol": "STRKUSDT",
+  "setup": "BoS",
+  "entry": 0.04996,
+  "sl": 0.046990000000000004,
+  "tp": 0.05641,
+  "tpSrc": "WH",
+  "slPct": 5.94,
+  "gainPct": 12.91,
+  "rr": 2.17,
+  "signalTime": 1797971400000,
+  "status": "pending",
+  "createdAt": 1797971442562
+ },
+ {
+  "id": "ZKCUSDT::ChoCh::1797971400000",
+  "symbol": "ZKCUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01751,
+  "sl": 0.01715,
+  "tp": 0.019405,
+  "tpSrc": "EQ",
+  "slPct": 2.06,
+  "gainPct": 10.82,
+  "rr": 5.26,
+  "signalTime": 1797971400000,
+  "status": "pending",
+  "createdAt": 1797971442562
  }
 ]
