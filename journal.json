@@ -33179,12 +33179,15 @@
   "gainPct": 18.18,
   "rr": 2.97,
   "signalTime": 1797415200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1797415249644,
   "fillTime": 1797415200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1797958800000
  },
  {
   "id": "ARKUSDT::ChoCh::1797421500000",
@@ -34032,8 +34035,11 @@
   "gainPct": 14.91,
   "rr": 1.41,
   "signalTime": 1797955200000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797955258753,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797958800000
  }
 ]
