@@ -34038,12 +34038,15 @@
   "gainPct": 14.91,
   "rr": 1.41,
   "signalTime": 1797955200000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1797955258753,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1797958800000
+  "fillTime": 1797958800000,
+  "R": 1.41,
+  "resolvedTime": 1797979500000
  },
  {
   "id": "STRKUSDT::BoS::1797971400000",
@@ -34057,9 +34060,13 @@
   "gainPct": 12.91,
   "rr": 2.17,
   "signalTime": 1797971400000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1797971442562,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1797979500000
  },
  {
   "id": "ZKCUSDT::ChoCh::1797971400000",
