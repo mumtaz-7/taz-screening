@@ -33968,5 +33968,20 @@
   "status": "pending",
   "createdAt": 1797907548172,
   "notified": []
+ },
+ {
+  "id": "STRKUSDT::ChoCh::1797910200000",
+  "symbol": "STRKUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04894,
+  "sl": 0.047470000000000005,
+  "tp": 0.05641,
+  "tpSrc": "WH",
+  "slPct": 3,
+  "gainPct": 15.26,
+  "rr": 5.08,
+  "signalTime": 1797910200000,
+  "status": "pending",
+  "createdAt": 1797910239892
  }
 ]
