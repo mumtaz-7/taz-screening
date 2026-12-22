@@ -33965,9 +33965,12 @@
   "gainPct": 9.2,
   "rr": 8.56,
   "signalTime": 1797907500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1797907548172,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1797913800000
  },
  {
   "id": "STRKUSDT::ChoCh::1797910200000",
