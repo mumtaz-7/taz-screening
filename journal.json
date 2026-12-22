@@ -33930,5 +33930,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "CFGUSDT::BoS::1797898500000",
+  "symbol": "CFGUSDT",
+  "setup": "BoS",
+  "entry": 0.0559,
+  "sl": 0.05305,
+  "tp": 0.065,
+  "tpSrc": "WH",
+  "slPct": 5.1,
+  "gainPct": 16.28,
+  "rr": 3.19,
+  "signalTime": 1797898500000,
+  "status": "pending",
+  "createdAt": 1797898536261
  }
 ]
