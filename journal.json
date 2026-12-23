@@ -34140,12 +34140,15 @@
   "gainPct": 19.4,
   "rr": 9.34,
   "signalTime": 1798014600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798014656819,
   "fillTime": 1798014600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798019100000
  },
  {
   "id": "HOMEUSDT::ChoCh::1798017300000",
