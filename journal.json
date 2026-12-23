@@ -34159,8 +34159,12 @@
   "gainPct": 15.86,
   "rr": 1.35,
   "signalTime": 1798017300000,
-  "status": "pending",
-  "createdAt": 1798017337543
+  "status": "open",
+  "createdAt": 1798017337543,
+  "fillTime": 1798017300000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "ZECUSDT::ChoCh::1798017300000",
@@ -34174,7 +34178,11 @@
   "gainPct": 17.79,
   "rr": 7.46,
   "signalTime": 1798017300000,
-  "status": "pending",
-  "createdAt": 1798017337543
+  "status": "open",
+  "createdAt": 1798017337543,
+  "fillTime": 1798017300000,
+  "notified": [
+   "open"
+  ]
  }
 ]
