@@ -34234,5 +34234,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "MIRAUSDT::ChoCh::1798056000000",
+  "symbol": "MIRAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.02586,
+  "sl": 0.024825,
+  "tp": 0.031045000000000003,
+  "tpSrc": "EQ",
+  "slPct": 4,
+  "gainPct": 20.05,
+  "rr": 5.01,
+  "signalTime": 1798056000000,
+  "status": "pending",
+  "createdAt": 1798056047038
  }
 ]
