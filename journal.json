@@ -34083,5 +34083,20 @@
   "status": "pending",
   "createdAt": 1797971442562,
   "notified": []
+ },
+ {
+  "id": "TOWNSUSDT::ChoCh::1797993000000",
+  "symbol": "TOWNSUSDT",
+  "setup": "ChoCh",
+  "entry": 0.000658,
+  "sl": 0.0005815,
+  "tp": 0.000829,
+  "tpSrc": "WH",
+  "slPct": 11.63,
+  "gainPct": 25.99,
+  "rr": 2.24,
+  "signalTime": 1797993000000,
+  "status": "pending",
+  "createdAt": 1797993038791
  }
 ]
