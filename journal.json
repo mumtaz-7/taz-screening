@@ -34253,5 +34253,20 @@
    "open"
   ],
   "fillTime": 1798056900000
+ },
+ {
+  "id": "TAOUSDT::BoS::1798061400000",
+  "symbol": "TAOUSDT",
+  "setup": "BoS",
+  "entry": 168.4,
+  "sl": 165.09999999999997,
+  "tp": 182.8,
+  "tpSrc": "WH",
+  "slPct": 1.96,
+  "gainPct": 8.55,
+  "rr": 4.36,
+  "signalTime": 1798061400000,
+  "status": "pending",
+  "createdAt": 1798061441841
  }
 ]
