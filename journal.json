@@ -34146,5 +34146,35 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "HOMEUSDT::ChoCh::1798017300000",
+  "symbol": "HOMEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00725,
+  "sl": 0.006395,
+  "tp": 0.0084,
+  "tpSrc": "WH",
+  "slPct": 11.79,
+  "gainPct": 15.86,
+  "rr": 1.35,
+  "signalTime": 1798017300000,
+  "status": "pending",
+  "createdAt": 1798017337543
+ },
+ {
+  "id": "ZECUSDT::ChoCh::1798017300000",
+  "symbol": "ZECUSDT",
+  "setup": "ChoCh",
+  "entry": 717.4,
+  "sl": 700.3,
+  "tp": 845,
+  "tpSrc": "WH",
+  "slPct": 2.38,
+  "gainPct": 17.79,
+  "rr": 7.46,
+  "signalTime": 1798017300000,
+  "status": "pending",
+  "createdAt": 1798017337543
  }
 ]

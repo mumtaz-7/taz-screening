@@ -1,6 +1,8 @@
 {
   "ready": [
-    "MIRAUSDT::ChoCh"
+    "HOMEUSDT::ChoCh",
+    "MIRAUSDT::ChoCh",
+    "ZECUSDT::ChoCh"
   ],
-  "at": "2026-12-23T09:00:49.126Z"
+  "at": "2026-12-23T09:15:37.542Z"
 }
