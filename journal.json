@@ -34215,5 +34215,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798036200000
+ },
+ {
+  "id": "BMTUSDT::ChoCh::1798045200000",
+  "symbol": "BMTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01452,
+  "sl": 0.013904999999999999,
+  "tp": 0.01729,
+  "tpSrc": "EQ",
+  "slPct": 4.24,
+  "gainPct": 19.08,
+  "rr": 4.5,
+  "signalTime": 1798045200000,
+  "status": "pending",
+  "createdAt": 1798045252339
  }
 ]
