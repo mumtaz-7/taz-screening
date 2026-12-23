@@ -34187,5 +34187,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ZECUSDT::BoS::1798029000000",
+  "symbol": "ZECUSDT",
+  "setup": "BoS",
+  "entry": 722.1,
+  "sl": 697.95,
+  "tp": 845,
+  "tpSrc": "WH",
+  "slPct": 3.34,
+  "gainPct": 17.02,
+  "rr": 5.09,
+  "signalTime": 1798029000000,
+  "status": "pending",
+  "createdAt": 1798029046838
  }
 ]
