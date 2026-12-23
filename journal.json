@@ -34181,12 +34181,15 @@
   "gainPct": 17.79,
   "rr": 7.46,
   "signalTime": 1798017300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798017337543,
   "fillTime": 1798017300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798036200000
  },
  {
   "id": "ZECUSDT::BoS::1798029000000",
@@ -34200,11 +34203,14 @@
   "gainPct": 17.02,
   "rr": 5.09,
   "signalTime": 1798029000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798029046838,
   "fillTime": 1798029000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798036200000
  }
 ]
