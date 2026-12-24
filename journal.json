@@ -34351,5 +34351,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "ZECUSDT::ChoCh::1798119000000",
+  "symbol": "ZECUSDT",
+  "setup": "ChoCh",
+  "entry": 757.8,
+  "sl": 737.1,
+  "tp": 845,
+  "tpSrc": "WH",
+  "slPct": 2.73,
+  "gainPct": 11.51,
+  "rr": 4.21,
+  "signalTime": 1798119000000,
+  "status": "pending",
+  "createdAt": 1798119043659
  }
 ]
