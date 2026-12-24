@@ -34325,9 +34325,12 @@
   "gainPct": 12.77,
   "rr": 1.09,
   "signalTime": 1798106400000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798106449888,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798110000000
  },
  {
   "id": "ZILUSDT::BoS::1798110000000",
@@ -34341,7 +34344,12 @@
   "gainPct": 11.67,
   "rr": 1.08,
   "signalTime": 1798110000000,
-  "status": "pending",
-  "createdAt": 1798110048169
+  "status": "void",
+  "createdAt": 1798110048169,
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798110000000,
+  "notified": [
+   "void"
+  ]
  }
 ]
