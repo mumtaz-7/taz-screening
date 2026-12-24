@@ -34228,12 +34228,15 @@
   "gainPct": 19.08,
   "rr": 4.5,
   "signalTime": 1798045200000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798045252339,
   "fillTime": 1798045200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 4.5,
+  "resolvedTime": 1798096500000
  },
  {
   "id": "MIRAUSDT::ChoCh::1798056000000",
@@ -34293,5 +34296,20 @@
   "R": -1,
   "fillTime": 1798084800000,
   "resolvedTime": 1798084800000
+ },
+ {
+  "id": "BMTUSDT::BoS::1798097400000",
+  "symbol": "BMTUSDT",
+  "setup": "BoS",
+  "entry": 0.01529,
+  "sl": 0.01457,
+  "tp": 0.02181,
+  "tpSrc": "WH",
+  "slPct": 4.71,
+  "gainPct": 42.64,
+  "rr": 9.06,
+  "signalTime": 1798097400000,
+  "status": "pending",
+  "createdAt": 1798097443837
  }
 ]
