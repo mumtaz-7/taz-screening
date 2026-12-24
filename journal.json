@@ -34312,5 +34312,20 @@
   "status": "pending",
   "createdAt": 1798097443837,
   "notified": []
+ },
+ {
+  "id": "HOMEUSDT::ChoCh::1798106400000",
+  "symbol": "HOMEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00791,
+  "sl": 0.006979999999999999,
+  "tp": 0.00892,
+  "tpSrc": "WH",
+  "slPct": 11.76,
+  "gainPct": 12.77,
+  "rr": 1.09,
+  "signalTime": 1798106400000,
+  "status": "pending",
+  "createdAt": 1798106449888
  }
 ]
