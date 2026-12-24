@@ -34460,5 +34460,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798142400000
+ },
+ {
+  "id": "BMTUSDT::BoS::1798146000000",
+  "symbol": "BMTUSDT",
+  "setup": "BoS",
+  "entry": 0.01626,
+  "sl": 0.015674999999999998,
+  "tp": 0.02181,
+  "tpSrc": "WH",
+  "slPct": 3.6,
+  "gainPct": 34.13,
+  "rr": 9.49,
+  "signalTime": 1798146000000,
+  "status": "pending",
+  "createdAt": 1798146047037
  }
 ]
