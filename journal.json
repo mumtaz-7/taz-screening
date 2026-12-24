@@ -34409,12 +34409,15 @@
   "gainPct": 15.82,
   "rr": 10.87,
   "signalTime": 1798124400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798124460779,
   "fillTime": 1798124400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798137900000
  },
  {
   "id": "HOMEUSDT::BoS::1798129800000",
