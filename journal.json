@@ -34412,5 +34412,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "HOMEUSDT::BoS::1798129800000",
+  "symbol": "HOMEUSDT",
+  "setup": "BoS",
+  "entry": 0.0082,
+  "sl": 0.007825,
+  "tp": 0.00892,
+  "tpSrc": "WH",
+  "slPct": 4.57,
+  "gainPct": 8.78,
+  "rr": 1.92,
+  "signalTime": 1798129800000,
+  "status": "pending",
+  "createdAt": 1798129842100
  }
 ]
