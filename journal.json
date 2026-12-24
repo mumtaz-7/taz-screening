@@ -34328,5 +34328,20 @@
   "status": "pending",
   "createdAt": 1798106449888,
   "notified": []
+ },
+ {
+  "id": "ZILUSDT::BoS::1798110000000",
+  "symbol": "ZILUSDT",
+  "setup": "BoS",
+  "entry": 0.001148,
+  "sl": 0.0010235,
+  "tp": 0.001282,
+  "tpSrc": "WH",
+  "slPct": 10.84,
+  "gainPct": 11.67,
+  "rr": 1.08,
+  "signalTime": 1798110000000,
+  "status": "pending",
+  "createdAt": 1798110048169
  }
 ]
