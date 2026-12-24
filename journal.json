@@ -34285,8 +34285,13 @@
   "gainPct": 7.65,
   "rr": 2.73,
   "signalTime": 1798076700000,
-  "status": "pending",
+  "status": "loss",
   "createdAt": 1798076732099,
-  "notified": []
+  "notified": [
+   "loss"
+  ],
+  "R": -1,
+  "fillTime": 1798084800000,
+  "resolvedTime": 1798084800000
  }
 ]
