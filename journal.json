@@ -34309,9 +34309,12 @@
   "gainPct": 42.64,
   "rr": 9.06,
   "signalTime": 1798097400000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798097443837,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "HOMEUSDT::ChoCh::1798106400000",
@@ -34364,7 +34367,11 @@
   "gainPct": 11.51,
   "rr": 4.21,
   "signalTime": 1798119000000,
-  "status": "pending",
-  "createdAt": 1798119043659
+  "status": "open",
+  "createdAt": 1798119043659,
+  "fillTime": 1798119000000,
+  "notified": [
+   "open"
+  ]
  }
 ]
