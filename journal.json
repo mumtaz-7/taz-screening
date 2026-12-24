@@ -34328,12 +34328,15 @@
   "gainPct": 12.77,
   "rr": 1.09,
   "signalTime": 1798106400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798106449888,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1798110000000
+  "fillTime": 1798110000000,
+  "R": 1.09,
+  "resolvedTime": 1798133400000
  },
  {
   "id": "ZILUSDT::BoS::1798110000000",
@@ -34425,8 +34428,27 @@
   "gainPct": 8.78,
   "rr": 1.92,
   "signalTime": 1798129800000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798129842100,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798133400000
+ },
+ {
+  "id": "ZECUSDT::BoS::1798134300000",
+  "symbol": "ZECUSDT",
+  "setup": "BoS",
+  "entry": 783.8,
+  "sl": 745.1,
+  "tp": 845,
+  "tpSrc": "WH",
+  "slPct": 4.94,
+  "gainPct": 7.81,
+  "rr": 1.58,
+  "signalTime": 1798134300000,
+  "status": "pending",
+  "createdAt": 1798134335160
  }
 ]
