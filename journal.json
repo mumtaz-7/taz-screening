@@ -34393,5 +34393,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "ONDOUSDT::ChoCh::1798124400000",
+  "symbol": "ONDOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.165,
+  "sl": 0.16259999999999997,
+  "tp": 0.1911,
+  "tpSrc": "OB",
+  "slPct": 1.45,
+  "gainPct": 15.82,
+  "rr": 10.87,
+  "signalTime": 1798124400000,
+  "status": "pending",
+  "createdAt": 1798124460779
  }
 ]
