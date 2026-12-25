@@ -34121,12 +34121,15 @@
   "gainPct": 16.92,
   "rr": 5.03,
   "signalTime": 1798001100000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798001135704,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1798002900000
+  "fillTime": 1798002900000,
+  "R": 5.03,
+  "resolvedTime": 1798191000000
  },
  {
   "id": "MIRAUSDT::ChoCh::1798014600000",
