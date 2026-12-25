@@ -34650,5 +34650,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "ZILUSDT::BoS::1798223400000",
+  "symbol": "ZILUSDT",
+  "setup": "BoS",
+  "entry": 0.001131,
+  "sl": 0.0009854999999999998,
+  "tp": 0.001411,
+  "tpSrc": "WH",
+  "slPct": 12.86,
+  "gainPct": 24.76,
+  "rr": 1.92,
+  "signalTime": 1798223400000,
+  "status": "pending",
+  "createdAt": 1798223445387
  }
 ]
