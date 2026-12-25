@@ -34583,5 +34583,20 @@
    "open"
   ],
   "fillTime": 1798179300000
+ },
+ {
+  "id": "ZILUSDT::ChoCh::1798195500000",
+  "symbol": "ZILUSDT",
+  "setup": "ChoCh",
+  "entry": 0.001027,
+  "sl": 0.0009775,
+  "tp": 0.001117,
+  "tpSrc": "EQ",
+  "slPct": 4.82,
+  "gainPct": 8.76,
+  "rr": 1.82,
+  "signalTime": 1798195500000,
+  "status": "pending",
+  "createdAt": 1798195533814
  }
 ]
