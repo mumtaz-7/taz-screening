@@ -34605,5 +34605,20 @@
    "open"
   ],
   "fillTime": 1798196400000
+ },
+ {
+  "id": "ARPAUSDT::ChoCh::1798200900000",
+  "symbol": "ARPAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00717,
+  "sl": 0.006855,
+  "tp": 0.007859999999999999,
+  "tpSrc": "EQ",
+  "slPct": 4.39,
+  "gainPct": 9.62,
+  "rr": 2.19,
+  "signalTime": 1798200900000,
+  "status": "pending",
+  "createdAt": 1798200936829
  }
 ]
