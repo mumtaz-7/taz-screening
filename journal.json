@@ -34627,5 +34627,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ATUSDT::BoS::1798207200000",
+  "symbol": "ATUSDT",
+  "setup": "BoS",
+  "entry": 0.0463,
+  "sl": 0.0433,
+  "tp": 0.0523,
+  "tpSrc": "WH",
+  "slPct": 6.48,
+  "gainPct": 12.96,
+  "rr": 2,
+  "signalTime": 1798207200000,
+  "status": "pending",
+  "createdAt": 1798207259292
  }
 ]
