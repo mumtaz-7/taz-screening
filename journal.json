@@ -34473,12 +34473,15 @@
   "gainPct": 34.13,
   "rr": 9.49,
   "signalTime": 1798146000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798146047037,
   "fillTime": 1798146000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798156800000
  },
  {
   "id": "ARPAUSDT::ChoCh::1798151400000",
