@@ -34669,5 +34669,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SUPERUSDT::ChoCh::1798240500000",
+  "symbol": "SUPERUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1041,
+  "sl": 0.0999,
+  "tp": 0.1269,
+  "tpSrc": "WH",
+  "slPct": 4.03,
+  "gainPct": 21.9,
+  "rr": 5.43,
+  "signalTime": 1798240500000,
+  "status": "pending",
+  "createdAt": 1798240535095
  }
 ]
