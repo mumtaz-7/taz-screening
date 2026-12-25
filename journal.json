@@ -34533,9 +34533,12 @@
   "gainPct": 15.6,
   "rr": 1.14,
   "signalTime": 1798173000000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798173043005,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798176600000
  },
  {
   "id": "HOMEUSDT::ChoCh::1798176600000",
@@ -34549,7 +34552,26 @@
   "gainPct": 12.68,
   "rr": 2.77,
   "signalTime": 1798176600000,
+  "status": "open",
+  "createdAt": 1798176643780,
+  "fillTime": 1798176600000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "ONDOUSDT::ChoCh::1798177500000",
+  "symbol": "ONDOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1638,
+  "sl": 0.16140000000000002,
+  "tp": 0.1911,
+  "tpSrc": "OB",
+  "slPct": 1.47,
+  "gainPct": 16.67,
+  "rr": 11.38,
+  "signalTime": 1798177500000,
   "status": "pending",
-  "createdAt": 1798176643780
+  "createdAt": 1798177534864
  }
 ]

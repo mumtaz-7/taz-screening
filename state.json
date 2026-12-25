@@ -1,7 +1,8 @@
 {
   "ready": [
     "BMTUSDT::BoS",
-    "HOMEUSDT::ChoCh"
+    "HOMEUSDT::ChoCh",
+    "ONDOUSDT::ChoCh"
   ],
-  "at": "2026-12-25T05:30:43.779Z"
+  "at": "2026-12-25T05:45:34.863Z"
 }
