@@ -34520,5 +34520,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BMTUSDT::BoS::1798173000000",
+  "symbol": "BMTUSDT",
+  "setup": "BoS",
+  "entry": 0.01724,
+  "sl": 0.014885,
+  "tp": 0.01993,
+  "tpSrc": "OB",
+  "slPct": 13.66,
+  "gainPct": 15.6,
+  "rr": 1.14,
+  "signalTime": 1798173000000,
+  "status": "pending",
+  "createdAt": 1798173043005
  }
 ]
