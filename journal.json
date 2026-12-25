@@ -34558,12 +34558,15 @@
   "gainPct": 12.68,
   "rr": 2.77,
   "signalTime": 1798176600000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798176643780,
   "fillTime": 1798176600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 2.77,
+  "resolvedTime": 1798197300000
  },
  {
   "id": "ONDOUSDT::ChoCh::1798177500000",
