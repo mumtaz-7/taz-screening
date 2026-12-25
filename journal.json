@@ -34501,5 +34501,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BMTUSDT::ChoCh::1798161300000",
+  "symbol": "BMTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01623,
+  "sl": 0.015870000000000002,
+  "tp": 0.01959,
+  "tpSrc": "WH",
+  "slPct": 2.22,
+  "gainPct": 20.7,
+  "rr": 9.33,
+  "signalTime": 1798161300000,
+  "status": "pending",
+  "createdAt": 1798161335895
  }
 ]
