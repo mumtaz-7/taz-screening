@@ -34602,12 +34602,15 @@
   "gainPct": 8.76,
   "rr": 1.82,
   "signalTime": 1798195500000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798195533814,
   "notified": [
-   "open"
+   "open",
+   "win"
   ],
-  "fillTime": 1798196400000
+  "fillTime": 1798196400000,
+  "R": 1.82,
+  "resolvedTime": 1798207200000
  },
  {
   "id": "ARPAUSDT::ChoCh::1798200900000",
@@ -34640,7 +34643,12 @@
   "gainPct": 12.96,
   "rr": 2,
   "signalTime": 1798207200000,
-  "status": "pending",
-  "createdAt": 1798207259292
+  "status": "void",
+  "createdAt": 1798207259292,
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798207200000,
+  "notified": [
+   "void"
+  ]
  }
 ]
