@@ -34580,12 +34580,15 @@
   "gainPct": 16.67,
   "rr": 11.38,
   "signalTime": 1798177500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798177534864,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798179300000
+  "fillTime": 1798179300000,
+  "R": -1,
+  "resolvedTime": 1798203600000
  },
  {
   "id": "ZILUSDT::ChoCh::1798195500000",
