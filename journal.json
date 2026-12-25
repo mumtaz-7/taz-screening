@@ -34495,12 +34495,15 @@
   "gainPct": 8.41,
   "rr": 2.71,
   "signalTime": 1798151400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798151439842,
   "fillTime": 1798151400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798181100000
  },
  {
   "id": "BMTUSDT::ChoCh::1798161300000",
