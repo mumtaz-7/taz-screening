@@ -34732,5 +34732,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ATUSDT::ChoCh::1798290900000",
+  "symbol": "ATUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0515,
+  "sl": 0.04925,
+  "tp": 0.0622,
+  "tpSrc": "WH",
+  "slPct": 4.37,
+  "gainPct": 20.78,
+  "rr": 4.76,
+  "signalTime": 1798290900000,
+  "status": "pending",
+  "createdAt": 1798290935263
  }
 ]
