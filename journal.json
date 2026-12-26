@@ -34713,5 +34713,20 @@
    "open"
   ],
   "fillTime": 1798269300000
+ },
+ {
+  "id": "ZKCUSDT::BoS::1798273800000",
+  "symbol": "ZKCUSDT",
+  "setup": "BoS",
+  "entry": 0.02019,
+  "sl": 0.018029999999999997,
+  "tp": 0.02276,
+  "tpSrc": "WH",
+  "slPct": 10.7,
+  "gainPct": 12.73,
+  "rr": 1.19,
+  "signalTime": 1798273800000,
+  "status": "pending",
+  "createdAt": 1798273851369
  }
 ]
