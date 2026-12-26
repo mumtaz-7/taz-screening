@@ -34272,12 +34272,15 @@
   "gainPct": 8.55,
   "rr": 4.36,
   "signalTime": 1798061400000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798061441841,
   "fillTime": 1798061400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 4.36,
+  "resolvedTime": 1798311600000
  },
  {
   "id": "RVNUSDT::ChoCh::1798076700000",
