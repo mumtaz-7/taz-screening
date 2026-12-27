@@ -34859,9 +34859,12 @@
   "gainPct": 8.79,
   "rr": 1.81,
   "signalTime": 1798353900000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798353931795,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798373700000
  },
  {
   "id": "IDUSDT::ChoCh::1798362900000",
@@ -34914,6 +34917,7 @@
   "rr": 2.1,
   "signalTime": 1798373700000,
   "status": "pending",
-  "createdAt": 1798373736573
+  "createdAt": 1798373736573,
+  "notified": []
  }
 ]
