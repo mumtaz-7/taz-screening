@@ -34738,12 +34738,15 @@
   "gainPct": 12.73,
   "rr": 1.19,
   "signalTime": 1798273800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798273851369,
   "fillTime": 1798273800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798410600000
  },
  {
   "id": "ATUSDT::ChoCh::1798290900000",
