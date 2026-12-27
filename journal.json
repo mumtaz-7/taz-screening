@@ -34827,5 +34827,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798334100000
+ },
+ {
+  "id": "AIGENSYNUSDT::ChoCh::1798346700000",
+  "symbol": "AIGENSYNUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01228,
+  "sl": 0.011515,
+  "tp": 0.013475,
+  "tpSrc": "EQ",
+  "slPct": 6.23,
+  "gainPct": 9.73,
+  "rr": 1.56,
+  "signalTime": 1798346700000,
+  "status": "pending",
+  "createdAt": 1798346737235
  }
 ]
