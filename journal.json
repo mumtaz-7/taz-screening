@@ -34881,5 +34881,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "MOVEUSDT::ChoCh::1798368300000",
+  "symbol": "MOVEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.004351,
+  "sl": 0.0041545,
+  "tp": 0.004719,
+  "tpSrc": "EQ",
+  "slPct": 4.52,
+  "gainPct": 8.46,
+  "rr": 1.87,
+  "signalTime": 1798368300000,
+  "status": "pending",
+  "createdAt": 1798368333126
  }
 ]
