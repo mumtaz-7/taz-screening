@@ -34757,12 +34757,15 @@
   "gainPct": 20.78,
   "rr": 4.76,
   "signalTime": 1798290900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798290935263,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798291800000
+  "fillTime": 1798291800000,
+  "R": -1,
+  "resolvedTime": 1798407900000
  },
  {
   "id": "IDUSDT::ChoCh::1798330500000",
