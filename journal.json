@@ -34919,8 +34919,11 @@
   "gainPct": 7.11,
   "rr": 2.1,
   "signalTime": 1798373700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798373736573,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  }
 ]
