@@ -34900,5 +34900,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PROMUSDT::BoS::1798373700000",
+  "symbol": "PROMUSDT",
+  "setup": "BoS",
+  "entry": 4.208,
+  "sl": 4.0655,
+  "tp": 4.507,
+  "tpSrc": "WH",
+  "slPct": 3.39,
+  "gainPct": 7.11,
+  "rr": 2.1,
+  "signalTime": 1798373700000,
+  "status": "pending",
+  "createdAt": 1798373736573
  }
 ]
