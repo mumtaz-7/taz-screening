@@ -34897,12 +34897,15 @@
   "gainPct": 8.46,
   "rr": 1.87,
   "signalTime": 1798368300000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798368333126,
   "fillTime": 1798368300000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798378200000
  },
  {
   "id": "PROMUSDT::BoS::1798373700000",
