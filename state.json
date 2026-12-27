@@ -1,6 +1,7 @@
 {
   "ready": [
-    "IDUSDT::ChoCh"
+    "AIGENSYNUSDT::ChoCh",
+    "VANAUSDT::ChoCh"
   ],
-  "at": "2026-12-27T00:15:37.866Z"
+  "at": "2026-12-27T00:30:37.762Z"
 }

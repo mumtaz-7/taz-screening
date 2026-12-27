@@ -34771,6 +34771,37 @@
   "rr": 1.3,
   "signalTime": 1798330500000,
   "status": "pending",
-  "createdAt": 1798330537867
+  "createdAt": 1798330537867,
+  "notified": []
+ },
+ {
+  "id": "AIGENSYNUSDT::ChoCh::1798331400000",
+  "symbol": "AIGENSYNUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0121,
+  "sl": 0.011845,
+  "tp": 0.013475,
+  "tpSrc": "EQ",
+  "slPct": 2.11,
+  "gainPct": 11.36,
+  "rr": 5.39,
+  "signalTime": 1798331400000,
+  "status": "pending",
+  "createdAt": 1798331437763
+ },
+ {
+  "id": "VANAUSDT::ChoCh::1798331400000",
+  "symbol": "VANAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.634,
+  "sl": 0.6205,
+  "tp": 0.727,
+  "tpSrc": "EQ",
+  "slPct": 2.13,
+  "gainPct": 14.67,
+  "rr": 6.89,
+  "signalTime": 1798331400000,
+  "status": "pending",
+  "createdAt": 1798331437763
  }
 ]
