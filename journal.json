@@ -34770,9 +34770,13 @@
   "gainPct": 9.65,
   "rr": 1.3,
   "signalTime": 1798330500000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798330537867,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798333200000
  },
  {
   "id": "AIGENSYNUSDT::ChoCh::1798331400000",
