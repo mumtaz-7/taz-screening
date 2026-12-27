@@ -34786,8 +34786,12 @@
   "gainPct": 11.36,
   "rr": 5.39,
   "signalTime": 1798331400000,
-  "status": "pending",
-  "createdAt": 1798331437763
+  "status": "open",
+  "createdAt": 1798331437763,
+  "fillTime": 1798331400000,
+  "notified": [
+   "open"
+  ]
  },
  {
   "id": "VANAUSDT::ChoCh::1798331400000",
@@ -34801,7 +34805,11 @@
   "gainPct": 14.67,
   "rr": 6.89,
   "signalTime": 1798331400000,
-  "status": "pending",
-  "createdAt": 1798331437763
+  "status": "open",
+  "createdAt": 1798331437763,
+  "fillTime": 1798331400000,
+  "notified": [
+   "open"
+  ]
  }
 ]
