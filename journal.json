@@ -34890,12 +34890,15 @@
   "gainPct": 22.58,
   "rr": 2.18,
   "signalTime": 1798362900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798362941830,
   "fillTime": 1798362900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798420500000
  },
  {
   "id": "MOVEUSDT::ChoCh::1798368300000",
