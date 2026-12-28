@@ -34253,12 +34253,15 @@
   "gainPct": 20.05,
   "rr": 5.01,
   "signalTime": 1798056000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798056047038,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798056900000
+  "fillTime": 1798056900000,
+  "R": -1,
+  "resolvedTime": 1798421400000
  },
  {
   "id": "TAOUSDT::BoS::1798061400000",
