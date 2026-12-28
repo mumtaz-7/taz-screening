@@ -34937,5 +34937,20 @@
    "void"
   ],
   "voidReason": "ga-retest"
+ },
+ {
+  "id": "SAHARAUSDT::ChoCh::1798418700000",
+  "symbol": "SAHARAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0046,
+  "sl": 0.004285,
+  "tp": 0.00517,
+  "tpSrc": "WH",
+  "slPct": 6.85,
+  "gainPct": 12.39,
+  "rr": 1.81,
+  "signalTime": 1798418700000,
+  "status": "pending",
+  "createdAt": 1798418729937
  }
 ]
