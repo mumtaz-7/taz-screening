@@ -34968,5 +34968,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798472700000
+ },
+ {
+  "id": "PUMPUSDT::BoS::1798476300000",
+  "symbol": "PUMPUSDT",
+  "setup": "BoS",
+  "entry": 0.003165,
+  "sl": 0.0030900000000000003,
+  "tp": 0.003501,
+  "tpSrc": "WH",
+  "slPct": 2.37,
+  "gainPct": 10.62,
+  "rr": 4.48,
+  "signalTime": 1798476300000,
+  "status": "pending",
+  "createdAt": 1798476337802
  }
 ]
