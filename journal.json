@@ -35150,7 +35150,26 @@
   "gainPct": 7.58,
   "rr": 1.22,
   "signalTime": 1798569000000,
+  "status": "open",
+  "createdAt": 1798569049222,
+  "fillTime": 1798569000000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "EDENUSDT::BoS::1798569900000",
+  "symbol": "EDENUSDT",
+  "setup": "BoS",
+  "entry": 0.05323,
+  "sl": 0.050245,
+  "tp": 0.05844,
+  "tpSrc": "OB",
+  "slPct": 5.61,
+  "gainPct": 9.79,
+  "rr": 1.75,
+  "signalTime": 1798569900000,
   "status": "pending",
-  "createdAt": 1798569049222
+  "createdAt": 1798569938488
  }
 ]
