@@ -35009,5 +35009,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BARDUSDT::BoS::1798517700000",
+  "symbol": "BARDUSDT",
+  "setup": "BoS",
+  "entry": 0.096,
+  "sl": 0.0885,
+  "tp": 0.1036,
+  "tpSrc": "WH",
+  "slPct": 7.81,
+  "gainPct": 7.92,
+  "rr": 1.01,
+  "signalTime": 1798517700000,
+  "status": "pending",
+  "createdAt": 1798517735311
  }
 ]
