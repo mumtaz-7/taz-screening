@@ -1,7 +1,8 @@
 {
   "ready": [
     "DIAUSDT::BoS",
-    "HUMAUSDT::ChoCh"
+    "HUMAUSDT::ChoCh",
+    "HYPERUSDT::ChoCh"
   ],
-  "at": "2026-12-29T09:30:46.202Z"
+  "at": "2026-12-29T09:45:51.583Z"
 }

@@ -35093,6 +35093,22 @@
   "rr": 2.5,
   "signalTime": 1798536600000,
   "status": "pending",
-  "createdAt": 1798536646203
+  "createdAt": 1798536646203,
+  "notified": []
+ },
+ {
+  "id": "HYPERUSDT::ChoCh::1798537500000",
+  "symbol": "HYPERUSDT",
+  "setup": "ChoCh",
+  "entry": 0.036,
+  "sl": 0.034800000000000005,
+  "tp": 0.0424,
+  "tpSrc": "WH",
+  "slPct": 3.33,
+  "gainPct": 17.78,
+  "rr": 5.33,
+  "signalTime": 1798537500000,
+  "status": "pending",
+  "createdAt": 1798537551584
  }
 ]
