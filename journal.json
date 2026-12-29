@@ -35092,9 +35092,12 @@
   "gainPct": 19.42,
   "rr": 2.5,
   "signalTime": 1798536600000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798536646203,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798540200000
  },
  {
   "id": "HYPERUSDT::ChoCh::1798537500000",
