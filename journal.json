@@ -35064,9 +35064,13 @@
   "gainPct": 19.05,
   "rr": 6.02,
   "signalTime": 1798532100000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798532133964,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798551900000
  },
  {
   "id": "HUMAUSDT::ChoCh::1798535700000",
