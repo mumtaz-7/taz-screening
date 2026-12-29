@@ -34379,12 +34379,15 @@
   "gainPct": 11.51,
   "rr": 4.21,
   "signalTime": 1798119000000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798119043659,
   "fillTime": 1798119000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 4.21,
+  "resolvedTime": 1798554600000
  },
  {
   "id": "BABYUSDT::ChoCh::1798122600000",
