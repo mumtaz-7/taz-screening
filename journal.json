@@ -35060,5 +35060,20 @@
   "status": "pending",
   "createdAt": 1798532133964,
   "notified": []
+ },
+ {
+  "id": "HUMAUSDT::ChoCh::1798535700000",
+  "symbol": "HUMAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00541,
+  "sl": 0.005245,
+  "tp": 0.00608,
+  "tpSrc": "WH",
+  "slPct": 3.05,
+  "gainPct": 12.38,
+  "rr": 4.06,
+  "signalTime": 1798535700000,
+  "status": "pending",
+  "createdAt": 1798535739234
  }
 ]
