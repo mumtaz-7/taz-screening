@@ -35073,7 +35073,26 @@
   "gainPct": 12.38,
   "rr": 4.06,
   "signalTime": 1798535700000,
+  "status": "open",
+  "createdAt": 1798535739234,
+  "fillTime": 1798535700000,
+  "notified": [
+   "open"
+  ]
+ },
+ {
+  "id": "DIAUSDT::BoS::1798536600000",
+  "symbol": "DIAUSDT",
+  "setup": "BoS",
+  "entry": 0.1658,
+  "sl": 0.1529,
+  "tp": 0.198,
+  "tpSrc": "OB",
+  "slPct": 7.78,
+  "gainPct": 19.42,
+  "rr": 2.5,
+  "signalTime": 1798536600000,
   "status": "pending",
-  "createdAt": 1798535739234
+  "createdAt": 1798536646203
  }
 ]
