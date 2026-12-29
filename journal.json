@@ -35044,5 +35044,20 @@
   "status": "pending",
   "createdAt": 1798530336633,
   "notified": []
+ },
+ {
+  "id": "EDENUSDT::BoS::1798532100000",
+  "symbol": "EDENUSDT",
+  "setup": "BoS",
+  "entry": 0.04788,
+  "sl": 0.046365,
+  "tp": 0.057,
+  "tpSrc": "WH",
+  "slPct": 3.16,
+  "gainPct": 19.05,
+  "rr": 6.02,
+  "signalTime": 1798532100000,
+  "status": "pending",
+  "createdAt": 1798532133964
  }
 ]
