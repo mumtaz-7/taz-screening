@@ -35041,9 +35041,13 @@
   "gainPct": 24.04,
   "rr": 2.23,
   "signalTime": 1798530300000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798530336633,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798547400000
  },
  {
   "id": "EDENUSDT::BoS::1798532100000",
