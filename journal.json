@@ -35206,5 +35206,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ZRXUSDT::ChoCh::1798596900000",
+  "symbol": "ZRXUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0667,
+  "sl": 0.06355000000000001,
+  "tp": 0.07255,
+  "tpSrc": "EQ",
+  "slPct": 4.72,
+  "gainPct": 8.77,
+  "rr": 1.86,
+  "signalTime": 1798596900000,
+  "status": "pending",
+  "createdAt": 1798596932744
  }
 ]
