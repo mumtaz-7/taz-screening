@@ -35370,5 +35370,20 @@
    "open"
   ],
   "fillTime": 1798633800000
+ },
+ {
+  "id": "YBUSDT::ChoCh::1798643700000",
+  "symbol": "YBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0637,
+  "sl": 0.05785,
+  "tp": 0.077,
+  "tpSrc": "WH",
+  "slPct": 9.18,
+  "gainPct": 20.88,
+  "rr": 2.27,
+  "signalTime": 1798643700000,
+  "status": "pending",
+  "createdAt": 1798643747456
  }
 ]
