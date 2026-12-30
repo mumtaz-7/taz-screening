@@ -35345,5 +35345,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "HAEDALUSDT::ChoCh::1798632900000",
+  "symbol": "HAEDALUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01592,
+  "sl": 0.015349999999999999,
+  "tp": 0.01844,
+  "tpSrc": "WH",
+  "slPct": 3.58,
+  "gainPct": 15.83,
+  "rr": 4.42,
+  "signalTime": 1798632900000,
+  "status": "pending",
+  "createdAt": 1798632954041
  }
 ]
