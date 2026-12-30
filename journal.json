@@ -35270,5 +35270,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "YBUSDT::BoS::1798611300000",
+  "symbol": "YBUSDT",
+  "setup": "BoS",
+  "entry": 0.0636,
+  "sl": 0.0558,
+  "tp": 0.0767,
+  "tpSrc": "WH",
+  "slPct": 12.26,
+  "gainPct": 20.6,
+  "rr": 1.68,
+  "signalTime": 1798611300000,
+  "status": "pending",
+  "createdAt": 1798611340212
  }
 ]
