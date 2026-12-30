@@ -35303,9 +35303,12 @@
   "gainPct": 19.99,
   "rr": 1.59,
   "signalTime": 1798618500000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798618536660,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "REDUSDT::BoS::1798621200000",
