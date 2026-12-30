@@ -35411,5 +35411,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "ARKMUSDT::BoS::1798668900000",
+  "symbol": "ARKMUSDT",
+  "setup": "BoS",
+  "entry": 0.062,
+  "sl": 0.05975,
+  "tp": 0.068,
+  "tpSrc": "WH",
+  "slPct": 3.63,
+  "gainPct": 9.68,
+  "rr": 2.67,
+  "signalTime": 1798668900000,
+  "status": "pending",
+  "createdAt": 1798668933993
  }
 ]
