@@ -35319,8 +35319,27 @@
   "gainPct": 35.85,
   "rr": 17.3,
   "signalTime": 1798621200000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798621248521,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798623000000
+ },
+ {
+  "id": "EDENUSDT::ChoCh::1798623900000",
+  "symbol": "EDENUSDT",
+  "setup": "ChoCh",
+  "entry": 0.05171,
+  "sl": 0.049159999999999995,
+  "tp": 0.05748,
+  "tpSrc": "WH",
+  "slPct": 4.93,
+  "gainPct": 11.16,
+  "rr": 2.26,
+  "signalTime": 1798623900000,
+  "status": "pending",
+  "createdAt": 1798623935678
  }
 ]
