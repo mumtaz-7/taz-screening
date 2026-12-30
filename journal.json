@@ -35290,5 +35290,20 @@
   ],
   "voidReason": "tp-duluan",
   "resolvedTime": 1798613100000
+ },
+ {
+  "id": "ZAMAUSDT::BoS::1798618500000",
+  "symbol": "ZAMAUSDT",
+  "setup": "BoS",
+  "entry": 0.03292,
+  "sl": 0.02878,
+  "tp": 0.0395,
+  "tpSrc": "WH",
+  "slPct": 12.58,
+  "gainPct": 19.99,
+  "rr": 1.59,
+  "signalTime": 1798618500000,
+  "status": "pending",
+  "createdAt": 1798618536660
  }
 ]
