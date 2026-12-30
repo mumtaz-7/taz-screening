@@ -35156,12 +35156,15 @@
   "gainPct": 7.58,
   "rr": 1.22,
   "signalTime": 1798569000000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798569049222,
   "fillTime": 1798569000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.22,
+  "resolvedTime": 1798590600000
  },
  {
   "id": "EDENUSDT::BoS::1798569900000",
@@ -35184,5 +35187,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798581600000
+ },
+ {
+  "id": "YBUSDT::ChoCh::1798591500000",
+  "symbol": "YBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.0581,
+  "sl": 0.05405,
+  "tp": 0.0634,
+  "tpSrc": "WH",
+  "slPct": 6.97,
+  "gainPct": 9.12,
+  "rr": 1.31,
+  "signalTime": 1798591500000,
+  "status": "pending",
+  "createdAt": 1798591535519
  }
 ]
