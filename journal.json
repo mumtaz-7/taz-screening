@@ -35386,9 +35386,12 @@
   "gainPct": 20.88,
   "rr": 2.27,
   "signalTime": 1798643700000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798643747456,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "BANANAUSDT::ChoCh::1798644600000",
