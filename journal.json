@@ -35306,5 +35306,20 @@
   "status": "pending",
   "createdAt": 1798618536660,
   "notified": []
+ },
+ {
+  "id": "REDUSDT::BoS::1798621200000",
+  "symbol": "REDUSDT",
+  "setup": "BoS",
+  "entry": 0.07962,
+  "sl": 0.07797000000000001,
+  "tp": 0.10816,
+  "tpSrc": "WH",
+  "slPct": 2.07,
+  "gainPct": 35.85,
+  "rr": 17.3,
+  "signalTime": 1798621200000,
+  "status": "pending",
+  "createdAt": 1798621248521
  }
 ]
