@@ -35364,12 +35364,15 @@
   "gainPct": 15.83,
   "rr": 4.42,
   "signalTime": 1798632900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798632954041,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798633800000
+  "fillTime": 1798633800000,
+  "R": -1,
+  "resolvedTime": 1798658100000
  },
  {
   "id": "YBUSDT::ChoCh::1798643700000",
