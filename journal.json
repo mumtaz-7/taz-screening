@@ -35339,12 +35339,15 @@
   "gainPct": 11.16,
   "rr": 2.26,
   "signalTime": 1798623900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798623935678,
   "fillTime": 1798623900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798634700000
  },
  {
   "id": "HAEDALUSDT::ChoCh::1798632900000",
