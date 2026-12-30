@@ -35200,12 +35200,15 @@
   "gainPct": 9.12,
   "rr": 1.31,
   "signalTime": 1798591500000,
-  "status": "open",
+  "status": "win",
   "createdAt": 1798591535519,
   "fillTime": 1798591500000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "win"
+  ],
+  "R": 1.31,
+  "resolvedTime": 1798600500000
  },
  {
   "id": "ZRXUSDT::ChoCh::1798596900000",
@@ -35225,5 +35228,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "CETUSUSDT::ChoCh::1798601400000",
+  "symbol": "CETUSUSDT",
+  "setup": "ChoCh",
+  "entry": 0.01628,
+  "sl": 0.01436,
+  "tp": 0.02058,
+  "tpSrc": "WH",
+  "slPct": 11.79,
+  "gainPct": 26.41,
+  "rr": 2.24,
+  "signalTime": 1798601400000,
+  "status": "pending",
+  "createdAt": 1798601441786
  }
 ]
