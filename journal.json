@@ -35490,5 +35490,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "REDUSDT::ChoCh::1798690500000",
+  "symbol": "REDUSDT",
+  "setup": "ChoCh",
+  "entry": 0.12611,
+  "sl": 0.100715,
+  "tp": 0.169,
+  "tpSrc": "WH",
+  "slPct": 20.14,
+  "gainPct": 34.01,
+  "rr": 1.69,
+  "signalTime": 1798690500000,
+  "status": "pending",
+  "createdAt": 1798690537749
  }
 ]
