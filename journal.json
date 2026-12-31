@@ -35449,9 +35449,12 @@
   "gainPct": 8.55,
   "rr": 1.09,
   "signalTime": 1798677000000,
-  "status": "pending",
+  "status": "void",
   "createdAt": 1798677044304,
-  "notified": []
+  "notified": [
+   "void"
+  ],
+  "voidReason": "ga-retest"
  },
  {
   "id": "SUPERUSDT::ChoCh::1798679700000",
