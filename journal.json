@@ -35593,5 +35593,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PROVEUSDT::ChoCh::1798718400000",
+  "symbol": "PROVEUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1218,
+  "sl": 0.1083,
+  "tp": 0.1579,
+  "tpSrc": "WH",
+  "slPct": 11.08,
+  "gainPct": 29.64,
+  "rr": 2.67,
+  "signalTime": 1798718400000,
+  "status": "pending",
+  "createdAt": 1798718449195
  }
 ]
