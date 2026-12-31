@@ -35637,5 +35637,20 @@
   "fillTime": 1798724700000,
   "R": -1,
   "resolvedTime": 1798728300000
+ },
+ {
+  "id": "YBUSDT::BoS::1798731900000",
+  "symbol": "YBUSDT",
+  "setup": "BoS",
+  "entry": 0.0679,
+  "sl": 0.064,
+  "tp": 0.0762,
+  "tpSrc": "WH",
+  "slPct": 5.74,
+  "gainPct": 12.22,
+  "rr": 2.13,
+  "signalTime": 1798731900000,
+  "status": "pending",
+  "createdAt": 1798731939038
  }
 ]
