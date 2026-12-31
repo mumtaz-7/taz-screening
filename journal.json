@@ -35574,5 +35574,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "BANANAUSDT::BoS::1798713000000",
+  "symbol": "BANANAUSDT",
+  "setup": "BoS",
+  "entry": 3.958,
+  "sl": 3.5439999999999996,
+  "tp": 7.349,
+  "tpSrc": "WH",
+  "slPct": 10.46,
+  "gainPct": 85.67,
+  "rr": 8.19,
+  "signalTime": 1798713000000,
+  "status": "pending",
+  "createdAt": 1798713044310
  }
 ]
