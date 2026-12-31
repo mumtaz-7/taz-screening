@@ -35675,5 +35675,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SOMIUSDT::ChoCh::1798735500000",
+  "symbol": "SOMIUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1929,
+  "sl": 0.18645,
+  "tp": 0.2172,
+  "tpSrc": "WH",
+  "slPct": 3.34,
+  "gainPct": 12.6,
+  "rr": 3.77,
+  "signalTime": 1798735500000,
+  "status": "pending",
+  "createdAt": 1798735533355
  }
 ]
