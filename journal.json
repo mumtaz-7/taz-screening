@@ -35509,5 +35509,20 @@
    "open"
   ],
   "fillTime": 1798691400000
+ },
+ {
+  "id": "BANANAUSDT::ChoCh::1798693200000",
+  "symbol": "BANANAUSDT",
+  "setup": "ChoCh",
+  "entry": 4.106,
+  "sl": 3.512,
+  "tp": 4.923,
+  "tpSrc": "EQ",
+  "slPct": 14.47,
+  "gainPct": 19.9,
+  "rr": 1.38,
+  "signalTime": 1798693200000,
+  "status": "pending",
+  "createdAt": 1798693247581
  }
 ]
