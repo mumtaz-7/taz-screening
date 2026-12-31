@@ -35612,5 +35612,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "PENGUUSDT::ChoCh::1798723800000",
+  "symbol": "PENGUUSDT",
+  "setup": "ChoCh",
+  "entry": 0.003618,
+  "sl": 0.0035775,
+  "tp": 0.003885,
+  "tpSrc": "WH",
+  "slPct": 1.12,
+  "gainPct": 7.38,
+  "rr": 6.59,
+  "signalTime": 1798723800000,
+  "status": "pending",
+  "createdAt": 1798723844652
  }
 ]
