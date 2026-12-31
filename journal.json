@@ -35452,5 +35452,20 @@
   "status": "pending",
   "createdAt": 1798677044304,
   "notified": []
+ },
+ {
+  "id": "SUPERUSDT::ChoCh::1798679700000",
+  "symbol": "SUPERUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1015,
+  "sl": 0.09625,
+  "tp": 0.1203,
+  "tpSrc": "WH",
+  "slPct": 5.17,
+  "gainPct": 18.52,
+  "rr": 3.58,
+  "signalTime": 1798679700000,
+  "status": "pending",
+  "createdAt": 1798679736971
  }
 ]
