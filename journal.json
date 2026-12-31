@@ -35471,5 +35471,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "SUPERUSDT::BoS::1798686900000",
+  "symbol": "SUPERUSDT",
+  "setup": "BoS",
+  "entry": 0.1023,
+  "sl": 0.09795000000000001,
+  "tp": 0.1203,
+  "tpSrc": "WH",
+  "slPct": 4.25,
+  "gainPct": 17.6,
+  "rr": 4.14,
+  "signalTime": 1798686900000,
+  "status": "pending",
+  "createdAt": 1798686936403
  }
 ]
