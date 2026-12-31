@@ -35650,12 +35650,15 @@
   "gainPct": 12.22,
   "rr": 2.13,
   "signalTime": 1798731900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798731939038,
   "fillTime": 1798731900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798739100000
  },
  {
   "id": "REDUSDT::ChoCh::1798733700000",
@@ -35694,5 +35697,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "REDUSDT::BoS::1798740000000",
+  "symbol": "REDUSDT",
+  "setup": "BoS",
+  "entry": 0.10226,
+  "sl": 0.09512000000000001,
+  "tp": 0.169,
+  "tpSrc": "WH",
+  "slPct": 6.98,
+  "gainPct": 65.27,
+  "rr": 9.35,
+  "signalTime": 1798740000000,
+  "status": "pending",
+  "createdAt": 1798740044203
  }
 ]
