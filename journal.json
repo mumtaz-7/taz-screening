@@ -35506,12 +35506,15 @@
   "gainPct": 34.01,
   "rr": 1.69,
   "signalTime": 1798690500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798690537749,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798691400000
+  "fillTime": 1798691400000,
+  "R": -1,
+  "resolvedTime": 1798709400000
  },
  {
   "id": "BANANAUSDT::ChoCh::1798693200000",
@@ -35551,5 +35554,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "COWUSDT::ChoCh::1798710300000",
+  "symbol": "COWUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1309,
+  "sl": 0.12265000000000002,
+  "tp": 0.14350000000000002,
+  "tpSrc": "EQ",
+  "slPct": 6.3,
+  "gainPct": 9.63,
+  "rr": 1.53,
+  "signalTime": 1798710300000,
+  "status": "pending",
+  "createdAt": 1798710336906
  }
 ]
