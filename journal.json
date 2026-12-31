@@ -35606,12 +35606,15 @@
   "gainPct": 29.64,
   "rr": 2.67,
   "signalTime": 1798718400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798718449195,
   "fillTime": 1798718400000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798730100000
  },
  {
   "id": "PENGUUSDT::ChoCh::1798723800000",
