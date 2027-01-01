@@ -35925,9 +35925,12 @@
   "gainPct": 11.78,
   "rr": 2.09,
   "signalTime": 1798817400000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798817437848,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798838100000
  },
  {
   "id": "TSTUSDT::ChoCh::1798821000000",
