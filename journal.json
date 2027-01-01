@@ -35779,9 +35779,12 @@
   "gainPct": 21.35,
   "rr": 11.03,
   "signalTime": 1798775100000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798775130607,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798779600000
  },
  {
   "id": "ZAMAUSDT::ChoCh::1798775100000",
@@ -35801,5 +35804,20 @@
    "open"
   ],
   "fillTime": 1798776000000
+ },
+ {
+  "id": "PENGUUSDT::BoS::1798780500000",
+  "symbol": "PENGUUSDT",
+  "setup": "BoS",
+  "entry": 0.003589,
+  "sl": 0.0035214999999999995,
+  "tp": 0.003885,
+  "tpSrc": "WH",
+  "slPct": 1.88,
+  "gainPct": 8.25,
+  "rr": 4.39,
+  "signalTime": 1798780500000,
+  "status": "pending",
+  "createdAt": 1798780531420
  }
 ]
