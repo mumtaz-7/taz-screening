@@ -35780,7 +35780,8 @@
   "rr": 11.03,
   "signalTime": 1798775100000,
   "status": "pending",
-  "createdAt": 1798775130607
+  "createdAt": 1798775130607,
+  "notified": []
  },
  {
   "id": "ZAMAUSDT::ChoCh::1798775100000",
@@ -35795,6 +35796,7 @@
   "rr": 5.68,
   "signalTime": 1798775100000,
   "status": "pending",
-  "createdAt": 1798775130607
+  "createdAt": 1798775130607,
+  "notified": []
  }
 ]
