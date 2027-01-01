@@ -35779,12 +35779,15 @@
   "gainPct": 21.35,
   "rr": 11.03,
   "signalTime": 1798775100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798775130607,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798779600000
+  "fillTime": 1798779600000,
+  "R": -1,
+  "resolvedTime": 1798783200000
  },
  {
   "id": "ZAMAUSDT::ChoCh::1798775100000",
