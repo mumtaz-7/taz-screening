@@ -35818,6 +35818,22 @@
   "rr": 4.39,
   "signalTime": 1798780500000,
   "status": "pending",
-  "createdAt": 1798780531420
+  "createdAt": 1798780531420,
+  "notified": []
+ },
+ {
+  "id": "COWUSDT::ChoCh::1798781400000",
+  "symbol": "COWUSDT",
+  "setup": "ChoCh",
+  "entry": 0.1344,
+  "sl": 0.13019999999999998,
+  "tp": 0.1476,
+  "tpSrc": "WH",
+  "slPct": 3.13,
+  "gainPct": 9.82,
+  "rr": 3.14,
+  "signalTime": 1798781400000,
+  "status": "pending",
+  "createdAt": 1798781440093
  }
 ]
