@@ -35760,12 +35760,15 @@
   "gainPct": 17.04,
   "rr": 2.35,
   "signalTime": 1798770600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798770638194,
   "fillTime": 1798770600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798842600000
  },
  {
   "id": "TSTUSDT::BoS::1798775100000",
@@ -35944,12 +35947,15 @@
   "gainPct": 10.84,
   "rr": 3.21,
   "signalTime": 1798821000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798821038174,
   "fillTime": 1798821000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798842600000
  },
  {
   "id": "ENJUSDT::ChoCh::1798824600000",
