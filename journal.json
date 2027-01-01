@@ -35820,12 +35820,15 @@
   "gainPct": 8.25,
   "rr": 4.39,
   "signalTime": 1798780500000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798780531420,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798781400000
+  "fillTime": 1798781400000,
+  "R": -1,
+  "resolvedTime": 1798794000000
  },
  {
   "id": "COWUSDT::ChoCh::1798781400000",
@@ -35858,7 +35861,11 @@
   "gainPct": 21.61,
   "rr": 4.74,
   "signalTime": 1798794000000,
-  "status": "pending",
-  "createdAt": 1798794044097
+  "status": "open",
+  "createdAt": 1798794044097,
+  "fillTime": 1798794000000,
+  "notified": [
+   "open"
+  ]
  }
 ]
