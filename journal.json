@@ -35867,5 +35867,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BANANAUSDT::ChoCh::1798795800000",
+  "symbol": "BANANAUSDT",
+  "setup": "ChoCh",
+  "entry": 5.255,
+  "sl": 4.781000000000001,
+  "tp": 7.349,
+  "tpSrc": "WH",
+  "slPct": 9.02,
+  "gainPct": 39.85,
+  "rr": 4.42,
+  "signalTime": 1798795800000,
+  "status": "pending",
+  "createdAt": 1798795835612
  }
 ]
