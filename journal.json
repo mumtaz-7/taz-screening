@@ -35725,5 +35725,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "CKBUSDT::ChoCh::1798767900000",
+  "symbol": "CKBUSDT",
+  "setup": "ChoCh",
+  "entry": 0.001251,
+  "sl": 0.0012044999999999998,
+  "tp": 0.001416,
+  "tpSrc": "WH",
+  "slPct": 3.72,
+  "gainPct": 13.19,
+  "rr": 3.55,
+  "signalTime": 1798767900000,
+  "status": "pending",
+  "createdAt": 1798767937816
  }
 ]
