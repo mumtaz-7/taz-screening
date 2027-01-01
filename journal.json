@@ -35490,12 +35490,15 @@
   "gainPct": 17.6,
   "rr": 4.14,
   "signalTime": 1798686900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798686936403,
   "fillTime": 1798686900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798843500000
  },
  {
   "id": "REDUSDT::ChoCh::1798690500000",
