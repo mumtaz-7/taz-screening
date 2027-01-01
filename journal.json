@@ -35883,12 +35883,15 @@
   "gainPct": 39.85,
   "rr": 4.42,
   "signalTime": 1798795800000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798795835612,
   "fillTime": 1798795800000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798800300000
  },
  {
   "id": "BICOUSDT::BoS::1798797600000",
