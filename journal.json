@@ -35912,5 +35912,20 @@
   "notified": [
    "void"
   ]
+ },
+ {
+  "id": "MINAUSDT::ChoCh::1798817400000",
+  "symbol": "MINAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.04151,
+  "sl": 0.039169999999999996,
+  "tp": 0.0464,
+  "tpSrc": "EQ",
+  "slPct": 5.64,
+  "gainPct": 11.78,
+  "rr": 2.09,
+  "signalTime": 1798817400000,
+  "status": "pending",
+  "createdAt": 1798817437848
  }
 ]
