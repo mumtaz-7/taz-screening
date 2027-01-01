@@ -35766,5 +35766,35 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "TSTUSDT::BoS::1798775100000",
+  "symbol": "TSTUSDT",
+  "setup": "BoS",
+  "entry": 0.01007,
+  "sl": 0.009874999999999998,
+  "tp": 0.01222,
+  "tpSrc": "WH",
+  "slPct": 1.94,
+  "gainPct": 21.35,
+  "rr": 11.03,
+  "signalTime": 1798775100000,
+  "status": "pending",
+  "createdAt": 1798775130607
+ },
+ {
+  "id": "ZAMAUSDT::ChoCh::1798775100000",
+  "symbol": "ZAMAUSDT",
+  "setup": "ChoCh",
+  "entry": 0.03904,
+  "sl": 0.038110000000000005,
+  "tp": 0.04432,
+  "tpSrc": "WH",
+  "slPct": 2.38,
+  "gainPct": 13.52,
+  "rr": 5.68,
+  "signalTime": 1798775100000,
+  "status": "pending",
+  "createdAt": 1798775130607
  }
 ]
