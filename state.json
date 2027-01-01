@@ -1,7 +1,8 @@
 {
   "ready": [
     "BANANAUSDT::BoS",
-    "CKBUSDT::ChoCh"
+    "CKBUSDT::ChoCh",
+    "PROVEUSDT::ChoCh"
   ],
-  "at": "2027-01-01T02:15:29.862Z"
+  "at": "2027-01-01T02:30:38.193Z"
 }
