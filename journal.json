@@ -35985,5 +35985,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "BICOUSDT::BoS::1798836300000",
+  "symbol": "BICOUSDT",
+  "setup": "BoS",
+  "entry": 0.00963,
+  "sl": 0.00861,
+  "tp": 0.0118,
+  "tpSrc": "WH",
+  "slPct": 10.59,
+  "gainPct": 22.53,
+  "rr": 2.13,
+  "signalTime": 1798836300000,
+  "status": "pending",
+  "createdAt": 1798836333923
  }
 ]
