@@ -1,6 +1,7 @@
 {
   "ready": [
-    "ENJUSDT::ChoCh"
+    "ENJUSDT::ChoCh",
+    "HEMIUSDT::BoS"
   ],
-  "at": "2027-01-01T18:15:31.800Z"
+  "at": "2027-01-01T18:30:37.883Z"
 }

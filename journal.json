@@ -35966,5 +35966,20 @@
   "notified": [
    "open"
   ]
+ },
+ {
+  "id": "HEMIUSDT::BoS::1798828200000",
+  "symbol": "HEMIUSDT",
+  "setup": "BoS",
+  "entry": 0.00227,
+  "sl": 0.0021650000000000003,
+  "tp": 0.00268,
+  "tpSrc": "WH",
+  "slPct": 4.63,
+  "gainPct": 18.06,
+  "rr": 3.9,
+  "signalTime": 1798828200000,
+  "status": "pending",
+  "createdAt": 1798828237884
  }
 ]
