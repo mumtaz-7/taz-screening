@@ -35928,5 +35928,20 @@
   "status": "pending",
   "createdAt": 1798817437848,
   "notified": []
+ },
+ {
+  "id": "TSTUSDT::ChoCh::1798821000000",
+  "symbol": "TSTUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00978,
+  "sl": 0.00945,
+  "tp": 0.010839999999999999,
+  "tpSrc": "EQ",
+  "slPct": 3.37,
+  "gainPct": 10.84,
+  "rr": 3.21,
+  "signalTime": 1798821000000,
+  "status": "pending",
+  "createdAt": 1798821038174
  }
 ]
