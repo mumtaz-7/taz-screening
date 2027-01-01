@@ -35801,12 +35801,15 @@
   "gainPct": 13.52,
   "rr": 5.68,
   "signalTime": 1798775100000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798775130607,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798776000000
+  "fillTime": 1798776000000,
+  "R": -1,
+  "resolvedTime": 1798797600000
  },
  {
   "id": "PENGUUSDT::BoS::1798780500000",
@@ -35899,7 +35902,12 @@
   "gainPct": 23.22,
   "rr": 1.69,
   "signalTime": 1798797600000,
-  "status": "pending",
-  "createdAt": 1798797642323
+  "status": "void",
+  "createdAt": 1798797642323,
+  "voidReason": "tp-duluan",
+  "resolvedTime": 1798797600000,
+  "notified": [
+   "void"
+  ]
  }
 ]
