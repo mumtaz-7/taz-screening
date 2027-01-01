@@ -35817,9 +35817,12 @@
   "gainPct": 8.25,
   "rr": 4.39,
   "signalTime": 1798780500000,
-  "status": "pending",
+  "status": "open",
   "createdAt": 1798780531420,
-  "notified": []
+  "notified": [
+   "open"
+  ],
+  "fillTime": 1798781400000
  },
  {
   "id": "COWUSDT::ChoCh::1798781400000",
@@ -35834,6 +35837,7 @@
   "rr": 3.14,
   "signalTime": 1798781400000,
   "status": "pending",
-  "createdAt": 1798781440093
+  "createdAt": 1798781440093,
+  "notified": []
  }
 ]
