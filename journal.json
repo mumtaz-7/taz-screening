@@ -36040,5 +36040,20 @@
   ],
   "R": -1,
   "resolvedTime": 1798848900000
+ },
+ {
+  "id": "BICOUSDT::ChoCh::1798866000000",
+  "symbol": "BICOUSDT",
+  "setup": "ChoCh",
+  "entry": 0.00856,
+  "sl": 0.008230000000000001,
+  "tp": 0.009215,
+  "tpSrc": "EQ",
+  "slPct": 3.86,
+  "gainPct": 7.65,
+  "rr": 1.98,
+  "signalTime": 1798866000000,
+  "status": "pending",
+  "createdAt": 1798866042039
  }
 ]
