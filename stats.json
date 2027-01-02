@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T04:30:37.469Z",
+  "updatedAt": "2027-01-02T04:45:42.486Z",
   "all": {
-    "n": 1274,
+    "n": 1275,
     "wins": 291,
-    "losses": 983,
+    "losses": 984,
     "win": 22.8,
     "er": -0.19,
     "avgWin": 2.56
   },
   "ChoCh": {
-    "n": 828,
+    "n": 829,
     "wins": 199,
-    "losses": 629,
+    "losses": 630,
     "win": 24,
     "er": -0.16,
     "avgWin": 2.5
@@ -24,7 +24,7 @@
     "er": -0.24,
     "avgWin": 2.68
   },
-  "open": 3,
+  "open": 2,
   "pending": 0,
   "void": 385,
   "expired": 20,

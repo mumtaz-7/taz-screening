@@ -35750,12 +35750,15 @@
   "gainPct": 13.19,
   "rr": 3.55,
   "signalTime": 1798767900000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798767937816,
   "fillTime": 1798767900000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798864200000
  },
  {
   "id": "PROVEUSDT::ChoCh::1798770600000",
