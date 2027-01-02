@@ -35728,12 +35728,15 @@
   "gainPct": 65.27,
   "rr": 9.35,
   "signalTime": 1798740000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798740044203,
   "fillTime": 1798740000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798859700000
  },
  {
   "id": "CKBUSDT::ChoCh::1798767900000",
@@ -35876,12 +35879,15 @@
   "gainPct": 21.61,
   "rr": 4.74,
   "signalTime": 1798794000000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798794044097,
   "fillTime": 1798794000000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798859700000
  },
  {
   "id": "BANANAUSDT::ChoCh::1798795800000",
