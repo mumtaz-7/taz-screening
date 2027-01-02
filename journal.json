@@ -35990,12 +35990,15 @@
   "gainPct": 14.89,
   "rr": 2.32,
   "signalTime": 1798824600000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798824640602,
   "fillTime": 1798824600000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798871400000
  },
  {
   "id": "HEMIUSDT::BoS::1798828200000",
