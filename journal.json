@@ -35471,12 +35471,15 @@
   "gainPct": 18.52,
   "rr": 3.58,
   "signalTime": 1798679700000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798679736971,
   "fillTime": 1798679700000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798848000000
  },
  {
   "id": "SUPERUSDT::BoS::1798686900000",
@@ -35931,12 +35934,15 @@
   "gainPct": 11.78,
   "rr": 2.09,
   "signalTime": 1798817400000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798817437848,
   "notified": [
-   "open"
+   "open",
+   "loss"
   ],
-  "fillTime": 1798838100000
+  "fillTime": 1798838100000,
+  "R": -1,
+  "resolvedTime": 1798848000000
  },
  {
   "id": "TSTUSDT::ChoCh::1798821000000",
@@ -35991,12 +35997,15 @@
   "gainPct": 18.06,
   "rr": 3.9,
   "signalTime": 1798828200000,
-  "status": "open",
+  "status": "loss",
   "createdAt": 1798828237884,
   "fillTime": 1798828200000,
   "notified": [
-   "open"
-  ]
+   "open",
+   "loss"
+  ],
+  "R": -1,
+  "resolvedTime": 1798848000000
  },
  {
   "id": "BICOUSDT::BoS::1798836300000",
